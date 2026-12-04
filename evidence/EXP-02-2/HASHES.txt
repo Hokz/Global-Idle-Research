@@ -1,0 +1,33 @@
+EXP-02-2 — evidência, revisão 2 (2026-12-02T22:20:51Z)
+Node v22.23.5; snapshot GI 112a753f; motores em /home/user/research-local/exp022/eng-* (variants/make.py) e engine-instr (variants/instr.patch); build: experiments/EXP-02-2/build.mjs
+Comandos: compare.mjs <exp022> 6 12 30 compare.json; ARMS=base,heap-mut compare.mjs ... 6 0 1 negative.json; dup.mjs (instr); prof.mjs com --cpu-prof (offsets 0 e 90; --no-turbo-inlining); solo-equiv.mjs <exp022/solo> base,heap-pure,heap-module,hcache,occset,heap-module+occset,heap-mut
+Perfis da revisão 1 (profile-base-ct1000-off0*.txt) vêm de um bundle anterior: só histórico.
+93e7906c3a94eb02cef0f85c1ab111c507e215a3a31bb9e5ae14812d3b97bab2  compare.json
+95294cb3b8b23235fa30d9f96633f1f504000b4589bab850cc591b8c60df73e3  negative.json
+1ce894c3655583b0471333556df1af63e4f3492dc07275e1bed450c357bba5eb  solo-equiv.json
+452ba367d0677cf9c19462604d5c55dc7023a3aba64b461fec1ac92265018870  dup.jsonl
+c12bf53cae7a4390dde2505d1ce4cc4acf06610f581f6f627265fc27d2e0cf0d  profile-base-ct1000-off0-noinline.txt
+b2e29ae4fee36a1d133a2fb40845553de399b929249a942e94f145aa8e840c01  profile-base-ct1000-off0-rev.txt
+ef90c33c057753e303a2e5442b7ea142e5b011776c9cc90da8c9007f7fc9ea11  profile-base-ct1000-off0.txt
+3c5a2c10f2694a25e88af2a19998f726d0e7b56c11bf0b4b76d9383b7dadeafb  profile-base-ct1000-off90-noinline.txt
+380482ba424e8d24733bbf74e9cdfbc14a6404a74b3da88189cfe052d2040b7f  profile-base-ct1000-off90.txt
+42cb70cc82d1c3b26308ff9115798f1bb072fd1aee95a9ed7e89246d7d19a9e5  compare.log
+d5636c80f50902cd553189cc63b3191746cc1bfaec2b52487dd0a70ecd883d4f  profile-rev-inl.cpuprofile.gz
+c083da98fad292be83c3fbb8ae5a23c153c251f0d5019cc850ba3e0a597805b2  profile-rev-inl0.cpuprofile.gz
+bac08afeefc9c574d03937fa1a509df33a5f94ca9a14be29b0f639be1724b13a  profile-rev-noinl.cpuprofile.gz
+bundles:
+e0d1cb78648311c61689cdcd555c5cf9cd02497448da78627e9dfa56613b536b  base.bundle.mjs
+5fdc571061c318509fd7e4e2eda5efbc9a7754738040d534bb86622c0345f2cc  hcache.bundle.mjs
+d86fbdb4e99b4f194fdb0306984f6991a8c05720a05a26b1d42b511582ef4b81  heap-module+occset.bundle.mjs
+a81fa245c6e21c8d5dd9ba7b0c2d5d064d9751f4fa960dd44ba2df3420ccee4c  heap-module.bundle.mjs
+8df40915ed93801eb99a1a3c2e1f43d96f8ed4cd9985053206f276cc00adaccf  heap-mut.bundle.mjs
+1164a1fbace715b4cfda9f6424b2668a070a76124eb63d6bdd61601bdbc3a64e  heap-pure.bundle.mjs
+8b2776cd63f6e4e67ccb41c324527a991cd1fb6bd1d057c0408680527c71357e  instr.bundle.mjs
+4b982186fdf8ccaeb4e81e7d8d480c25999ea50b1c2868ee8d3659602a6243b4  occset.bundle.mjs
+024121f77ec53c9842d9779467734ff2a09f97912fa4e40bb3927086e649dd5e  solo/solo-base.bundle.mjs
+d108e60088da778e6a34522fb1c559ec4e72a798caa69aff2ecbedd1e9d6b25a  solo/solo-hcache.bundle.mjs
+cfcafb8549a0a121cbe1629473cde3b84438367305bc3c29d3d23d2476f4c0d4  solo/solo-heap-module+occset.bundle.mjs
+0566db51f37b263220cbd5e0842d262d6dd7996bbd7d3cfbfe3420d07a2145e9  solo/solo-heap-module.bundle.mjs
+2d2a125418ac15af5e26e99429344e07d7d0654aa244aa8302bdb95d6ae374b4  solo/solo-heap-mut.bundle.mjs
+9a625e6fa98188fb3155b03b1975776978048d6007f545b6061a8065d277132b  solo/solo-heap-pure.bundle.mjs
+dd838e6b96439de9d3ab252cb677ff3715070cf224ddf19b1a4f356be4372b4b  solo/solo-occset.bundle.mjs

@@ -1,0 +1,7 @@
+sources/canary 666a60f6fef803b043cbaf1c7b5fab219da9bfa9 2026-11-05T13:58:31-03:00 https://github.com/opentibiabr/canary.git
+sources/forgottenserver 1561fa91d0a0a879dd90792a87f82ea31083de03 2026-09-29T09:26:31-05:00 https://github.com/otland/forgottenserver.git
+sources/nExBot 19632d414405e0e9087a11492e39274b14bdfa2d 2026-07-15T11:32:05-03:00 https://github.com/mCodex/nExBot.git
+sources/otclient-otcr 734046038328d05683b56cb090e82f220355aaa6 2026-12-02T11:10:15-03:00 https://github.com/opentibiabr/otclient.git
+sources/otclientv8 aacfe3f1fe4bcadb5a34ff1f36263e1c96b3dd32 2023-02-26T17:29:24+00:00 https://github.com/OTCv8/otclientv8.git
+sources/otcv8-dev 3d32139512cc4576b105682c3579f18fe0d534e4 2023-02-27T11:50:17+01:00 https://github.com/OTCv8/otcv8-dev.git
+gi-snapshot 112a753fc32d7ededecfd3a4f82595e1bddad172 tree a0384dfeb59f3c1a6bb7df661184839af0d49ba0

@@ -1,0 +1,22 @@
+# nExBot license check
+commits: 371
+git log -- LICENSE LICENSE.md LICENSE.txt COPYING:
+(vazio = nunca existiu)
+4:![License](https://img.shields.io/badge/license-MIT-green)
+87:## License
+89:[MIT License](LICENSE)
+== canary
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 2, June 1991
+== forgottenserver
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 2, June 1991
+== otclientv8
+OTClientV8 is made available under the MIT License
+
+== otcv8-dev
+OTClientV8 is made available under the MIT License
+
+== otclient-otcr
+OTClient is made available under the MIT License
+

@@ -1,0 +1,4 @@
+comp	N	ticks	wall_ms	us_per_hunt_tick	heap_kb_per_live_hunt_mid_run	heap_kb_per_hunt_after_end
+n4	1	300	169	564.3	861.3	977.4
+n4	10	300	791	263.5	87.9	77.1
+n4	50	300	3861	257.4	56.4	31.9

@@ -1,0 +1,82 @@
+{
+ "scenario": {
+  "map": "corredor 12, salas 13×13",
+  "deathBeat": 40,
+  "beats": 300
+ },
+ "runs": [
+  {
+   "policy": "SEM_MEMO",
+   "engagedAt": 144,
+   "finalB": [
+    5,
+    7
+   ],
+   "searches": 66,
+   "skippedByMemo": 0,
+   "trace": "b06b721a85936b4aa2f71be5b20ee261234c0c8276c74dd0e7dbe8e8b45dfc61"
+  },
+  {
+   "policy": "MEMO_SO_MOVIMENTO",
+   "engagedAt": null,
+   "finalB": [
+    31,
+    7
+   ],
+   "searches": 1,
+   "skippedByMemo": 299,
+   "trace": "0cd244192a423d72661ce51258ab2516f9058b62bb46495acc698249abe221c3"
+  },
+  {
+   "policy": "MEMO_TODA_ENTRADA",
+   "engagedAt": 144,
+   "finalB": [
+    5,
+    7
+   ],
+   "searches": 27,
+   "skippedByMemo": 39,
+   "trace": "b06b721a85936b4aa2f71be5b20ee261234c0c8276c74dd0e7dbe8e8b45dfc61"
+  }
+ ],
+ "control_no_death": [
+  {
+   "policy": "SEM_MEMO",
+   "engagedAt": null,
+   "finalB": [
+    31,
+    7
+   ],
+   "searches": 300,
+   "skippedByMemo": 0,
+   "trace": "0cd244192a423d72661ce51258ab2516f9058b62bb46495acc698249abe221c3"
+  },
+  {
+   "policy": "MEMO_SO_MOVIMENTO",
+   "engagedAt": null,
+   "finalB": [
+    31,
+    7
+   ],
+   "searches": 1,
+   "skippedByMemo": 299,
+   "trace": "0cd244192a423d72661ce51258ab2516f9058b62bb46495acc698249abe221c3"
+  },
+  {
+   "policy": "MEMO_TODA_ENTRADA",
+   "engagedAt": null,
+   "finalB": [
+    31,
+    7
+   ],
+   "searches": 1,
+   "skippedByMemo": 299,
+   "trace": "0cd244192a423d72661ce51258ab2516f9058b62bb46495acc698249abe221c3"
+  }
+ ],
+ "verdict": {
+  "MEMO_SO_MOVIMENTO_diverges": true,
+  "MEMO_TODA_ENTRADA_identical": true,
+  "no_death_all_identical": true
+ }
+}

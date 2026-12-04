@@ -1,0 +1,6 @@
+# EXP-10-1: engine10.ts (lab10.bundle) x harness original do EXP-08-1 (bundle do EXP-09-1). sha256 (16 hex) do resultado inteiro de solo()/party(), synA x4, 600 ticks, semente x. Gerado por equiv.mjs.
+caso	k	engine10	original	igual
+n1	1	5ddd8f34b97988dd	5ddd8f34b97988dd	SIM
+n1	30	327fdaec9cec8c4e	327fdaec9cec8c4e	SIM
+n2	1	62d9945dd00c796e	62d9945dd00c796e	SIM
+n2	30	88a3fd2453f672dd	88a3fd2453f672dd	SIM

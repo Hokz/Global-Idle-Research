@@ -1,0 +1,17 @@
+comp	dano	loot	corridas_sem_queda	parte_do_gold_por_slot
+n1	x1	rat	8	1.000
+n1	x1	synA	8	1.000
+n1	x4	rat	0	—
+n1	x4	synA	0	—
+n2	x1	rat	2	0.598/0.402
+n2	x1	synA	2	0.598/0.402
+n2	x4	rat	0	—
+n2	x4	synA	0	—
+n3	x1	rat	10	0.600/0.200/0.200
+n3	x1	synA	10	0.600/0.200/0.200
+n3	x4	rat	0	—
+n3	x4	synA	0	—
+n4	x1	rat	10	0.703/0.099/0.099/0.099
+n4	x1	synA	10	0.703/0.099/0.099/0.099
+n4	x4	rat	0	—
+n4	x4	synA	0	—

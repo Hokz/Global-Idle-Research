@@ -1,0 +1,31 @@
+{
+ "identity": {
+  "solo": [
+   72,
+   72
+  ],
+  "party": [
+   54,
+   54
+  ],
+  "mlReal": [
+   34,
+   34
+  ]
+ },
+ "kSplit": [
+  54,
+  54
+ ],
+ "negative": {
+  "sec-self": 4,
+  "sec-ally": 4,
+  "sec-urgency": 4,
+  "supRes": 6,
+  "res-heal": 6,
+  "res-30": 6,
+  "assist-r1": 6,
+  "assist-r2": 6,
+  "mp-healCost": 6
+ }
+}

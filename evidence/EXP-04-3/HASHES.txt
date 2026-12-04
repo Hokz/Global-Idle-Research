@@ -1,0 +1,16 @@
+EXP-04-3 — sha256 (2026-12-03 UTC). Motor do main ea111dbd: o motor do snapshot 112a753f com hunt.ts, kit.ts, party-hunt.ts e party-targeting.ts baixados do main (blobs dd043a22, cfee86db, 83ec0431, 02119423; os outros arquivos do motor não mudaram). Bundles: EXP-04-1/build.mjs (EXP-04-1/harness.ts) -> base-ea-041; EXP-04-2/build.mjs (EXP-04-2/harness.ts) -> base-ea-042, e sobre EXP-04-2/make.py do motor do main -> lab-ea-042; build-d13.mjs (EXP-02-2/harness.ts) -> base-ea-d13; EXP-04-2/build.mjs (EXP-04-3/harness.ts) sobre o make.py do main -> lab-ea-043; EXP-04-1/make.py sobre o motor do main (rv/eng41) -> EXP-04-1/build.mjs -> lab-ea-041 e build-d13.mjs -> d13-lab-ea.
+Comandos: EXP-04-1/equiv.mjs exp041/base base-ea-041 (equiv-041-main.json: só offEqualsBase vale; o ksplit é trivial, sem flags); EXP-04-2/equiv.mjs exp042/base base-ea-042 (equiv-042-main.json: só offEqualsBase vale; negative 0/48 é esperado, sem reserva); revalidate.mjs exp042/lab lab-ea-042 exp041/d13-lab base-ea-d13 (revalidate.json); equiv.mjs lab-ea-042 lab-ea-043 (equiv.json); revalidate-c.mjs exp041/lab lab-ea-041 exp041/d13-lab d13-lab-ea (revalidate-c.json: política C e C-lim64 no motor do main); metrics.mjs lab-ea-043 metrics.jsonl 10 600; analyze.mjs (metrics-summary.tsv).
+4c6a9ee822d3b1b145c89fa9c4f20b1026924cc0905a2431d4d3af65c3d02c5d  equiv-041-main.json
+94bda7a8288dbb87b85ad16ef4777fcd7702bde7f427e5564d94e6a964770f3d  equiv-042-main.json
+2498ef9ff526f13376c7ffa629e2b48b0304376825bf9f56307e12da99abfe64  equiv.json
+f1d84fee2f27fd943bd725b77eccbf6877de04b081f788ad9ce689e253fcd369  metrics-summary.tsv
+21e4bd11ce222efff4bb18158ef0a8aa5bd08b1ddc44477a6314d5f66080b6ce  metrics.jsonl
+ab87b5e20489ab2c84fdd845304855802ca11390e312bbc44ae1b6ce77d7398a  revalidate-c.json
+eecfd3e28351b12b799e6483d7d9181b07cc844471e13cd1ea98966ec32e33df  revalidate.json
+cc14b234c88d8d71ef5ee6c0f6144bb22eeb6c7929eb34cda1937282fddb0840  base-ea-041.bundle.mjs
+cca87034f02e577363c22be22c555287f53f57a10369f0a9c172e371d4d7f4a7  base-ea-042.bundle.mjs
+e23d94a4b40c028f1546f39b26821478edd8b49ef901f8e0b416b5b4fb54c88b  base-ea-d13.bundle.mjs
+ddaa4885b60e8f3ff55cca9f8c14bafbd8821bfb2107a2d0a79537b4a937bcdb  lab-ea-042.bundle.mjs
+1dab6de5ff9996d0534ed34e386b7dc04f62c2476648d12c6bceea7d44a98e7a  lab-ea-043.bundle.mjs
+2eaecf3e1e30fa6d48a7b37505aeff3fff6fe863f03ad20d5c96d1bf8d8d25fa  lab-ea-041.bundle.mjs
+e3ef930a4a46cd40acdd30a3431e3da4b4d1493525271e2f172cb5f1a33afce3  d13-lab-ea.bundle.mjs

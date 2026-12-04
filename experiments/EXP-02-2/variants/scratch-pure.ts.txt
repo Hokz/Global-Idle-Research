@@ -1,0 +1,4 @@
+function __EXP_SCRATCH__(n: number) {
+  return { gen: 1, stamp: new Uint32Array(n), g: new Int32Array(n), parent: new Int32Array(n), closed: new Uint32Array(n),
+    hst: new Uint32Array(n), h: new Float64Array(n), goal: new Uint32Array(n), hf: [] as number[], hg: [] as number[], hid: [] as number[] };
+}

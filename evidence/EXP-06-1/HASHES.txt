@@ -1,0 +1,46 @@
+# EXP-06-1 — evidência (R&D-06). Motor: main ea111dbd (cópia em /home/user/research-local/gi-main-ea111, só disco local).
+# Cópia do laboratório: python3 experiments/EXP-06-1/make.py <ea111dbd/packages/game-engine/src> eng63   (make.py final; versões intermediárias eng61 = sem MPally/C-g, eng62 = + MPally)
+# Bundles (só disco local): node experiments/EXP-06-1/build.mjs experiments/EXP-06-1/harness.ts lab63.bundle.mjs eng63/index.ts ; idem base.bundle.mjs com o motor ea111dbd sem patch
+# Lote principal (lab61): node run.mjs <lab> solo-ml0.jsonl solo 20 600 ; ML=real ... solo-mlreal.jsonl solo ; ONLY_LEVELS=18|20 [ML=real] ... party-<ml>-<nível>.jsonl party 20 600
+# MPally (lab62): ONLY_COMPS=KDS,KSD,KDDS,KDsS [ML=real] node run.mjs <lab62> ally-<ml>.jsonl ally 20 600   (KSD tem só as 240 linhas `C-a`: o filtro de KSD do run.mjs deixa passar C-a e corta C-a+MPally)
+# C-g e estoque (lab63): [ML=real] node run.mjs <lab63> cg-<ml>.jsonl cg 20 600 ; ML=real STOCK=60 ONLY_LEVELS=8,20 ... cg-mlreal-stock60.jsonl cg e solo-mlreal-stock60.jsonl solo ; [ML=real] ... cgp-<ml>.jsonl cgp 20 600
+# Controles (lab63): node equiv.mjs base.bundle.mjs lab63.bundle.mjs equiv.json ; resumos: node analyze.mjs <jsonl...> > <resumo.tsv>
+# Reprodução: repro-solo/repro-party (lab62) = lote principal (lab61) em 3240/3240 sha; C-a do modo ally = C-a da party em 960/960; repro63-solo (1200/1200) e repro63-party (420/420) com lab63 = lote principal.
+4a899ff5d68527f6e0f10f4190088fc84641ded71e919ab64427fb40a1629888  ally-ml0.jsonl
+3b5ba8756f9b2de3f1a324fdd307beec30f2d28ea142f0f7c3468d5cb2a7611b  ally-mlreal.jsonl
+994e22d7eb7850479532fcc428ad1e6dfa3d578019af93c41e4cd1b1c16f6ba4  cg-ml0.jsonl
+ce628e2b5dc237f208498a3f0d07890a0a517907cd8111a46fd5688095deb2fa  cg-mlreal-stock60.jsonl
+547b2a154f1c8a56b7d058150763af79199a4574e243e0277af71cbea4e56015  cg-mlreal.jsonl
+648e3b2a10646d9155c0987aa1880517bad909c3d7f0f6a36c615c2dd6e41fb6  cgp-ml0.jsonl
+c1cd08b5aa1dd4bdb4711a8cf944fa364f66ef60a69c8dbbc1d00786fa8601d0  cgp-mlreal.jsonl
+21dcb2345321c6b2b26998bb3826e616483396e92fbe1bece3e9c9c841fbae64  party-ml0-18.jsonl
+c8c0eb4472f4319b406e98f3b3d68a9a9191880c1c34a6d9a32e43842b12a7e0  party-ml0-20.jsonl
+3341c07a993aab8d4da108a2054fcdd980a4346a00dd257d8ec2d9611cc96530  party-mlreal-18.jsonl
+a8c3940e90fd5f267b9e3936f99260a35b5dfbfd6bc66a7664371b4c02b68c59  party-mlreal-20.jsonl
+d7e8634099bfc81c1115f0c88d6809398036d07da8300b7debc3611549dc7c7f  repro-party.jsonl
+b707fa3f94e8a8021c7805ec71388b023aae5b2f1ed8715a4fd06323b3788afe  repro-solo.jsonl
+ad0ec940d44c0c7e38aacc5ce3a0b0841245b772dd655200e859f4a11fa8386f  repro63-party.jsonl
+3481f04a83b472b5b92ddf88eed4f257f513158c3afece1f974355ecc8efaec0  repro63-solo.jsonl
+a902770e37a81901a81c7882dcc567c6ea56ad8b7f601981bb2673058c79a4ba  solo-ml0.jsonl
+c609369202ae7ce6c8efb5ceec13806e211e4ec501003ff853cc84ddcca1d34c  solo-mlreal-stock60.jsonl
+0b7d2c9898087e1c634fc9db2bcdd9b0ffbd173f0660ceea678bfc92a6257a7b  solo-mlreal.jsonl
+270ba75e14bd058fc457d11b73836c7c356e446a7ec8780f538c848de7352a58  ally-ml0-summary.tsv
+3e4c68e677a408d0412480e6c02065970e05f0d6a46545d276b1256c08a58647  ally-mlreal-summary.tsv
+6441744a21d1172b3f124101083f878192d068ab61c9c1669b21044e8570b0a9  cg-ml0-summary.tsv
+b7d49503fad41c5a67eda479db71427049950827e4d6cc03cfe76c09eebfb6b2  cg-mlreal-stock60-summary.tsv
+9b999a296fc4b2190a7b25770dde5b2e4b7dbab67e28d8c64a8c95d7bb6d9663  cg-mlreal-summary.tsv
+8d2509447c3321f39a664c372799170914728e56a0bd3445008eaf104fbb7ac7  cgp-ml0-summary.tsv
+21cabed454f7606ab200b40326cdc63bb2dade18815bbaef12c08705e2cd45b0  cgp-mlreal-summary.tsv
+8690ea487b06925c6fa74182f824e7f533080140254543d9fc76bb0d0972acc8  party-ml0-summary.tsv
+bd84ab9594a255326d4d90e6184efeae95a8dbf7fe024d2562a530670512e841  party-mlreal-summary.tsv
+4a734e3ca0d4742274055ad129ef81895330debf9f5e5449a3c553b504e20217  solo-ml0-summary.tsv
+1549493d97f8a6995f46d2c50176cbc96a46e7946fc872a0b26d3483590972be  solo-mlreal-stock60-summary.tsv
+08832f6d2aec068b0dde8e8ccc3775ef524816acdd671e1881f6a344bd111a1b  solo-mlreal-summary.tsv
+26e634e32ada50fc4fefc0900e90d16644bc4777b23eb22bca1a4dd69240b5ac  equiv.json
+# Código (sha256 do estado final; lab61 e lab62 foram gerados por versões anteriores do make.py, que só não tinham os ramos MPally e C-g atrás de flag — diff eng61 → eng63 só acrescenta código atrás de flag; repro63-* prova a equivalência no lote principal):
+# 95d9694241fff5cdba20cb4e47743027d7e8fa832432bacae5afc2f41071c64a  make.py
+# 368050894cf3f66774b780f1a6efbec43951d85088cf397ead3c095c61d1a627  run.mjs
+# 6fac32c00282ce0bdf2e4b86039b78da04df9c805716b8b6d414cb3806b74822  equiv.mjs
+# 1e2e4fa9ec2d6382881231bd298b466838cc24b5d7ce7d05072174dbc1cc34c1  analyze.mjs
+# 06028fb2f20671334f5c2b1630356a25dee80d6f20599bc46f00b688dc24787f  harness.ts
+# 2d67ab4e99fd192bcd828078da3f30b4241d2815ca8fb77952c3264d2a846a8a  build.mjs

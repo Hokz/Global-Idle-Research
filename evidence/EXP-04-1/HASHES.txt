@@ -1,0 +1,29 @@
+EXP-04-1 — sha256 (2026-12-03 UTC). Motores: experiments/EXP-04-1/make.py sobre o snapshot 112a753f (exp041/eng) e sobre exp022/eng-heap-module (exp041/eng-heap). Bundles: build.mjs (EXP-04-1/harness.ts) -> lab, labheap, base (motor do snapshot); build-d13.mjs (EXP-02-2/harness.ts) -> d13-lab, d13-labheap.
+Comandos: bash cost.sh (cost.jsonl); bash cost2.sh (cost2.jsonl); bash cost3.sh, interrompido na rodada 3 de 5 — cost3.jsonl são as 64 linhas das rodadas 1 e 2 completas (rodada 1 na ordem P0→C-lim128, rodada 2 na inversa); node cost3-summary.mjs cost2.jsonl cost3.jsonl (cost3-summary.tsv); node lim128-traj.mjs d13-labheap (lim128-traj.json); POL=<C> node --cpu-prof prof.mjs d13-lab authored|ct1000 0 8 e analyze.mjs do EXP-02-2 (*.txt, *.cpuprofile.gz); audit.mjs (audit.json); MAPS=hall1,hall2,bend1 e MAPS=sewers,open,corridor1,corridor2 metrics.mjs lab 10 300 (metrics-a/b.jsonl); regroup.mjs (regroup.json); equiv.mjs base lab (equiv.json); analyze.mjs metrics-a metrics-b (metrics-summary.tsv).
+ec5b40c3cca732ff03cbc1f66e0954c51e394238aacac8061ea9c175b927a0b7  C-authored-0.cpuprofile.gz
+e2d91848d22df5f76915196505d952321f3a3dbcb268fa7e77f13c1926adec51  C-authored-0.txt
+98b8e23562f6dfa49acbaea459554df0e94073fa492610f60143595ace19141b  C-ct1000-0.cpuprofile.gz
+7e746e7361ddd6352d759a0582f86a8bcfab954ec6b1d83372d2cdb0d7ffa851  C-ct1000-0.txt
+27526650495c52c3b428e0fac1c3b0aa681eaa605de888f524e17c186123369f  Clim128-authored-0.cpuprofile.gz
+03cfd851b0293136befac04f9bc159ca0ebdb58a5c24d9a3b50a4ad32a13273f  Clim128-authored-0.txt
+09c841b57f32ae2bdc2a0c745a3229fe95a13e1dbf8bdaaa9dd8c122e49efeda  P0-authored-0.cpuprofile.gz
+e5ba67e3e51722754ecb5537a063608c9753b57674ad04535b1f6e9246b084fc  P0-authored-0.txt
+e8263ef202e972eeda9f2fa37317c697971c2f6304490a095ded5fd9144245f6  P0-ct1000-0.cpuprofile.gz
+833fc04ba84072446d6647f6b6bc84380bf22cac5bb9f2c29626cc4179d48321  P0-ct1000-0.txt
+192dcf0c5457ff36ab56474d26c625eb99f0a9bbce805c04861c23c8161bf476  audit.json
+05ef9a2335a12bc9fe93627df1ef0279492d6a9eda72c382aab4381d3686f21f  cost.jsonl
+6a521f9012a8671c7f1c41c613e82ac787c390a033a84701e12dac421760684b  cost2-summary.tsv
+bac6a734ff7d4154174525331f72c93a0b2adabb41cd346730b642bb58867512  cost2.jsonl
+64c78bab1010c1715982af2dc801c86824a03969aeda02d45bb0e62e56af254a  cost3-summary.tsv
+ac5df979c2e37e4af3f47a8d46b444f3cc0b5db9906b65fc448cc66dfd810cb2  cost3.jsonl
+4c6a9ee822d3b1b145c89fa9c4f20b1026924cc0905a2431d4d3af65c3d02c5d  equiv.json
+9da0dec6bed6b7134efe8d4b16f405d0acde59c708df1461dbeb8b182fe3bcd4  lim128-traj.json
+50b7d6c2ca866d5e1c4613e64fac6614f6aff9bf32e4716d3beb6b55dd4f1304  metrics-a.jsonl
+23eaf7b0dd946f3bfe10d70e6804cb1c44fff0661010ce9fcdb3213b64787a11  metrics-b.jsonl
+f13b2417037366333e4896113e096013c86bd6124b5f5ec4ccca13f3af99333b  metrics-summary.tsv
+026df13a51f1c06ffbe6f440449a62f1386b333683b26e52694970311035b164  regroup.json
+f8fb4b01fab305a99c4cf28b3fd5694da9b11741ec88a088b56f686a0c07f8b9  base.bundle.mjs
+83d59853409c9f6bb2e43967e26b46d922f40d836ce7a48b9916a45fe36d5f09  d13-lab.bundle.mjs
+8da81d9894d1fe92909a0f1e5c9d9f31f9bbf5c29581ce43e7ac13927e388f35  d13-labheap.bundle.mjs
+f07cf737864410a85e378a6b0559bac57c6e04dc8548265ee2ab44f4f0dfa9a9  lab.bundle.mjs
+9086666718b5c2967b07c8c210285583c42eaa12c6e9f386a955822f73562e54  labheap.bundle.mjs

@@ -1,0 +1,9 @@
+const __EXP_POOL__ = new Map<number, any>();
+function __EXP_SCRATCH__(n: number) {
+  let s = __EXP_POOL__.get(n);
+  if (!s) { s = { gen: 0, stamp: new Uint32Array(n), g: new Int32Array(n), parent: new Int32Array(n), closed: new Uint32Array(n),
+    hst: new Uint32Array(n), h: new Float64Array(n), goal: new Uint32Array(n), hf: [] as number[], hg: [] as number[], hid: [] as number[] }; __EXP_POOL__.set(n, s); }
+  s.gen = (s.gen + 1) >>> 0;
+  if (s.gen === 0) { s.stamp.fill(0); s.closed.fill(0); s.hst.fill(0); s.goal.fill(0); s.gen = 1; }
+  return s;
+}

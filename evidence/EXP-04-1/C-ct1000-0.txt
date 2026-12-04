@@ -1,0 +1,73 @@
+total 1465.1 ms
+--- self
+ 82.5%  stepToward d13-lab.bundle.mjs:821
+  4.6%  startStep d13-lab.bundle.mjs:1217
+  1.4%  beat d13-lab.bundle.mjs:2530
+  0.6%  takenBy.actor d13-lab.bundle.mjs:2465
+  0.5%  drain d13-lab.bundle.mjs:2394
+  0.5%  followerStep d13-lab.bundle.mjs:2490
+  0.5%  blockedNow d13-lab.bundle.mjs:2099
+  0.4%  play d13-lab.bundle.mjs:2674
+  0.4%  __chaseAny d13-lab.bundle.mjs:2441
+  0.4%  heuristic d13-lab.bundle.mjs:828
+  0.4%  normalRandom d13-lab.bundle.mjs:194
+  0.3%  positionOf d13-lab.bundle.mjs:1986
+  0.3%  commitTrailStep d13-lab.bundle.mjs:2013
+  0.3%  arriveOnTrail d13-lab.bundle.mjs:2021
+  0.2%  meleeGoals d13-lab.bundle.mjs:813
+  0.2%  chooseByStrategy d13-lab.bundle.mjs:2183
+  0.2%  toPredecessor d13-lab.bundle.mjs:2495
+  0.2%  __engaged d13-lab.bundle.mjs:2471
+  0.2%  recordDamage d13-lab.bundle.mjs:2230
+  0.2%  labelComponents d13-lab.bundle.mjs:2054
+  0.2%  (anon) d13-lab.bundle.mjs:2381
+  0.2%  takenBy d13-lab.bundle.mjs:2379
+  0.2%  simulatePartyHunt d13-lab.bundle.mjs:2905
+  0.2%  raw d13-lab.bundle.mjs:56
+  0.2%  selectCreatureTarget d13-lab.bundle.mjs:2283
+--- inclusive
+100.0%  advance d13-lab.bundle.mjs:3161
+100.0%  window prof.mjs:8
+100.0%  (anon) prof.mjs:1
+100.0%  (root) (native):0
+ 99.9%  simulatePartyHunt d13-lab.bundle.mjs:2905
+ 99.5%  play d13-lab.bundle.mjs:2674
+ 90.2%  beat d13-lab.bundle.mjs:2530
+ 85.4%  startStep d13-lab.bundle.mjs:1217
+ 82.9%  stepToward d13-lab.bundle.mjs:821
+ 77.3%  (anon) d13-lab.bundle.mjs:2546
+ 72.4%  __chaseAny d13-lab.bundle.mjs:2441
+ 10.0%  creatureStep d13-lab.bundle.mjs:2512
+  6.4%  selectStep d13-lab.bundle.mjs:2588
+  5.9%  selectTargetsForTick d13-lab.bundle.mjs:2295
+  5.8%  selectCreatureTarget d13-lab.bundle.mjs:2283
+  5.8%  (anon) d13-lab.bundle.mjs:2301
+  5.6%  untaunted d13-lab.bundle.mjs:2269
+  4.6%  blocked d13-lab.bundle.mjs:2311
+  4.5%  blockedNow d13-lab.bundle.mjs:2099
+  4.5%  blocked d13-lab.bundle.mjs:2606
+  2.3%  followerStep d13-lab.bundle.mjs:2490
+  2.2%  chaseStep d13-lab.bundle.mjs:1869
+  1.6%  blockedSwitch d13-lab.bundle.mjs:2254
+  1.5%  (anon) d13-lab.bundle.mjs:2256
+  1.1%  (anon) d13-lab.bundle.mjs:2664
+  1.1%  slotStep d13-lab.bundle.mjs:2663
+  1.1%  (anon) d13-lab.bundle.mjs:2532
+  0.9%  actionSlots d13-lab.bundle.mjs:1859
+  0.9%  (anon) d13-lab.bundle.mjs:2581
+  0.9%  attackStep d13-lab.bundle.mjs:2580
+  0.9%  takenBy.actor d13-lab.bundle.mjs:2465
+  0.7%  castAttack d13-lab.bundle.mjs:1701
+  0.5%  meleeAttack d13-lab.bundle.mjs:1312
+  0.5%  actorAttack d13-lab.bundle.mjs:1501
+  0.5%  drain d13-lab.bundle.mjs:2394
+  0.5%  arriveOnTrail d13-lab.bundle.mjs:2021
+  0.5%  takenBy d13-lab.bundle.mjs:2379
+  0.5%  candidatesFor d13-lab.bundle.mjs:2212
+  0.4%  reaches d13-lab.bundle.mjs:2082
+  0.4%  (anon) d13-lab.bundle.mjs:2214
+  0.4%  heuristic d13-lab.bundle.mjs:828
+  0.4%  normalRandom d13-lab.bundle.mjs:194
+  0.3%  commitTrailStep d13-lab.bundle.mjs:2013
+  0.3%  positionOf d13-lab.bundle.mjs:1986
+  0.3%  periodic d13-lab.bundle.mjs:2262

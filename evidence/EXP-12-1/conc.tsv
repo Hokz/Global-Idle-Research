@@ -1,0 +1,9 @@
+op_a	op_b	isolation	interleavings	violations
+close-split	start	none	10	2
+close-split	start	lock	2	0
+close-atomic	start	none	4	0
+close-atomic	start	lock	2	0
+claim-in-place	start	none	4	0
+claim-in-place	start	lock	2	0
+claim-delete-reinsert	start	none	10	4
+claim-delete-reinsert	start	lock	2	0

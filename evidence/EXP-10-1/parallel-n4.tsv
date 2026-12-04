@@ -1,0 +1,5 @@
+comp	W	wall_ms	per_process_ms_mean	speedup_vs_serial
+n4	1	1892	1836	1.00
+n4	2	2096	1980	1.81
+n4	4	2817	2658	2.69
+n4	8	5679	5246	2.67

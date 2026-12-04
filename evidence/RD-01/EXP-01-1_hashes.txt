@@ -1,0 +1,7 @@
+# EXP-01-1 revisão 2 (após Review HIGH)
+76dd22ae95f8b5d93c4662166b96c02cde6d2e9f651da0e34bf2a91b92c25bfc  EXP-01-1_results_deterministic.json
+(EXP-01-1_results.json inclui o bloco 'bench', que varia por máquina; o hash de reprodutibilidade é o do arquivo _deterministic)
+0134f41751d77e9b66a8ab5c497e818212f8308bd17232b7d1cb85d589f711ba  run.mjs
+bundle local do motor do GI (não versionado, contém código privado):
+992ec292a7e1377b6a25ebbefaa585bdf7001d0e99583d87d7af5007c62b8838  gi-engine.bundle.mjs
+esbuild 0.24.0; Node v22.23.5

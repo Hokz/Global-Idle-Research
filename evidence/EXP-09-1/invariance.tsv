@@ -1,0 +1,17 @@
+grupo	runs	diff_Cnet_V0	comparados_Cnet_V0	elegiveis_Cnet_V0	diff_Cfull_Cnet	elegiveis_Cfull_Cnet	diff_Cpol0_Cnet	elegiveis_Cpol0_Cnet	diff_Cstam0_Cnet	elegiveis_Cstam0_Cnet	CstamL==Cstam0	conserva
+n1	x1	rat	10	0	4923	0	0	0	0	0	0	0	10	10
+n1	x1	synA	10	0	8333	2270	0	2270	0	2270	0	634	10	10
+n1	x4	rat	10	0	108	0	0	0	0	0	0	0	10	10
+n1	x4	synA	10	0	208	66	0	66	0	66	0	66	10	10
+n2	x1	rat	10	0	7321	0	0	0	0	0	0	0	2	10
+n2	x1	synA	10	0	12443	3332	0	3332	0	3332	13	1179	2	10
+n2	x4	rat	10	0	571	0	0	0	0	0	0	0	10	10
+n2	x4	synA	10	0	978	272	0	272	0	272	0	272	10	10
+n3	x1	rat	10	0	8622	0	0	0	0	0	0	0	10	10
+n3	x1	synA	10	0	14716	3944	0	3944	0	3944	0	1307	10	10
+n3	x4	rat	10	0	1780	0	0	0	0	0	0	0	10	10
+n3	x4	synA	10	0	3012	837	0	837	0	837	0	837	10	10
+n4	x1	rat	10	0	9166	0	0	0	0	0	0	0	10	10
+n4	x1	synA	10	0	15655	4190	0	4190	0	4190	0	1251	10	10
+n4	x4	rat	10	0	2546	0	0	0	0	0	0	0	3	10
+n4	x4	synA	10	0	4302	1189	0	1189	0	1189	0	1189	3	10

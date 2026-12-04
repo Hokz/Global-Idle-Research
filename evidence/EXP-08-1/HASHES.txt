@@ -1,0 +1,31 @@
+# EXP-08-1 — evidência (R&D-08). Motor e domínio: PR #143 head e418e549179c843862dc1f4b4eba237ebcb5c16c (base = main ed317a8b), snapshot somente leitura em /home/user/research-local/rd8/s4 (tarball s4.tgz sha256 2c354618c35126839f69fd4846e54b21d0b825226db20bac347553c9572fca98, só disco local).
+# Bundle (só disco local): node experiments/EXP-08-1/build.mjs experiments/EXP-08-1/lab.ts lab.bundle.mjs  (shims em experiments/EXP-08-1/shim/; sha do bundle desta rodada: ff84c5e0…bbd2, depende do diretório de build)
+# Comandos: node run.mjs lab.bundle.mjs out grid 10 3600 ; ... parity 10 3600 ; ... partition 5 2400 ; ... bench 1 3600 ; node analyze.mjs out ; node killfrac.mjs lab.bundle.mjs out/killfrac.tsv (fração ponderada por Gold, base do estudo §4.4 e da RIP-0020)
+# RECORTE DETERMINÍSTICO: grid-det.json (grid.json sem engMs/settleMs), parity.json, partition.json e todos os .tsv são reprodutíveis byte a byte (Review HIGH rodada 1 reproduziu parity, partition e os TSV). grid.json e bench.json contêm tempos de relógio e não são reprodutíveis.
+# Node v22.23.5; 2026-12-04 UTC (rodada de correção do Review HIGH: analyze.mjs com retention/perhour/gold-nodown e grid-det)
+
+077616e0ea35db9a1ac17389389ff09ff8f52298938bc0255217b24b56755899  bench.json
+54bd4f0fe8401ea4bcad40c7c89050d074577ab8b27aab4b5eb163a2df75c1ff  grid-det.json
+1c5749880ae9d0670cf083b0bc04403418949018e80cac3a645d5328687644e6  grid.json
+afda6e17174984c7f12b18804dfad46801f8bbc83c753662155fa53fea8c83eb  parity.json
+9c5c9735f94afdebd05292be18c23ce0a5baed2d20c13a32cfbb1750b9fff578  partition.json
+a8926af6578d05a9c5ee6f6d88ce94dc79aedb52d4bb8f8fd4298803173ba188  conservation.tsv
+6bb0a2282828e434382aca65494224661083792849b38d5fc1715248663ddf2e  gold-nodown.tsv
+49dde437ef4da733053aa5666be7defcf95fe4baa5571173065a33e514a8ee07  gold-pooled.tsv
+54d12d878d9de58b1bc0161e0fccbf6c6c3fb6df3066fd585582d6c8562ea981  identity.tsv
+fa0cce29915ed0ab3b18fec4ff20f4a5659caa36b565ebb3faebb11f397aed9c  killfrac.tsv
+ea00967e9a720ed95476766b857691b643ee175660c209fec90fbf883c3a13fd  orders.tsv
+b5edddf64b8a79aed14adc9d0a5488fddf87a7897720b81431d2a2ec088f7cc9  perhour.tsv
+e3f11979f900a5d1eb7a153fdb44e329bd75230a6cd13d52970467418bb2571b  retention.tsv
+6235ae75300beedf9f6e7ef3b187534a963dc5d805eb76d262cb98af7657338b  stamina.tsv
+72abb5e4f7317695d5a8a43f66b6382cc7191267fb898a340a453125f790b87a  v0.tsv
+b455672a5c9a3de341d028f27e2c1bb43c94541129b5d1c1ba30bb9522af7bd0  experiments/EXP-08-1/harness.ts
+107a94b56aa1b25f7fd6a63fec5aa740c592253134cc0585a8ad9f5ad2470b9b  experiments/EXP-08-1/lab.ts
+7fab1ad187247ee5a38dda9de8c17b57a6887efe19df1e36a06b3884dfa08f59  experiments/EXP-08-1/settle.ts
+00cae47c4c957176be68bb7d8cec86f482f72576c51c54807df5079f8adb03f8  experiments/EXP-08-1/analyze.mjs
+3b2a09ada14b31f1f2a79d1b8940154c75e88b4601d954c67db0426123e45ac0  experiments/EXP-08-1/build.mjs
+e56353fdb63622277327678f787249550ce5dee86d316e9497656a8860ff1d0d  experiments/EXP-08-1/killfrac.mjs
+c209ca3edc5798b567bdf1f9ee20ca53249c7c831e6f77fa677d0d2db673eef4  experiments/EXP-08-1/run.mjs
+c5f495c1765c250acf8e4f6875efb97aafe28b80ca4c2dd1f01c205a98ea00f3  experiments/EXP-08-1/shim/empty.ts
+86971618a709c130c91b68dafdc5125ed9260d86e6756aa46bc7c6a785460782  experiments/EXP-08-1/shim/game-data.ts
+6a923a002ef253bb90afe0440d11cdfe4edca02ec5d7c8e7fa15498360b37a27  experiments/EXP-08-1/shim/shared.ts

@@ -1,0 +1,7 @@
+comp	loot	offsets	ms_p50_all	ms_p95_all	ms_worst_offset_2nd_largest	ms_max
+n1	rat	40	1.0	3.0	91.1	94.3
+n1	synA	2	53.1	78.4	91.2	92.3
+n2	rat	40	6.4	9.5	41.9	45.6
+n2	synA	6	5.6	32.8	36.0	40.2
+n4	rat	40	11.3	19.0	97.9	105.6
+n4	synA	18	8.7	59.8	89.4	101.3

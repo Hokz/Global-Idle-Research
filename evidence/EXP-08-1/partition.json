@@ -1,0 +1,232 @@
+[
+ {
+  "mult": 1,
+  "seed": "rd8-part-0",
+  "hashes": {
+   "1": {
+    "engine": "cc98d4e6a99f37d1",
+    "settle": "22b903b81b27a7a9",
+    "kills": 1501
+   },
+   "5": {
+    "engine": "cc98d4e6a99f37d1",
+    "settle": "22b903b81b27a7a9",
+    "kills": 1501
+   },
+   "30": {
+    "engine": "cc98d4e6a99f37d1",
+    "settle": "22b903b81b27a7a9",
+    "kills": 1501
+   }
+  },
+  "engineEqual": true,
+  "settleEqual": true
+ },
+ {
+  "mult": 1,
+  "seed": "rd8-part-1",
+  "hashes": {
+   "1": {
+    "engine": "5f61375dad8ec5f6",
+    "settle": "e027d73ca6f53fb9",
+    "kills": 1495
+   },
+   "5": {
+    "engine": "5f61375dad8ec5f6",
+    "settle": "e027d73ca6f53fb9",
+    "kills": 1495
+   },
+   "30": {
+    "engine": "5f61375dad8ec5f6",
+    "settle": "e027d73ca6f53fb9",
+    "kills": 1495
+   }
+  },
+  "engineEqual": true,
+  "settleEqual": true
+ },
+ {
+  "mult": 1,
+  "seed": "rd8-part-2",
+  "hashes": {
+   "1": {
+    "engine": "f6f0690e3095bf0d",
+    "settle": "71f32ec250c31f0a",
+    "kills": 1480
+   },
+   "5": {
+    "engine": "f6f0690e3095bf0d",
+    "settle": "71f32ec250c31f0a",
+    "kills": 1480
+   },
+   "30": {
+    "engine": "f6f0690e3095bf0d",
+    "settle": "71f32ec250c31f0a",
+    "kills": 1480
+   }
+  },
+  "engineEqual": true,
+  "settleEqual": true
+ },
+ {
+  "mult": 1,
+  "seed": "rd8-part-3",
+  "hashes": {
+   "1": {
+    "engine": "5dce007c069dafcb",
+    "settle": "321d0a4e8a693335",
+    "kills": 1481
+   },
+   "5": {
+    "engine": "5dce007c069dafcb",
+    "settle": "321d0a4e8a693335",
+    "kills": 1481
+   },
+   "30": {
+    "engine": "5dce007c069dafcb",
+    "settle": "321d0a4e8a693335",
+    "kills": 1481
+   }
+  },
+  "engineEqual": true,
+  "settleEqual": true
+ },
+ {
+  "mult": 1,
+  "seed": "rd8-part-4",
+  "hashes": {
+   "1": {
+    "engine": "ff99d2d1c6a2ab12",
+    "settle": "90f4ff1f17134d90",
+    "kills": 1533
+   },
+   "5": {
+    "engine": "ff99d2d1c6a2ab12",
+    "settle": "90f4ff1f17134d90",
+    "kills": 1533
+   },
+   "30": {
+    "engine": "ff99d2d1c6a2ab12",
+    "settle": "90f4ff1f17134d90",
+    "kills": 1533
+   }
+  },
+  "engineEqual": true,
+  "settleEqual": true
+ },
+ {
+  "mult": 4,
+  "seed": "rd8-part-0",
+  "hashes": {
+   "1": {
+    "engine": "5bf5782a381093f9",
+    "settle": "62af15971b078020",
+    "kills": 828
+   },
+   "5": {
+    "engine": "5bf5782a381093f9",
+    "settle": "62af15971b078020",
+    "kills": 828
+   },
+   "30": {
+    "engine": "5bf5782a381093f9",
+    "settle": "62af15971b078020",
+    "kills": 828
+   }
+  },
+  "engineEqual": true,
+  "settleEqual": true
+ },
+ {
+  "mult": 4,
+  "seed": "rd8-part-1",
+  "hashes": {
+   "1": {
+    "engine": "1054e37a9af3fd38",
+    "settle": "73a6cf29720028f6",
+    "kills": 551
+   },
+   "5": {
+    "engine": "1054e37a9af3fd38",
+    "settle": "73a6cf29720028f6",
+    "kills": 551
+   },
+   "30": {
+    "engine": "1054e37a9af3fd38",
+    "settle": "73a6cf29720028f6",
+    "kills": 551
+   }
+  },
+  "engineEqual": true,
+  "settleEqual": true
+ },
+ {
+  "mult": 4,
+  "seed": "rd8-part-2",
+  "hashes": {
+   "1": {
+    "engine": "66393c0acc668b7f",
+    "settle": "02217e59409bbf2b",
+    "kills": 459
+   },
+   "5": {
+    "engine": "66393c0acc668b7f",
+    "settle": "02217e59409bbf2b",
+    "kills": 459
+   },
+   "30": {
+    "engine": "66393c0acc668b7f",
+    "settle": "02217e59409bbf2b",
+    "kills": 459
+   }
+  },
+  "engineEqual": true,
+  "settleEqual": true
+ },
+ {
+  "mult": 4,
+  "seed": "rd8-part-3",
+  "hashes": {
+   "1": {
+    "engine": "c816bc90862e2506",
+    "settle": "1810b0b7ad679279",
+    "kills": 470
+   },
+   "5": {
+    "engine": "c816bc90862e2506",
+    "settle": "1810b0b7ad679279",
+    "kills": 470
+   },
+   "30": {
+    "engine": "c816bc90862e2506",
+    "settle": "1810b0b7ad679279",
+    "kills": 470
+   }
+  },
+  "engineEqual": true,
+  "settleEqual": true
+ },
+ {
+  "mult": 4,
+  "seed": "rd8-part-4",
+  "hashes": {
+   "1": {
+    "engine": "519d92adaedddf49",
+    "settle": "c55a0030d9a173c7",
+    "kills": 594
+   },
+   "5": {
+    "engine": "519d92adaedddf49",
+    "settle": "c55a0030d9a173c7",
+    "kills": 594
+   },
+   "30": {
+    "engine": "519d92adaedddf49",
+    "settle": "c55a0030d9a173c7",
+    "kills": 594
+   }
+  },
+  "engineEqual": true,
+  "settleEqual": true
+ }
+]

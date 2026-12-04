@@ -1,0 +1,10 @@
+4b6bc3b7570025fbdbaaa57b102c53fa718f334318fc427df335c100755b18eb  capacity.tsv
+a5f00e86b95912ce3670b0c5f50376cfae2ff15b6ad7ff0933e8b91dd7b149ac  invariance.tsv
+1fd9c31ca44e14607d7c5df6b8907e6f1fb798f25b24f5f40056041229f7c44f  parity.tsv
+89fc55db31c49458075d01f96fe80a47c60b930b62919417a9c0bc78305481a3  partition.tsv
+fe4eec82141e5d6f03571a767f14ebe2361ffa4f72bd76b82c02e51b4af64810  shrink.tsv
+dce7f69e168a4c876e4c97530af09307b4941b968ee84c741fe5ce0d677da1d7  stamina.tsv
+0e8720e42732d77d5e61e2f6de389225bdcbc5753e9f2150c17091d08a887178  grid9-det.json
+beab98f1b3edb982870f748a722c06d3232397de5e9b997fd0261227aae497ea  parity9.json
+64911f16b194348e6c1e7d76e31cf7c08bc4e7da49499818abd3ee73091b6105  partition9.json
+# Rodada 2 (correções da Review HIGH rodada 1), 2026-12-04T01:38Z. grid9-det.json = grid9.json (sem tempos de relógio: idêntico byte a byte em duas execuções). Bundle: cd experiments/EXP-09-1 && node ../EXP-08-1/build.mjs lab.ts lab.bundle.mjs (sha256 56aba80c66e11ac69fd8b2fd38058526e8cf2bf8ad638274c4d75f71c5964c06). harness.ts, settle.ts e shim/ são os do EXP-08-1, inalterados.

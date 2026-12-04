@@ -1,0 +1,26 @@
+{
+ "micro|A|ok": {
+  "pass": 1,
+  "fail": 0
+ },
+ "micro|A|neg": {
+  "pass": 0,
+  "fail": 1
+ },
+ "micro|B|ok": {
+  "pass": 1,
+  "fail": 0
+ },
+ "micro|B|neg": {
+  "pass": 1,
+  "fail": 0
+ },
+ "micro|C|ok": {
+  "pass": 1,
+  "fail": 0
+ },
+ "micro|C|neg": {
+  "pass": 1,
+  "fail": 0
+ }
+}

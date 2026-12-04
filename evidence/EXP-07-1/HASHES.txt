@@ -1,0 +1,74 @@
+# EXP-07-1 — evidência (R&D-07). Motor: main ed317a8b (packages/game-engine igual a ea111dbd; cópia em /home/user/research-local/gi-main-ea111, só disco local).
+# Cópia do laboratório: python3 experiments/EXP-07-1/make.py <ea111dbd/packages/game-engine/src> eng71
+# Bundles (só disco local): node experiments/EXP-07-1/build.mjs experiments/EXP-07-1/harness.ts lab71.bundle.mjs eng71/index.ts ; idem base.bundle.mjs com o motor sem patch ; healpos.bundle.mjs: node experiments/EXP-07-1/build.mjs experiments/EXP-07-1/healpos.ts healpos.bundle.mjs eng71 (o DIRETÓRIO eng71, não eng71/index.ts). O sha de um bundle depende do diretório de build (comentários de caminho).
+# Ordem: NO_TAUNT=1 (nível 18; Exeta Res só a partir do 20) ou 0 (nível 20) ONLY_LEVELS=18|20 ONLY_RNG=shared|role [ML=real] node run.mjs <lab71> order-<ml>-<nível>-<sorteio>.jsonl order 20 600   (scripts: experiments/EXP-07-1/rerun.sh e rerun2.sh)
+# Cura: NO_TAUNT=1 ONLY_LEVELS=18 [ML=real] ... heal-<ml>-18.jsonl heal 20 600 ; nível 20 (rodada anterior, Knight com taunt): ONLY_LEVELS=20 [ML=real] ... heal-<ml>-20.jsonl heal
+# Perfis: ONLY_LEVELS=18|20 [ML=real] ... prof-<ml>-<nível>.jsonl profiles 20 600 (braço 'taunt' do nível 18 fora do contrato, não usado) ; ONLY_PROFILES=R100c0 ONLY_LEVELS=20 [ML=real] ... prof-r0-<ml>-20.jsonl profiles
+# Controles: node equiv.mjs base.bundle.mjs lab71.bundle.mjs equiv.json ; node healpos.bundle.mjs > healpos.json
+# Resumos: node analyze.mjs order order-ml0-*.jsonl > order-ml0-summary.tsv ; idem order-real-* > order-mlreal-summary.tsv ; node analyze.mjs effects order-*.jsonl > effects.tsv ; node analyze.mjs order heal-*.jsonl > heal-summary.tsv
+#          node analyze.mjs profiles prof-ml0-*.jsonl > prof-ml0-summary.tsv (idem real; prof-r0-* > prof-r0-summary.tsv) ; node analyze.mjs taunt prof-ml0-20.jsonl prof-real-20.jsonl prof-r0-*.jsonl > taunt-pairs.tsv
+#          node pairs.mjs heal heal-*.jsonl > pairs-heal.tsv ; node pairs.mjs fase order-*.jsonl > pairs-fase.tsv
+# Reprodução: as rodadas order de nível 20 refeitas reproduzem as anteriores em 5.760/5.760 sha.
+# Código do laboratório (sha256):
+# 56f46bb3c8ee77cd788bb8a42597db5355978a605eca90d0005073e57071cbc5  make.py
+# 34b0a8650da5ed165157f698770a6ef0963ab74c4afe0c7e04dc105c9e5b05e2  harness.ts
+# 2d67ab4e99fd192bcd828078da3f30b4241d2815ca8fb77952c3264d2a846a8a  build.mjs
+# e1f645de1211c92be8fb13e4fb255e12c5b9bd862af307fb78f346376f5e0f25  run.mjs
+# 0ce52e95376f1021e635be6062afa7c2d14c9e578d50de43dee1194ebb7464b0  equiv.mjs
+# 2a3a232af006491d4daac944f00d99b9cf97e9437e5c4873fa5ef82cbaa29635  analyze.mjs
+# 2829fdeddb4a20e8f6efff66158b2471dfcef60235175c484fdb65e704b9da95  pairs.mjs
+# ac272ed6116ed3e55cfc266fc1b154f6391c786932e6658f98e5d2b010600279  healpos.ts
+# fd91e7db64f38466efd2da21b7b1faaeb446143f94c6712afe20a3c9133d4ab6  lab71.bundle.mjs
+# 9fac7d0a1bd36ca11623c19aca8c3e222d1c4cf8966be777bc71bb9989d5e261  base.bundle.mjs
+# ff8fd58d770e32959d5fe00d3b73188df65668df0702cac4a3c20dbf514d6c82  healpos.bundle.mjs
+# 77bf88accc34ff1b7f8f10cf67a57f189e7d66d7a2b7bb0a13ce380e12a4a7eb  rerun.sh
+# 69ae90c9723e57278822791230f2821686e4cd8b8eaf3259cdc0193ff8ad37c5  rerun2.sh
+# Motor BASE do GI (ea111dbd, sem remendo) (sha256):
+# 849abc7b2f1e801edd74bcdb3ed473f972c6eec688b22d036e5d1b6c8a663203  party-targeting.ts
+# 9ef5d740728dfbb6469b7081bc386e4046a47849aa37266bd0027a07af89ca10  party-hunt.ts
+# bfc8ee32a15c4d0f8d340de3c3a47687597c750eec72d8f1735154ffa11aa7c3  party-space.ts
+# 8d586cc6329c108c1d9b7298c33bb9573d452f661295f9bb68d004a1d53d2b25  kit.ts
+# 80d4f9c5c150bb14bbd7cfb88ae2b94625565531854b6a7d9d07b2483e32df3a  hunt.ts
+# Motor REMENDADO (eng71) (sha256):
+# b3950ee399c5f56b132536b977b66653654dbe189979f99a10cdb15566af9b7b  eng71/party-targeting.ts
+# 29cd1ee4dc871df454defc5b5efaeaada9cf146d21fa0389a2fb17bc5fffa35f  eng71/party-hunt.ts
+# bfc8ee32a15c4d0f8d340de3c3a47687597c750eec72d8f1735154ffa11aa7c3  eng71/party-space.ts
+# 8d586cc6329c108c1d9b7298c33bb9573d452f661295f9bb68d004a1d53d2b25  eng71/kit.ts
+# 86b3596c110b855b0603255478ad0fb7106157ad312fba58ba9b66cf374db4a4  eng71/hunt.ts
+53b47209cdf9ea7c5254c63a2507e26e065fa82ed3d7bf9442b7cea3d5228446  heal-ml0-18.jsonl
+d9d45d7a0172dd422ae07f26d45887d56b7be8417cdb4241b1346245b30506c8  heal-ml0-20.jsonl
+b6bdf75dd8f65b1226e0a7f998edfedbf8bf2ae38b5093728e7a05d13ec2c595  heal-real-18.jsonl
+cd3f2a29119e101493a368b01e78b2da22873eda17f2582a2b8d834648eb32a1  heal-real-20.jsonl
+f6cc6a9c98dacab152a83ba68e40943666d28418d9ebe95460d13248fb56a9f2  order-ml0-18-role.jsonl
+1612a6ef766fd84480aee1c2f0cebaa25e00f0b6d00f1fd65c8a40cf2fec549c  order-ml0-18-shared.jsonl
+c59fa3bd16884c64d4496522b6444821006d2b02fe36e085c1b8942693faf66f  order-ml0-20-role.jsonl
+54688b81903c3e36b6eadc2225748f2c4cca12b3ab8ca5c38a65c0700d24523b  order-ml0-20-shared.jsonl
+1c4cfaad2ddc935d70dda1d738e7f5668b1ab46cd52ce2394259b8a3ed11e5bb  order-real-18-role.jsonl
+e6c1084907f790ecddef952c337179da7c092e38c83cd0e2dc8c88b789e50572  order-real-18-shared.jsonl
+09195505b243bbf0c18256cc88c85cf0465faacd14b3e3e95f5f4385a722ee43  order-real-20-role.jsonl
+2c492751933d908786d28d31d65c60af250f0b098b333f151b1810a8a376fe82  order-real-20-shared.jsonl
+69e4bf743e4e5e8e0f47b80aa61f1e99a65e28de65088dd207658b3e84f4c7a8  prof-ml0-18.jsonl
+0f28e2ea8662f82b6f40a345c34dfc5c810d84df54bef27335223e84d24778c5  prof-ml0-20.jsonl
+784124fe1338b8698c2cbfac4f5601b8e0fb0d1daa1bfcaaa15da51297d76eba  prof-r0-ml0-20.jsonl
+27cd92ae6db2e3f4de656720a169d1e5d2dd72f40c4fc34b287f93134217e755  prof-r0-real-20.jsonl
+407cf5d8c685115e7d8eca7ce0fe4a9935beb1685ef39fab69fe1d23083b449f  prof-real-18.jsonl
+18435b1bc5e8499d71387301fb11b162f124793b36ee56d3b585cb80e07030c2  prof-real-20.jsonl
+be43a12d9c75363420bd75559ee71b50486f812b417ea34c903ad78dbfb00040  effects.tsv
+022e2874edcfc9129e03a374d462a79fed65a38d0d1d8bd8927fa509f18c27a8  heal-summary.tsv
+f32400481d4e902e44f03e2af24e953c9962d0d26ff2dd8eb86e060a1ffd859a  order-ml0-summary.tsv
+5a8b4660ebb3886adf30cb388d6f3da2a8433d77a72746887c4dc2b9e0094792  order-mlreal-summary.tsv
+17e2b26e2206846373d43e90918068223597ec26e13998826591982d8d59bd56  pairs-fase.tsv
+e3f2e49bec7aa37430eff08540b4b896b6acb4e2be6b99ccc4903002188a7b1f  pairs-heal.tsv
+6071274e04e5c5115dd11ccffbe8bae44393c0e42dcfde93a99bf468343b8992  prof-ml0-summary.tsv
+6297c41e68e9a957ada4522ca369e23a472353127e136e437e23a97308cf56bf  prof-mlreal-summary.tsv
+e2a0bb871238e05da4a875dabfec6feef1f2a9f4ea251979559f7ca605eb5755  prof-r0-summary.tsv
+af22f9d49fe99b5d2bd062285936b19caf848ce84120c614ee57a4d7adabec0c  taunt-pairs.tsv
+31eea70fb5e53544bb77aad4a2572a37fa59bc94e6b216c68d552b65b395cd76  equiv.json
+0964cbad8992b016f2e2c6a07e8bd960182168709c2aed35dae7d67163d34d62  healpos.json
+f99f886c4d4f3941a7dc437a294c9d6c97d271b957bbfcd3234b45f0181aa2d4  fora-do-contrato/LEIAME.md
+0fd48fb23c745135f5a4aed8d89062f4b4ef3ab00cebcc920920e9bd1519d711  fora-do-contrato/heal-ml0-18.jsonl
+d51095db624d0b6ebf594ea0bdf9400178a991aa2dc54a7b361aeb8686d7c61e  fora-do-contrato/heal-real-18.jsonl
+6aababa41b4c783e23b28538dbc49f7fda7a4075b8507e6e433f74824c5f7b89  fora-do-contrato/order-ml0-18-role.jsonl
+36ab0fdd4cedc416d75e229e4679a3adcdf0d7bd7760c35926d60220bf4f7b0d  fora-do-contrato/order-ml0-18-shared.jsonl
+5ee3a88050d0a6f53ec7bc371ef02a930c130a4393471f88945727a0dc6c2f43  fora-do-contrato/order-real-18-role.jsonl
+4c619931ec2610dd26183fa2506b9ecdd7b72c74fa128b315652f50cce901a7e  fora-do-contrato/order-real-18-shared.jsonl

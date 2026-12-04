@@ -1,0 +1,52 @@
+  // ── EXP-02-2 variante do laboratório (não é código do GI): heap binário com a MESMA ordem total
+  //    (f, g, índice), heurística guardada por nó e conjunto fechado; reinserção só com g estritamente menor.
+  const W = map.width;
+  const N = W * map.height;
+  const s = __EXP_SCRATCH__(N);
+  const gen = s.gen;
+  for (const id of goalIds) s.goal[id] = gen;
+  const H = (id: number): number => {
+    if (s.hst[id] === gen) return s.h[id]!;
+    const x = id % W, y = Math.floor(id / W);
+    let b = Infinity;
+    for (const goal of here) { const e = (Math.abs(goal.x - x) + Math.abs(goal.y - y)) * NORMAL_WALK_COST; if (e < b) b = e; }
+    s.hst[id] = gen; s.h[id] = b; return b;
+  };
+  const hf = s.hf, hg = s.hg, hid = s.hid; hf.length = 0; hg.length = 0; hid.length = 0;
+  const less = (i: number, j: number) => hf[i]! < hf[j]! || (hf[i] === hf[j] && (hg[i]! < hg[j]! || (hg[i] === hg[j] && hid[i]! < hid[j]!)));
+  const swap = (i: number, j: number) => { let t = hf[i]!; hf[i] = hf[j]!; hf[j] = t; t = hg[i]!; hg[i] = hg[j]!; hg[j] = t; t = hid[i]!; hid[i] = hid[j]!; hid[j] = t; };
+  const push = (f: number, gg: number, id: number) => { hf.push(f); hg.push(gg); hid.push(id); let i = hf.length - 1; while (i > 0) { const p = (i - 1) >> 1; if (!less(i, p)) break; swap(i, p); i = p; } };
+  const pop = (): number => { const n = hf.length - 1; swap(0, n); hf.pop(); const gg = hg.pop()!; const id = hid.pop()!; let i = 0; const m = hf.length; for (;;) { const l = 2 * i + 1, r = l + 1; let b = i; if (l < m && less(l, b)) b = l; if (r < m && less(r, b)) b = r; if (b === i) break; swap(i, b); i = b; } __POPG__ = gg; return id; };
+  let __POPG__ = 0;
+  s.stamp[start] = gen; s.g[start] = 0; s.parent[start] = -1;
+  push(H(start), 0, start);
+  let expanded = 0;
+  while (expanded < limit) {
+    let best = -1, bestG = 0;
+    while (hf.length > 0) { const id = pop(); if (s.closed[id] === gen || __POPG__ !== s.g[id]) continue; best = id; bestG = __POPG__; break; }
+    if (best < 0) break;
+    s.closed[best] = gen;
+    expanded += 1;
+    if (s.goal[best] === gen) {
+      let node = best;
+      while (s.parent[node] !== start) { const previous = s.parent[node]!; if (previous < 0) return null; node = previous; }
+      return { x: node % W, y: Math.floor(node / W), z: from.z };
+    }
+    const bx = best % W, by = Math.floor(best / W);
+    for (const [dx, dy] of STEPS) {
+      const nx = bx + dx, ny = by + dy;
+      const candidate = { x: nx, y: ny, z: from.z };
+      if (!canOccupy(map, candidate)) continue;
+      const id = tileIndex(map, nx, ny);
+      const goal = s.goal[id] === gen;
+      if (!goal && !canPathThrough(map, candidate)) continue;
+      if (!goal && blocked(candidate)) continue;
+      const tentative = bestG + stepCost(dx, dy);
+      if (s.stamp[id] !== gen || tentative < s.g[id]!) {
+        s.stamp[id] = gen; s.g[id] = tentative; s.parent[id] = best;
+        push(tentative + H(id), tentative, id);
+      }
+    }
+  }
+  return null;
+}

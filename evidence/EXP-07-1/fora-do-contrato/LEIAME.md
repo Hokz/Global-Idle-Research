@@ -1,0 +1,2 @@
+# Fora do contrato (registro)
+Primeira rodada do nível 18 (modos `order` e `heal`) com o Knight **com** Exeta Res. O contrato dá o taunt só a partir do nível 20 (`PHASE_4_SPEC.md` :1360, :1735). A Review HIGH (rodada 1, MAJOR-1) apontou; o nível 18 foi refeito com `NO_TAUNT=1` (arquivos no diretório de cima). Não usados no estudo. O braço "taunt" do nível 18 em `prof-ml0-18.jsonl` e `prof-real-18.jsonl` (diretório de cima) está na mesma situação e também não é usado; o braço "sem taunt" desses arquivos é válido.

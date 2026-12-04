@@ -1,0 +1,7 @@
+comp	loot	kills_1h	drops_1h	per_member_ms_p50	shared_ms_p50	per_member_us_per_drop	shared_us_per_drop	pool_distinct_keys
+n1	rat	1221	461	2.890	2.332	6.27	5.06	1
+n1	synA	29	20	0.106	0.067	5.31	3.35	5
+n2	rat	1787	689	3.267	2.145	4.74	3.11	1
+n2	synA	194	127	1.063	0.404	8.37	3.18	7
+n4	rat	2421	945	8.127	4.662	8.60	4.93	1
+n4	synA	849	584	19.739	1.818	33.80	3.11	8

@@ -1,0 +1,1921 @@
+arm	seed	case	hp0	mana0	triggers	first_hp_tick	first_mana_tick	ticks_with_multi_triggers	same_actor_hp_mana_tick	partition	hash_k1
+base	seed0	solo-S-x2	3	3	2	115	55	0	0	EQUAL	00af985fb32551fe
+base	seed0	solo-S-x3	3	3	2	94	52	0	0	EQUAL	97538946a4a78b34
+base	seed0	solo-D-x2	3	3	2	115	55	0	0	EQUAL	00af985fb32551fe
+base	seed0	solo-D-x3	3	3	2	94	52	0	0	EQUAL	97538946a4a78b34
+base	seed0	solo-K-x2	3	3	2	171	93	0	0	EQUAL	f2fa2fc6dbb261f9
+base	seed0	solo-K-x3	3	3	2	117	71	0	0	EQUAL	dccd8fbbf4027989
+base	seed0	party-KDS-x3	3	3	6	141	81	0	0	EQUAL	64e63b31ade1d808
+base	seed0	party-KS-x3	3	3	4	119	77	0	0	EQUAL	8534fd797af2dd6c
+base	seed0	solo-S-x2	0	3	1		55	0	0	EQUAL	5a1167fad64963ef
+base	seed0	solo-S-x3	0	3	1		52	0	0	EQUAL	a7688ce8e30b389a
+base	seed0	solo-D-x2	0	3	1		55	0	0	EQUAL	5a1167fad64963ef
+base	seed0	solo-D-x3	0	3	1		52	0	0	EQUAL	a7688ce8e30b389a
+base	seed0	solo-K-x2	0	3	1		93	0	0	EQUAL	3ac4279e8f0b78da
+base	seed0	solo-K-x3	0	3	1		71	0	0	EQUAL	bd5e0cbbc106a3c5
+base	seed0	party-KDS-x3	0	3	3		81	0	0	EQUAL	42a9ec17284f85aa
+base	seed0	party-KS-x3	0	3	2		77	0	0	EQUAL	a21613c23599630f
+base	seed0	solo-S-x2	3	0	1	117		0	0	EQUAL	811245e5906b4282
+base	seed0	solo-S-x3	3	0	1	72		0	0	EQUAL	3dbfadd1d64e1b13
+base	seed0	solo-D-x2	3	0	1	117		0	0	EQUAL	811245e5906b4282
+base	seed0	solo-D-x3	3	0	1	72		0	0	EQUAL	3dbfadd1d64e1b13
+base	seed0	solo-K-x2	3	0	1	135		0	0	EQUAL	f73563e45c116134
+base	seed0	solo-K-x3	3	0	1	107		0	0	EQUAL	50c06d34fe8ed8c2
+base	seed0	party-KDS-x3	3	0	3	120		0	0	EQUAL	6f9dbcd604f59074
+base	seed0	party-KS-x3	3	0	2	106		0	0	EQUAL	b94a2aa5ed431f53
+base	seed1	solo-S-x2	3	3	2	130	56	0	0	EQUAL	c5a167a07dbc4d88
+base	seed1	solo-S-x3	3	3	2	90	54	0	0	EQUAL	0aab0f7e2de2067e
+base	seed1	solo-D-x2	3	3	2	130	56	0	0	EQUAL	c5a167a07dbc4d88
+base	seed1	solo-D-x3	3	3	2	90	54	0	0	EQUAL	0aab0f7e2de2067e
+base	seed1	solo-K-x2	3	3	2	168	102	0	0	EQUAL	188cea88c3e36526
+base	seed1	solo-K-x3	3	3	2	98	62	0	0	EQUAL	ee68091956832f87
+base	seed1	party-KDS-x3	3	3	6	194	82	0	0	EQUAL	1f629d502ca1c14e
+base	seed1	party-KS-x3	3	3	4	123	64	0	0	EQUAL	a1e184bf5c291870
+base	seed1	solo-S-x2	0	3	1		56	0	0	EQUAL	9879c49e9e8e92c2
+base	seed1	solo-S-x3	0	3	1		54	0	0	EQUAL	09117ba470e5cb4f
+base	seed1	solo-D-x2	0	3	1		56	0	0	EQUAL	9879c49e9e8e92c2
+base	seed1	solo-D-x3	0	3	1		54	0	0	EQUAL	09117ba470e5cb4f
+base	seed1	solo-K-x2	0	3	1		102	0	0	EQUAL	20d6b635123a1cf1
+base	seed1	solo-K-x3	0	3	1		62	0	0	EQUAL	cc4336150323cdf5
+base	seed1	party-KDS-x3	0	3	3		82	0	0	EQUAL	7daadb448d88ade6
+base	seed1	party-KS-x3	0	3	2		64	0	0	EQUAL	1762d5789d7e52ac
+base	seed1	solo-S-x2	3	0	1	110		0	0	EQUAL	cb5aaaaee3b0ad26
+base	seed1	solo-S-x3	3	0	1	77		0	0	EQUAL	7f5c8bc709f113a4
+base	seed1	solo-D-x2	3	0	1	110		0	0	EQUAL	cb5aaaaee3b0ad26
+base	seed1	solo-D-x3	3	0	1	77		0	0	EQUAL	7f5c8bc709f113a4
+base	seed1	solo-K-x2	3	0	1	140		0	0	EQUAL	241132879075f3f0
+base	seed1	solo-K-x3	3	0	1	94		0	0	EQUAL	d480a1cd3dc33de6
+base	seed1	party-KDS-x3	3	0	3	165		0	0	EQUAL	1b215c095853f6e8
+base	seed1	party-KS-x3	3	0	2	108		0	0	EQUAL	fed5ad5d1add88a0
+base	seed2	solo-S-x2	3	3	2	118	62	0	0	EQUAL	ec5f8aefd6e5e4ea
+base	seed2	solo-S-x3	3	3	2	83	49	0	0	EQUAL	0a3154e5887bf0bf
+base	seed2	solo-D-x2	3	3	2	118	62	0	0	EQUAL	ec5f8aefd6e5e4ea
+base	seed2	solo-D-x3	3	3	2	83	49	0	0	EQUAL	0a3154e5887bf0bf
+base	seed2	solo-K-x2	3	3	2	169	97	0	0	EQUAL	9aaab3c6c41a47d3
+base	seed2	solo-K-x3	3	3	2	118	60	0	0	EQUAL	558e999b08afeec2
+base	seed2	party-KDS-x3	3	3	6	143	81	0	0	EQUAL	22e81f2d38647f0d
+base	seed2	party-KS-x3	3	3	4	119	65	0	0	EQUAL	03799ab36bea3ccb
+base	seed2	solo-S-x2	0	3	1		62	0	0	EQUAL	d1970f7b6b12a816
+base	seed2	solo-S-x3	0	3	1		49	0	0	EQUAL	a62968dfdc14ec5a
+base	seed2	solo-D-x2	0	3	1		62	0	0	EQUAL	d1970f7b6b12a816
+base	seed2	solo-D-x3	0	3	1		49	0	0	EQUAL	a62968dfdc14ec5a
+base	seed2	solo-K-x2	0	3	1		97	0	0	EQUAL	71e6f95d0e5db461
+base	seed2	solo-K-x3	0	3	1		60	0	0	EQUAL	b3042f0c8d7c5fc2
+base	seed2	party-KDS-x3	0	3	3		81	0	0	EQUAL	5c1159783ed7e637
+base	seed2	party-KS-x3	0	3	2		65	0	0	EQUAL	d7f33a8e41c884fc
+base	seed2	solo-S-x2	3	0	1	103		0	0	EQUAL	5b2f4a6888c98ac0
+base	seed2	solo-S-x3	3	0	1	75		0	0	EQUAL	1ac75625b30df970
+base	seed2	solo-D-x2	3	0	1	103		0	0	EQUAL	5b2f4a6888c98ac0
+base	seed2	solo-D-x3	3	0	1	75		0	0	EQUAL	1ac75625b30df970
+base	seed2	solo-K-x2	3	0	1	134		0	0	EQUAL	ec61b30e612d2a29
+base	seed2	solo-K-x3	3	0	1	96		0	0	EQUAL	0df9debd427650bb
+base	seed2	party-KDS-x3	3	0	3	101		0	0	EQUAL	5bd3e3ea2f6e3937
+base	seed2	party-KS-x3	3	0	2	116		0	0	EQUAL	b06fd424ec257160
+base	seed3	solo-S-x2	3	3	2	109	67	0	0	EQUAL	303feb23e31f2150
+base	seed3	solo-S-x3	3	3	2	97	56	0	0	EQUAL	19a82459fb92c239
+base	seed3	solo-D-x2	3	3	2	109	67	0	0	EQUAL	303feb23e31f2150
+base	seed3	solo-D-x3	3	3	2	97	56	0	0	EQUAL	19a82459fb92c239
+base	seed3	solo-K-x2	3	3	2	152	69	0	0	EQUAL	6730dc703b54cd55
+base	seed3	solo-K-x3	3	3	2	105	55	0	0	EQUAL	e8efbd8f0025e82b
+base	seed3	party-KDS-x3	3	3	6	131	81	0	0	EQUAL	54def96c3d161c45
+base	seed3	party-KS-x3	3	3	4	126	80	0	0	EQUAL	5bad31f457bbb39a
+base	seed3	solo-S-x2	0	3	1		67	0	0	EQUAL	8c12c133283c1505
+base	seed3	solo-S-x3	0	3	1		56	0	0	EQUAL	b09db946e9f5bcee
+base	seed3	solo-D-x2	0	3	1		67	0	0	EQUAL	8c12c133283c1505
+base	seed3	solo-D-x3	0	3	1		56	0	0	EQUAL	b09db946e9f5bcee
+base	seed3	solo-K-x2	0	3	1		69	0	0	EQUAL	b96f393a39d40b12
+base	seed3	solo-K-x3	0	3	1		55	0	0	EQUAL	ff0c1e4785c68b07
+base	seed3	party-KDS-x3	0	3	3		81	0	0	EQUAL	da3f987f1e291848
+base	seed3	party-KS-x3	0	3	2		80	0	0	EQUAL	0a63570cc3bd8905
+base	seed3	solo-S-x2	3	0	1	102		0	0	EQUAL	e0876ef441d49162
+base	seed3	solo-S-x3	3	0	1	74		0	0	EQUAL	6faec98c3b1ef518
+base	seed3	solo-D-x2	3	0	1	102		0	0	EQUAL	e0876ef441d49162
+base	seed3	solo-D-x3	3	0	1	74		0	0	EQUAL	6faec98c3b1ef518
+base	seed3	solo-K-x2	3	0	1	124		0	0	EQUAL	be540ea9ecb29682
+base	seed3	solo-K-x3	3	0	1	104		0	0	EQUAL	a5032cfab7c91f0b
+base	seed3	party-KDS-x3	3	0	3	109		0	0	EQUAL	a97fb60376945dfd
+base	seed3	party-KS-x3	3	0	2	115		0	0	EQUAL	fcaada05809e56d6
+base	seed4	solo-S-x2	3	3	2	125	58	0	0	EQUAL	881ab259b8c842b3
+base	seed4	solo-S-x3	3	3	2	84	45	0	0	EQUAL	f6758ff565116f11
+base	seed4	solo-D-x2	3	3	2	125	58	0	0	EQUAL	881ab259b8c842b3
+base	seed4	solo-D-x3	3	3	2	84	45	0	0	EQUAL	f6758ff565116f11
+base	seed4	solo-K-x2	3	3	2	173	99	0	0	EQUAL	5c2a3b9b1afb51aa
+base	seed4	solo-K-x3	3	3	2	107	63	0	0	EQUAL	2ea8061a03288dc6
+base	seed4	party-KDS-x3	3	3	6	146	83	0	0	EQUAL	154e4c41a8da67ba
+base	seed4	party-KS-x3	3	3	4	117	77	0	0	EQUAL	2faad6276c46d3d8
+base	seed4	solo-S-x2	0	3	1		58	0	0	EQUAL	33f485b35f68b260
+base	seed4	solo-S-x3	0	3	1		45	0	0	EQUAL	1caa2d085be2a1eb
+base	seed4	solo-D-x2	0	3	1		58	0	0	EQUAL	33f485b35f68b260
+base	seed4	solo-D-x3	0	3	1		45	0	0	EQUAL	1caa2d085be2a1eb
+base	seed4	solo-K-x2	0	3	1		99	0	0	EQUAL	0b916bbca2bc094e
+base	seed4	solo-K-x3	0	3	1		63	0	0	EQUAL	02b85a552952dd96
+base	seed4	party-KDS-x3	0	3	3		83	0	0	EQUAL	b40a0506208017c0
+base	seed4	party-KS-x3	0	3	2		77	0	0	EQUAL	f0a815cde882eb07
+base	seed4	solo-S-x2	3	0	1	108		0	0	EQUAL	dfb05cd863b0abe2
+base	seed4	solo-S-x3	3	0	1	69		0	0	EQUAL	dfa26410a3737a85
+base	seed4	solo-D-x2	3	0	1	108		0	0	EQUAL	dfb05cd863b0abe2
+base	seed4	solo-D-x3	3	0	1	69		0	0	EQUAL	dfa26410a3737a85
+base	seed4	solo-K-x2	3	0	1	145		0	0	EQUAL	524fabe860c5be86
+base	seed4	solo-K-x3	3	0	1	95		0	0	EQUAL	1b408ccf2bc6cc80
+base	seed4	party-KDS-x3	3	0	3	123		0	0	EQUAL	621711e7482ac768
+base	seed4	party-KS-x3	3	0	2	97		0	0	EQUAL	6ce7e8da7405a8ff
+base	seed5	solo-S-x2	3	3	2	126	57	0	0	EQUAL	b8d1c070312abf0a
+base	seed5	solo-S-x3	3	3	2	93	49	0	0	EQUAL	29daf80541cae4c9
+base	seed5	solo-D-x2	3	3	2	126	57	0	0	EQUAL	b8d1c070312abf0a
+base	seed5	solo-D-x3	3	3	2	93	49	0	0	EQUAL	29daf80541cae4c9
+base	seed5	solo-K-x2	3	3	2	178	106	0	0	EQUAL	000a4826824fa540
+base	seed5	solo-K-x3	3	3	2	141	87	0	0	EQUAL	876010626094835e
+base	seed5	party-KDS-x3	3	3	6	170	80	0	0	EQUAL	426a30452229d939
+base	seed5	party-KS-x3	3	3	4	120	65	0	0	EQUAL	502deeda0e4008f2
+base	seed5	solo-S-x2	0	3	1		57	0	0	EQUAL	7529abf11543b114
+base	seed5	solo-S-x3	0	3	1		49	0	0	EQUAL	065cae49625b4fd7
+base	seed5	solo-D-x2	0	3	1		57	0	0	EQUAL	7529abf11543b114
+base	seed5	solo-D-x3	0	3	1		49	0	0	EQUAL	065cae49625b4fd7
+base	seed5	solo-K-x2	0	3	1		106	0	0	EQUAL	285df226bdc1d221
+base	seed5	solo-K-x3	0	3	1		87	0	0	EQUAL	a0bb13e9af60c0b0
+base	seed5	party-KDS-x3	0	3	3		80	0	0	EQUAL	6ae40acfdcad793d
+base	seed5	party-KS-x3	0	3	2		65	0	0	EQUAL	ea9523def4e26024
+base	seed5	solo-S-x2	3	0	1	134		0	0	EQUAL	244ba7b16fbe9c56
+base	seed5	solo-S-x3	3	0	1	74		0	0	EQUAL	d4531815bf4963c4
+base	seed5	solo-D-x2	3	0	1	134		0	0	EQUAL	244ba7b16fbe9c56
+base	seed5	solo-D-x3	3	0	1	74		0	0	EQUAL	d4531815bf4963c4
+base	seed5	solo-K-x2	3	0	1	156		0	0	EQUAL	f853342c32fc8b4b
+base	seed5	solo-K-x3	3	0	1	113		0	0	EQUAL	aaeef9045adc8483
+base	seed5	party-KDS-x3	3	0	3	110		0	0	EQUAL	e54827646ad7fba3
+base	seed5	party-KS-x3	3	0	2	108		0	0	EQUAL	af3a2c8783b742d4
+base	seed6	solo-S-x2	3	3	2	121	64	0	0	EQUAL	645acec14f50fbd4
+base	seed6	solo-S-x3	3	3	2	91	45	0	0	EQUAL	b72daf8e27e006b6
+base	seed6	solo-D-x2	3	3	2	121	64	0	0	EQUAL	645acec14f50fbd4
+base	seed6	solo-D-x3	3	3	2	91	45	0	0	EQUAL	b72daf8e27e006b6
+base	seed6	solo-K-x2	3	3	2	162	91	0	0	EQUAL	fc1bd7a1f64150b1
+base	seed6	solo-K-x3	3	3	2	116	70	0	0	EQUAL	f50d2f4c21dac062
+base	seed6	party-KDS-x3	3	3	6	142	75	0	0	EQUAL	c1448531295478ae
+base	seed6	party-KS-x3	3	3	4	116	63	0	0	EQUAL	686e27cd3f8bad03
+base	seed6	solo-S-x2	0	3	1		64	0	0	EQUAL	88784d9a7d7b21e4
+base	seed6	solo-S-x3	0	3	1		45	0	0	EQUAL	b33237cd72ac697e
+base	seed6	solo-D-x2	0	3	1		64	0	0	EQUAL	88784d9a7d7b21e4
+base	seed6	solo-D-x3	0	3	1		45	0	0	EQUAL	b33237cd72ac697e
+base	seed6	solo-K-x2	0	3	1		91	0	0	EQUAL	96a8d9d336b01cdd
+base	seed6	solo-K-x3	0	3	1		70	0	0	EQUAL	e150300730754369
+base	seed6	party-KDS-x3	0	3	3		75	0	0	EQUAL	8b03a68eb7591aee
+base	seed6	party-KS-x3	0	3	2		63	0	0	EQUAL	9800e7f30b116ab1
+base	seed6	solo-S-x2	3	0	1	100		0	0	EQUAL	898891e3460df3ae
+base	seed6	solo-S-x3	3	0	1	79		0	0	EQUAL	87809c565f37550c
+base	seed6	solo-D-x2	3	0	1	100		0	0	EQUAL	898891e3460df3ae
+base	seed6	solo-D-x3	3	0	1	79		0	0	EQUAL	87809c565f37550c
+base	seed6	solo-K-x2	3	0	1	142		0	0	EQUAL	36368337a8805c32
+base	seed6	solo-K-x3	3	0	1	93		0	0	EQUAL	feac682f6fea18b9
+base	seed6	party-KDS-x3	3	0	3	120		0	0	EQUAL	1964cb8a7872fded
+base	seed6	party-KS-x3	3	0	2	102		0	0	EQUAL	246131c59abad474
+base	seed7	solo-S-x2	3	3	2	131	72	0	0	EQUAL	cd84b07aefa23c82
+base	seed7	solo-S-x3	3	3	2	96	58	0	0	EQUAL	2881798272ffa344
+base	seed7	solo-D-x2	3	3	2	131	72	0	0	EQUAL	cd84b07aefa23c82
+base	seed7	solo-D-x3	3	3	2	96	58	0	0	EQUAL	2881798272ffa344
+base	seed7	solo-K-x2	3	3	2	161	91	0	0	EQUAL	5f3d8758f49ee75a
+base	seed7	solo-K-x3	3	3	2	112	67	0	0	EQUAL	9ebc4d021236fa70
+base	seed7	party-KDS-x3	3	3	6	141	83	0	0	EQUAL	8e7124b74bbb75f0
+base	seed7	party-KS-x3	3	3	4	130	72	0	0	EQUAL	bf45666f43abdae6
+base	seed7	solo-S-x2	0	3	1		72	0	0	EQUAL	2815f6d20e17b9f1
+base	seed7	solo-S-x3	0	3	1		58	0	0	EQUAL	e65e69ba75fed379
+base	seed7	solo-D-x2	0	3	1		72	0	0	EQUAL	2815f6d20e17b9f1
+base	seed7	solo-D-x3	0	3	1		58	0	0	EQUAL	e65e69ba75fed379
+base	seed7	solo-K-x2	0	3	1		91	0	0	EQUAL	8b23a93e6cbc6296
+base	seed7	solo-K-x3	0	3	1		67	0	0	EQUAL	3614d7e29e5081f2
+base	seed7	party-KDS-x3	0	3	3		83	0	0	EQUAL	54eb7d42329c8857
+base	seed7	party-KS-x3	0	3	2		72	0	0	EQUAL	534a758531d38809
+base	seed7	solo-S-x2	3	0	1	113		0	0	EQUAL	58fd849689a6170d
+base	seed7	solo-S-x3	3	0	1	87		0	0	EQUAL	3eb5f804bc7edc77
+base	seed7	solo-D-x2	3	0	1	113		0	0	EQUAL	58fd849689a6170d
+base	seed7	solo-D-x3	3	0	1	87		0	0	EQUAL	3eb5f804bc7edc77
+base	seed7	solo-K-x2	3	0	1	139		0	0	EQUAL	4c0a6758b1cf8de3
+base	seed7	solo-K-x3	3	0	1	102		0	0	EQUAL	a5bd35f4e8dba57f
+base	seed7	party-KDS-x3	3	0	3	153		0	0	EQUAL	8bb321d10907afe1
+base	seed7	party-KS-x3	3	0	2	101		0	0	EQUAL	2e33099b09796b29
+base	seed8	solo-S-x2	3	3	2	112	57	0	0	EQUAL	823291c037364d15
+base	seed8	solo-S-x3	3	3	2	92	55	0	0	EQUAL	83b4610decd4ecd1
+base	seed8	solo-D-x2	3	3	2	112	57	0	0	EQUAL	823291c037364d15
+base	seed8	solo-D-x3	3	3	2	92	55	0	0	EQUAL	83b4610decd4ecd1
+base	seed8	solo-K-x2	3	3	2	171	103	0	0	EQUAL	dd4fceaf59079ee2
+base	seed8	solo-K-x3	3	3	2	122	76	0	0	EQUAL	d197880deb8ed1de
+base	seed8	party-KDS-x3	3	3	6	177	80	0	0	EQUAL	59a880b2ee8dbc3b
+base	seed8	party-KS-x3	3	3	4	110	67	0	0	EQUAL	3d7b14d543bab9a0
+base	seed8	solo-S-x2	0	3	1		57	0	0	EQUAL	390a3514224e183b
+base	seed8	solo-S-x3	0	3	1		55	0	0	EQUAL	d622c16109a4d407
+base	seed8	solo-D-x2	0	3	1		57	0	0	EQUAL	390a3514224e183b
+base	seed8	solo-D-x3	0	3	1		55	0	0	EQUAL	d622c16109a4d407
+base	seed8	solo-K-x2	0	3	1		103	0	0	EQUAL	c83683d37bb7af9e
+base	seed8	solo-K-x3	0	3	1		76	0	0	EQUAL	f5aa7e595320cbaa
+base	seed8	party-KDS-x3	0	3	3		80	0	0	EQUAL	c82cbc9b3ea455d5
+base	seed8	party-KS-x3	0	3	2		67	0	0	EQUAL	27b86148ac6fe7be
+base	seed8	solo-S-x2	3	0	1	129		0	0	EQUAL	96fb2a5d598c8450
+base	seed8	solo-S-x3	3	0	1	76		0	0	EQUAL	c5d08dd8e9cc3392
+base	seed8	solo-D-x2	3	0	1	129		0	0	EQUAL	96fb2a5d598c8450
+base	seed8	solo-D-x3	3	0	1	76		0	0	EQUAL	c5d08dd8e9cc3392
+base	seed8	solo-K-x2	3	0	1	142		0	0	EQUAL	a70d55140f9641d7
+base	seed8	solo-K-x3	3	0	1	98		0	0	EQUAL	55dc59a5d6362243
+base	seed8	party-KDS-x3	3	0	3	119		0	0	EQUAL	4ae50b38badf7c90
+base	seed8	party-KS-x3	3	0	2	108		0	0	EQUAL	011694344a52cbd8
+base	seed9	solo-S-x2	3	3	2	123	59	0	0	EQUAL	cb4605d679781a54
+base	seed9	solo-S-x3	3	3	2	83	46	0	0	EQUAL	b0af896a563958ad
+base	seed9	solo-D-x2	3	3	2	123	59	0	0	EQUAL	cb4605d679781a54
+base	seed9	solo-D-x3	3	3	2	83	46	0	0	EQUAL	b0af896a563958ad
+base	seed9	solo-K-x2	3	3	2	160	97	0	0	EQUAL	92661c22d0aa2ab5
+base	seed9	solo-K-x3	3	3	2	125	79	0	0	EQUAL	17988f6d071d05d6
+base	seed9	party-KDS-x3	3	3	6	137	76	0	0	EQUAL	92d388e9568331a7
+base	seed9	party-KS-x3	3	3	4	128	84	0	0	EQUAL	405ba8f771eb8e70
+base	seed9	solo-S-x2	0	3	1		59	0	0	EQUAL	8097559ddbb1d913
+base	seed9	solo-S-x3	0	3	1		46	0	0	EQUAL	1b2932bcce2efaef
+base	seed9	solo-D-x2	0	3	1		59	0	0	EQUAL	8097559ddbb1d913
+base	seed9	solo-D-x3	0	3	1		46	0	0	EQUAL	1b2932bcce2efaef
+base	seed9	solo-K-x2	0	3	1		97	0	0	EQUAL	8c04838bcbc953c4
+base	seed9	solo-K-x3	0	3	1		79	0	0	EQUAL	f0bc704a375bc2a7
+base	seed9	party-KDS-x3	0	3	3		76	0	0	EQUAL	a65dd75fd8cb1ad1
+base	seed9	party-KS-x3	0	3	2		84	0	0	EQUAL	59e3a1e2e33b944a
+base	seed9	solo-S-x2	3	0	1	106		0	0	EQUAL	b821d28a74b08f57
+base	seed9	solo-S-x3	3	0	1	90		0	0	EQUAL	01038bd790cf3442
+base	seed9	solo-D-x2	3	0	1	106		0	0	EQUAL	b821d28a74b08f57
+base	seed9	solo-D-x3	3	0	1	90		0	0	EQUAL	01038bd790cf3442
+base	seed9	solo-K-x2	3	0	1	134		0	0	EQUAL	15d611aca5c70751
+base	seed9	solo-K-x3	3	0	1	105		0	0	EQUAL	3f335e6a3873f396
+base	seed9	party-KDS-x3	3	0	3	114		0	0	EQUAL	11072f3896bc7d6f
+base	seed9	party-KS-x3	3	0	2	118		0	0	EQUAL	3b8b371e20a47920
+base	seed10	solo-S-x2	3	3	2	121	64	0	0	EQUAL	413e2198222b8c51
+base	seed10	solo-S-x3	3	3	2	88	52	0	0	EQUAL	264f3ac02d8607e3
+base	seed10	solo-D-x2	3	3	2	121	64	0	0	EQUAL	413e2198222b8c51
+base	seed10	solo-D-x3	3	3	2	88	52	0	0	EQUAL	264f3ac02d8607e3
+base	seed10	solo-K-x2	3	3	2	161	95	0	0	EQUAL	50e3d45e4d91703a
+base	seed10	solo-K-x3	3	3	2	114	67	0	0	EQUAL	9c6ad6c684fb392e
+base	seed10	party-KDS-x3	3	3	6	139	80	0	0	EQUAL	ed384cf94b22e37f
+base	seed10	party-KS-x3	3	3	4	130	79	0	0	EQUAL	cd29b7d2ed909989
+base	seed10	solo-S-x2	0	3	1		64	0	0	EQUAL	676d52b727f2ecb2
+base	seed10	solo-S-x3	0	3	1		52	0	0	EQUAL	5597312a78644440
+base	seed10	solo-D-x2	0	3	1		64	0	0	EQUAL	676d52b727f2ecb2
+base	seed10	solo-D-x3	0	3	1		52	0	0	EQUAL	5597312a78644440
+base	seed10	solo-K-x2	0	3	1		95	0	0	EQUAL	4c04b6fedd2690e8
+base	seed10	solo-K-x3	0	3	1		67	0	0	EQUAL	1a467a29bb8b1758
+base	seed10	party-KDS-x3	0	3	3		80	0	0	EQUAL	28215cb43ecf69c1
+base	seed10	party-KS-x3	0	3	2		79	0	0	EQUAL	6d12c7c9752119fb
+base	seed10	solo-S-x2	3	0	1	122		0	0	EQUAL	801d68fe732c6ac2
+base	seed10	solo-S-x3	3	0	1	82		0	0	EQUAL	9dab9d959f4c59f5
+base	seed10	solo-D-x2	3	0	1	122		0	0	EQUAL	801d68fe732c6ac2
+base	seed10	solo-D-x3	3	0	1	82		0	0	EQUAL	9dab9d959f4c59f5
+base	seed10	solo-K-x2	3	0	1	150		0	0	EQUAL	f8de01ca7f07017e
+base	seed10	solo-K-x3	3	0	1	89		0	0	EQUAL	d0248c17ce10346b
+base	seed10	party-KDS-x3	3	0	3	122		0	0	EQUAL	aaa8a46fea594f3c
+base	seed10	party-KS-x3	3	0	2	114		0	0	EQUAL	cf5eed50475d5f6e
+base	seed11	solo-S-x2	3	3	2	117	61	0	0	EQUAL	06bd99bdd5065916
+base	seed11	solo-S-x3	3	3	2	109	58	0	0	EQUAL	354379c216b33d5b
+base	seed11	solo-D-x2	3	3	2	117	61	0	0	EQUAL	06bd99bdd5065916
+base	seed11	solo-D-x3	3	3	2	109	58	0	0	EQUAL	354379c216b33d5b
+base	seed11	solo-K-x2	3	3	2	163	98	0	0	EQUAL	adc0c80f4b3db274
+base	seed11	solo-K-x3	3	3	2	126	67	0	0	EQUAL	a5ba69c2a7f58020
+base	seed11	party-KDS-x3	3	3	6	211	96	0	0	EQUAL	567af642a6fda574
+base	seed11	party-KS-x3	3	3	4	152	93	0	0	EQUAL	6c2a9c0d2332d8bf
+base	seed11	solo-S-x2	0	3	1		61	0	0	EQUAL	03b0e69d2897d6fe
+base	seed11	solo-S-x3	0	3	1		58	0	0	EQUAL	80bd30eb64273f00
+base	seed11	solo-D-x2	0	3	1		61	0	0	EQUAL	03b0e69d2897d6fe
+base	seed11	solo-D-x3	0	3	1		58	0	0	EQUAL	80bd30eb64273f00
+base	seed11	solo-K-x2	0	3	1		98	0	0	EQUAL	92ea7fa00d6a827f
+base	seed11	solo-K-x3	0	3	1		67	0	0	EQUAL	89c1c176bc916d45
+base	seed11	party-KDS-x3	0	3	3		96	0	0	EQUAL	9ac59491bd0adb79
+base	seed11	party-KS-x3	0	3	2		93	0	0	EQUAL	5b3020a90a3df6e6
+base	seed11	solo-S-x2	3	0	1	122		0	0	EQUAL	0857794e080cfb15
+base	seed11	solo-S-x3	3	0	1	95		0	0	EQUAL	eb6db471334b2994
+base	seed11	solo-D-x2	3	0	1	122		0	0	EQUAL	0857794e080cfb15
+base	seed11	solo-D-x3	3	0	1	95		0	0	EQUAL	eb6db471334b2994
+base	seed11	solo-K-x2	3	0	1	148		0	0	EQUAL	7130537c446bf5fc
+base	seed11	solo-K-x3	3	0	1	96		0	0	EQUAL	9054c4f363d94e4b
+base	seed11	party-KDS-x3	3	0	3	137		0	0	EQUAL	1cab11273b844e83
+base	seed11	party-KS-x3	3	0	2	135		0	0	EQUAL	cf0a4ab66093d965
+base	seed12	solo-S-x2	3	3	2	120	60	0	0	EQUAL	d9f131dc8dfcee53
+base	seed12	solo-S-x3	3	3	2	96	46	0	0	EQUAL	e5ce0c3644ee86f9
+base	seed12	solo-D-x2	3	3	2	120	60	0	0	EQUAL	d9f131dc8dfcee53
+base	seed12	solo-D-x3	3	3	2	96	46	0	0	EQUAL	e5ce0c3644ee86f9
+base	seed12	solo-K-x2	3	3	2	166	87	0	0	EQUAL	b60cff0364e4ed7c
+base	seed12	solo-K-x3	3	3	2	127	75	0	0	EQUAL	83cc5b5678326081
+base	seed12	party-KDS-x3	3	3	6	127	79	0	0	EQUAL	dd532aefd2904432
+base	seed12	party-KS-x3	3	3	4	166	108	0	0	EQUAL	c45387d0a1604e1d
+base	seed12	solo-S-x2	0	3	1		60	0	0	EQUAL	0122e09991c2c9a6
+base	seed12	solo-S-x3	0	3	1		46	0	0	EQUAL	2c04687a01af2b6f
+base	seed12	solo-D-x2	0	3	1		60	0	0	EQUAL	0122e09991c2c9a6
+base	seed12	solo-D-x3	0	3	1		46	0	0	EQUAL	2c04687a01af2b6f
+base	seed12	solo-K-x2	0	3	1		87	0	0	EQUAL	c1c325a0bc6a2591
+base	seed12	solo-K-x3	0	3	1		75	0	0	EQUAL	ec808de2215b7a0d
+base	seed12	party-KDS-x3	0	3	3		79	0	0	EQUAL	394c20edc624954f
+base	seed12	party-KS-x3	0	3	2		108	0	0	EQUAL	02cf58f6b7e6c4a9
+base	seed12	solo-S-x2	3	0	1	125		0	0	EQUAL	3868d01e5558197d
+base	seed12	solo-S-x3	3	0	1	62		0	0	EQUAL	a8f42d1cba298acb
+base	seed12	solo-D-x2	3	0	1	125		0	0	EQUAL	3868d01e5558197d
+base	seed12	solo-D-x3	3	0	1	62		0	0	EQUAL	a8f42d1cba298acb
+base	seed12	solo-K-x2	3	0	1	128		0	0	EQUAL	0f569a289a04c979
+base	seed12	solo-K-x3	3	0	1	108		0	0	EQUAL	50a0b7d52b1630ca
+base	seed12	party-KDS-x3	3	0	3	112		0	0	EQUAL	fbb99dc09fbb1aa4
+base	seed12	party-KS-x3	3	0	2	168		0	0	EQUAL	7a82b90f30fa3958
+base	seed13	solo-S-x2	3	3	2	126	66	0	0	EQUAL	4a0cc443790649f6
+base	seed13	solo-S-x3	3	3	2	82	53	0	0	EQUAL	b7b40e521a6ce989
+base	seed13	solo-D-x2	3	3	2	126	66	0	0	EQUAL	4a0cc443790649f6
+base	seed13	solo-D-x3	3	3	2	82	53	0	0	EQUAL	b7b40e521a6ce989
+base	seed13	solo-K-x2	3	3	2	160	98	0	0	EQUAL	9c74f820ed0ee44a
+base	seed13	solo-K-x3	3	3	2	118	62	0	0	EQUAL	70946b645d2bf908
+base	seed13	party-KDS-x3	3	3	6	161	82	0	0	EQUAL	5c87fda8716c9a70
+base	seed13	party-KS-x3	3	3	4	114	70	0	0	EQUAL	224ec1f7e012f650
+base	seed13	solo-S-x2	0	3	1		66	0	0	EQUAL	9b98d066cebc9296
+base	seed13	solo-S-x3	0	3	1		53	0	0	EQUAL	cb1e4fa32e7efd5f
+base	seed13	solo-D-x2	0	3	1		66	0	0	EQUAL	9b98d066cebc9296
+base	seed13	solo-D-x3	0	3	1		53	0	0	EQUAL	cb1e4fa32e7efd5f
+base	seed13	solo-K-x2	0	3	1		98	0	0	EQUAL	219f00ef33149a43
+base	seed13	solo-K-x3	0	3	1		62	0	0	EQUAL	8b1bb4583a77d630
+base	seed13	party-KDS-x3	0	3	3		82	0	0	EQUAL	cd005b86eba86e95
+base	seed13	party-KS-x3	0	3	2		70	0	0	EQUAL	21ad1af8ee986091
+base	seed13	solo-S-x2	3	0	1	109		0	0	EQUAL	031184f530cfe518
+base	seed13	solo-S-x3	3	0	1	72		0	0	EQUAL	3cf730aabbf1208a
+base	seed13	solo-D-x2	3	0	1	109		0	0	EQUAL	031184f530cfe518
+base	seed13	solo-D-x3	3	0	1	72		0	0	EQUAL	3cf730aabbf1208a
+base	seed13	solo-K-x2	3	0	1	141		0	0	EQUAL	dfc62d915d01a894
+base	seed13	solo-K-x3	3	0	1	100		0	0	EQUAL	e33a87a2a00d06d7
+base	seed13	party-KDS-x3	3	0	3	114		0	0	EQUAL	d086b6004d381a51
+base	seed13	party-KS-x3	3	0	2	93		0	0	EQUAL	da7b50261a100aaf
+base	seed14	solo-S-x2	3	3	2	119	56	0	0	EQUAL	cc6542d74e4687ce
+base	seed14	solo-S-x3	3	3	2	93	44	0	0	EQUAL	792c28c4dd0f6ed1
+base	seed14	solo-D-x2	3	3	2	119	56	0	0	EQUAL	cc6542d74e4687ce
+base	seed14	solo-D-x3	3	3	2	93	44	0	0	EQUAL	792c28c4dd0f6ed1
+base	seed14	solo-K-x2	3	3	2	168	85	0	0	EQUAL	cdaa31593a3dd129
+base	seed14	solo-K-x3	3	3	2	121	71	0	0	EQUAL	dbf0eb3f3a42d9c3
+base	seed14	party-KDS-x3	3	3	6	213	81	0	0	EQUAL	8c036e8ccfc4d2df
+base	seed14	party-KS-x3	3	3	4	132	77	0	0	EQUAL	bc2e035b7a31eb12
+base	seed14	solo-S-x2	0	3	1		56	0	0	EQUAL	dcebb012b1a22c62
+base	seed14	solo-S-x3	0	3	1		44	0	0	EQUAL	1d2b90d4bda527e2
+base	seed14	solo-D-x2	0	3	1		56	0	0	EQUAL	dcebb012b1a22c62
+base	seed14	solo-D-x3	0	3	1		44	0	0	EQUAL	1d2b90d4bda527e2
+base	seed14	solo-K-x2	0	3	1		85	0	0	EQUAL	0c198f24db478926
+base	seed14	solo-K-x3	0	3	1		71	0	0	EQUAL	cef623e80c364e6b
+base	seed14	party-KDS-x3	0	3	3		81	0	0	EQUAL	3d244fe127b5ab73
+base	seed14	party-KS-x3	0	3	2		77	0	0	EQUAL	a803071cfe745d9e
+base	seed14	solo-S-x2	3	0	1	105		0	0	EQUAL	e3fa28620c3213dc
+base	seed14	solo-S-x3	3	0	1	72		0	0	EQUAL	f905680db5f40914
+base	seed14	solo-D-x2	3	0	1	105		0	0	EQUAL	e3fa28620c3213dc
+base	seed14	solo-D-x3	3	0	1	72		0	0	EQUAL	f905680db5f40914
+base	seed14	solo-K-x2	3	0	1	142		0	0	EQUAL	d9a772a1cc7836ca
+base	seed14	solo-K-x3	3	0	1	102		0	0	EQUAL	2ad9d09cc2fbc936
+base	seed14	party-KDS-x3	3	0	3	146		0	0	EQUAL	f69e89ae208619e4
+base	seed14	party-KS-x3	3	0	2	101		0	0	EQUAL	d5ad4ab898d44dfd
+base	seed15	solo-S-x2	3	3	2	117	54	0	0	EQUAL	678557f38d5d1973
+base	seed15	solo-S-x3	3	3	2	93	46	0	0	EQUAL	edd16f65a6ad6c2e
+base	seed15	solo-D-x2	3	3	2	117	54	0	0	EQUAL	678557f38d5d1973
+base	seed15	solo-D-x3	3	3	2	93	46	0	0	EQUAL	edd16f65a6ad6c2e
+base	seed15	solo-K-x2	3	3	2	176	90	0	0	EQUAL	83097118c5951ee8
+base	seed15	solo-K-x3	3	3	2	118	66	0	0	EQUAL	06653b870401e504
+base	seed15	party-KDS-x3	3	3	6	194	90	0	0	EQUAL	a164d7d76f20edaa
+base	seed15	party-KS-x3	3	3	4	122	70	0	0	EQUAL	89caadf45b9e2c77
+base	seed15	solo-S-x2	0	3	1		54	0	0	EQUAL	cf478143918e96f4
+base	seed15	solo-S-x3	0	3	1		46	0	0	EQUAL	c0e5e0620a759ea6
+base	seed15	solo-D-x2	0	3	1		54	0	0	EQUAL	cf478143918e96f4
+base	seed15	solo-D-x3	0	3	1		46	0	0	EQUAL	c0e5e0620a759ea6
+base	seed15	solo-K-x2	0	3	1		90	0	0	EQUAL	a51d53d442550302
+base	seed15	solo-K-x3	0	3	1		66	0	0	EQUAL	d6af94c418ba665c
+base	seed15	party-KDS-x3	0	3	3		90	0	0	EQUAL	d2cd299425f441b3
+base	seed15	party-KS-x3	0	3	2		70	0	0	EQUAL	dcaa0ffec307b80f
+base	seed15	solo-S-x2	3	0	1	107		0	0	EQUAL	dd586468ee37c3d9
+base	seed15	solo-S-x3	3	0	1	76		0	0	EQUAL	077d5ae736b80107
+base	seed15	solo-D-x2	3	0	1	107		0	0	EQUAL	dd586468ee37c3d9
+base	seed15	solo-D-x3	3	0	1	76		0	0	EQUAL	077d5ae736b80107
+base	seed15	solo-K-x2	3	0	1	140		0	0	EQUAL	3600b26248db4da0
+base	seed15	solo-K-x3	3	0	1	97		0	0	EQUAL	aabde51dee551269
+base	seed15	party-KDS-x3	3	0	3	126		0	0	EQUAL	a8f00c15ecb8b6c1
+base	seed15	party-KS-x3	3	0	2	91		0	0	EQUAL	841642c94cd15dfc
+base	seed16	solo-S-x2	3	3	2	114	56	0	0	EQUAL	a21a1da9ff27b47c
+base	seed16	solo-S-x3	3	3	2	86	45	0	0	EQUAL	d6223153bcead8bb
+base	seed16	solo-D-x2	3	3	2	114	56	0	0	EQUAL	a21a1da9ff27b47c
+base	seed16	solo-D-x3	3	3	2	86	45	0	0	EQUAL	d6223153bcead8bb
+base	seed16	solo-K-x2	3	3	2	168	100	0	0	EQUAL	ca32e2fd514719c0
+base	seed16	solo-K-x3	3	3	2	131	79	0	0	EQUAL	fb0a28d624f7e6a2
+base	seed16	party-KDS-x3	3	3	6	165	78	1	0	EQUAL	a273991b6dc7a599
+base	seed16	party-KS-x3	3	3	4	130	73	0	0	EQUAL	614a2d514df9112b
+base	seed16	solo-S-x2	0	3	1		56	0	0	EQUAL	c7a58e6526872710
+base	seed16	solo-S-x3	0	3	1		45	0	0	EQUAL	6058d86e0c7ab4ff
+base	seed16	solo-D-x2	0	3	1		56	0	0	EQUAL	c7a58e6526872710
+base	seed16	solo-D-x3	0	3	1		45	0	0	EQUAL	6058d86e0c7ab4ff
+base	seed16	solo-K-x2	0	3	1		100	0	0	EQUAL	a4743a3660483852
+base	seed16	solo-K-x3	0	3	1		79	0	0	EQUAL	468110b8645552ba
+base	seed16	party-KDS-x3	0	3	3		78	0	0	EQUAL	22d097e0ed951738
+base	seed16	party-KS-x3	0	3	2		73	0	0	EQUAL	4c13ea4bf6dc0716
+base	seed16	solo-S-x2	3	0	1	113		0	0	EQUAL	3529d4bf413e3206
+base	seed16	solo-S-x3	3	0	1	91		0	0	EQUAL	f647000049902bb0
+base	seed16	solo-D-x2	3	0	1	113		0	0	EQUAL	3529d4bf413e3206
+base	seed16	solo-D-x3	3	0	1	91		0	0	EQUAL	f647000049902bb0
+base	seed16	solo-K-x2	3	0	1	140		0	0	EQUAL	da5d7aaa6c4d025e
+base	seed16	solo-K-x3	3	0	1	97		0	0	EQUAL	96eea118221849a7
+base	seed16	party-KDS-x3	3	0	3	151		0	0	EQUAL	e49f88f4926cc457
+base	seed16	party-KS-x3	3	0	2	108		0	0	EQUAL	f27ff2daebcb33ce
+base	seed17	solo-S-x2	3	3	2	129	54	0	0	EQUAL	9c5fceded0790c1e
+base	seed17	solo-S-x3	3	3	2	85	50	0	0	EQUAL	74b5cdf8dc1992fc
+base	seed17	solo-D-x2	3	3	2	129	54	0	0	EQUAL	9c5fceded0790c1e
+base	seed17	solo-D-x3	3	3	2	85	50	0	0	EQUAL	74b5cdf8dc1992fc
+base	seed17	solo-K-x2	3	3	2	158	97	0	0	EQUAL	4b7d28afcd04272d
+base	seed17	solo-K-x3	3	3	2	111	65	0	0	EQUAL	7f5eb80b8c088ba6
+base	seed17	party-KDS-x3	3	3	6	160	80	0	0	EQUAL	f58967cdfe464de7
+base	seed17	party-KS-x3	3	3	4	128	86	0	0	EQUAL	adc6171d6277a154
+base	seed17	solo-S-x2	0	3	1		54	0	0	EQUAL	17c43609b5c14023
+base	seed17	solo-S-x3	0	3	1		50	0	0	EQUAL	36a39f4053580dc1
+base	seed17	solo-D-x2	0	3	1		54	0	0	EQUAL	17c43609b5c14023
+base	seed17	solo-D-x3	0	3	1		50	0	0	EQUAL	36a39f4053580dc1
+base	seed17	solo-K-x2	0	3	1		97	0	0	EQUAL	362c9cdbaf78a37a
+base	seed17	solo-K-x3	0	3	1		65	0	0	EQUAL	54fdc2e9c2786bbd
+base	seed17	party-KDS-x3	0	3	3		80	0	0	EQUAL	86d4e7ba18fe0ba7
+base	seed17	party-KS-x3	0	3	2		86	0	0	EQUAL	55e9a611b38e0db0
+base	seed17	solo-S-x2	3	0	1	105		0	0	EQUAL	e560220c465c828a
+base	seed17	solo-S-x3	3	0	1	83		0	0	EQUAL	f798db61e0e94c57
+base	seed17	solo-D-x2	3	0	1	105		0	0	EQUAL	e560220c465c828a
+base	seed17	solo-D-x3	3	0	1	83		0	0	EQUAL	f798db61e0e94c57
+base	seed17	solo-K-x2	3	0	1	148		0	0	EQUAL	aa750ba95cbd5e24
+base	seed17	solo-K-x3	3	0	1	95		0	0	EQUAL	35d764ce1bb07133
+base	seed17	party-KDS-x3	3	0	3	141		0	0	EQUAL	82873538da8133bb
+base	seed17	party-KS-x3	3	0	2	106		0	0	EQUAL	092774d4af712c16
+base	seed18	solo-S-x2	3	3	2	113	56	0	0	EQUAL	c8ef33ba39702c92
+base	seed18	solo-S-x3	3	3	2	89	46	0	0	EQUAL	d16a0cf2bb15f4c2
+base	seed18	solo-D-x2	3	3	2	113	56	0	0	EQUAL	c8ef33ba39702c92
+base	seed18	solo-D-x3	3	3	2	89	46	0	0	EQUAL	d16a0cf2bb15f4c2
+base	seed18	solo-K-x2	3	3	2	169	103	0	0	EQUAL	f4bc97b2048c6c16
+base	seed18	solo-K-x3	3	3	2	105	63	0	0	EQUAL	29be70248c3b2de7
+base	seed18	party-KDS-x3	3	3	6	132	75	0	0	EQUAL	d812d0c6f47faf21
+base	seed18	party-KS-x3	3	3	4	146	78	0	0	EQUAL	80668fd3a5fdbd1b
+base	seed18	solo-S-x2	0	3	1		56	0	0	EQUAL	a1d2faa03bb016c4
+base	seed18	solo-S-x3	0	3	1		46	0	0	EQUAL	6f75c3e3fdd87d7c
+base	seed18	solo-D-x2	0	3	1		56	0	0	EQUAL	a1d2faa03bb016c4
+base	seed18	solo-D-x3	0	3	1		46	0	0	EQUAL	6f75c3e3fdd87d7c
+base	seed18	solo-K-x2	0	3	1		103	0	0	EQUAL	74076700af41f026
+base	seed18	solo-K-x3	0	3	1		63	0	0	EQUAL	4de017a7195a8468
+base	seed18	party-KDS-x3	0	3	3		75	0	0	EQUAL	4ed13de19cdd6492
+base	seed18	party-KS-x3	0	3	2		78	0	0	EQUAL	8c01d283d9ff8454
+base	seed18	solo-S-x2	3	0	1	127		0	0	EQUAL	07fdf2d03d035294
+base	seed18	solo-S-x3	3	0	1	83		0	0	EQUAL	39a59b4dff7ca77e
+base	seed18	solo-D-x2	3	0	1	127		0	0	EQUAL	07fdf2d03d035294
+base	seed18	solo-D-x3	3	0	1	83		0	0	EQUAL	39a59b4dff7ca77e
+base	seed18	solo-K-x2	3	0	1	143		0	0	EQUAL	85b82fea2921626b
+base	seed18	solo-K-x3	3	0	1	101		0	0	EQUAL	f660cf46bd1eccde
+base	seed18	party-KDS-x3	3	0	3	156		0	0	EQUAL	13491ba796ff1252
+base	seed18	party-KS-x3	3	0	2	112		0	0	EQUAL	23ede5d5a053b235
+base	seed19	solo-S-x2	3	3	2	112	52	0	0	EQUAL	24d8b73ca66dfe08
+base	seed19	solo-S-x3	3	3	2	94	48	0	0	EQUAL	a4361d961b12215f
+base	seed19	solo-D-x2	3	3	2	112	52	0	0	EQUAL	24d8b73ca66dfe08
+base	seed19	solo-D-x3	3	3	2	94	48	0	0	EQUAL	a4361d961b12215f
+base	seed19	solo-K-x2	3	3	2	172	102	0	0	EQUAL	4763269f5a86e3d8
+base	seed19	solo-K-x3	3	3	2	120	60	0	0	EQUAL	1d3c98b663c6ebe3
+base	seed19	party-KDS-x3	3	3	6	166	92	0	0	EQUAL	fc08e4df262f1895
+base	seed19	party-KS-x3	3	3	4	141	86	0	0	EQUAL	ff4a38dd077324ed
+base	seed19	solo-S-x2	0	3	1		52	0	0	EQUAL	8f0feb285a7fba86
+base	seed19	solo-S-x3	0	3	1		48	0	0	EQUAL	af6a22b8f2b2bf25
+base	seed19	solo-D-x2	0	3	1		52	0	0	EQUAL	8f0feb285a7fba86
+base	seed19	solo-D-x3	0	3	1		48	0	0	EQUAL	af6a22b8f2b2bf25
+base	seed19	solo-K-x2	0	3	1		102	0	0	EQUAL	a7f05a96f26f9cf9
+base	seed19	solo-K-x3	0	3	1		60	0	0	EQUAL	356046125cb860bc
+base	seed19	party-KDS-x3	0	3	3		92	0	0	EQUAL	83fddf583bcdd801
+base	seed19	party-KS-x3	0	3	2		86	0	0	EQUAL	10b61fb23edbe778
+base	seed19	solo-S-x2	3	0	1	102		0	0	EQUAL	2f6b0260cd23a28e
+base	seed19	solo-S-x3	3	0	1	82		0	0	EQUAL	fb1e064b26757d03
+base	seed19	solo-D-x2	3	0	1	102		0	0	EQUAL	2f6b0260cd23a28e
+base	seed19	solo-D-x3	3	0	1	82		0	0	EQUAL	fb1e064b26757d03
+base	seed19	solo-K-x2	3	0	1	158		0	0	EQUAL	69e932a33c8c8646
+base	seed19	solo-K-x3	3	0	1	99		0	0	EQUAL	92bdcc30d842a1e8
+base	seed19	party-KDS-x3	3	0	3	108		0	0	EQUAL	da2ca5bc4eb5897c
+base	seed19	party-KS-x3	3	0	2	117		0	0	EQUAL	f4f79699fa9359c1
+C-g20	seed0	solo-S-x2	3	3	2	115	55	0	0	EQUAL	00af985fb32551fe
+C-g20	seed0	solo-S-x3	3	3	2	94	52	0	0	EQUAL	97538946a4a78b34
+C-g20	seed0	solo-D-x2	3	3	2	115	55	0	0	EQUAL	00af985fb32551fe
+C-g20	seed0	solo-D-x3	3	3	2	94	52	0	0	EQUAL	97538946a4a78b34
+C-g20	seed0	solo-K-x2	3	3	2	171	93	0	0	EQUAL	f2fa2fc6dbb261f9
+C-g20	seed0	solo-K-x3	3	3	2	117	71	0	0	EQUAL	dccd8fbbf4027989
+C-g20	seed0	party-KDS-x3	3	3	6	141	81	0	0	EQUAL	64e63b31ade1d808
+C-g20	seed0	party-KS-x3	3	3	4	119	77	0	0	EQUAL	8534fd797af2dd6c
+C-g20	seed0	solo-S-x2	0	3	1		55	0	0	EQUAL	5a1167fad64963ef
+C-g20	seed0	solo-S-x3	0	3	1		52	0	0	EQUAL	a7688ce8e30b389a
+C-g20	seed0	solo-D-x2	0	3	1		55	0	0	EQUAL	5a1167fad64963ef
+C-g20	seed0	solo-D-x3	0	3	1		52	0	0	EQUAL	a7688ce8e30b389a
+C-g20	seed0	solo-K-x2	0	3	1		93	0	0	EQUAL	3ac4279e8f0b78da
+C-g20	seed0	solo-K-x3	0	3	1		71	0	0	EQUAL	bd5e0cbbc106a3c5
+C-g20	seed0	party-KDS-x3	0	3	3		81	0	0	EQUAL	42a9ec17284f85aa
+C-g20	seed0	party-KS-x3	0	3	2		77	0	0	EQUAL	a21613c23599630f
+C-g20	seed0	solo-S-x2	3	0	1	117		0	0	EQUAL	811245e5906b4282
+C-g20	seed0	solo-S-x3	3	0	1	72		0	0	EQUAL	3dbfadd1d64e1b13
+C-g20	seed0	solo-D-x2	3	0	1	117		0	0	EQUAL	811245e5906b4282
+C-g20	seed0	solo-D-x3	3	0	1	72		0	0	EQUAL	3dbfadd1d64e1b13
+C-g20	seed0	solo-K-x2	3	0	1	135		0	0	EQUAL	f73563e45c116134
+C-g20	seed0	solo-K-x3	3	0	1	107		0	0	EQUAL	50c06d34fe8ed8c2
+C-g20	seed0	party-KDS-x3	3	0	3	120		0	0	EQUAL	6f9dbcd604f59074
+C-g20	seed0	party-KS-x3	3	0	2	106		0	0	EQUAL	b94a2aa5ed431f53
+C-g20	seed1	solo-S-x2	3	3	2	130	56	0	0	EQUAL	c5a167a07dbc4d88
+C-g20	seed1	solo-S-x3	3	3	2	90	54	0	0	EQUAL	0aab0f7e2de2067e
+C-g20	seed1	solo-D-x2	3	3	2	130	56	0	0	EQUAL	c5a167a07dbc4d88
+C-g20	seed1	solo-D-x3	3	3	2	90	54	0	0	EQUAL	0aab0f7e2de2067e
+C-g20	seed1	solo-K-x2	3	3	2	168	102	0	0	EQUAL	188cea88c3e36526
+C-g20	seed1	solo-K-x3	3	3	2	98	62	0	0	EQUAL	ee68091956832f87
+C-g20	seed1	party-KDS-x3	3	3	6	214	82	0	0	EQUAL	7a85218b805bd167
+C-g20	seed1	party-KS-x3	3	3	4	123	64	0	0	EQUAL	a1e184bf5c291870
+C-g20	seed1	solo-S-x2	0	3	1		56	0	0	EQUAL	9879c49e9e8e92c2
+C-g20	seed1	solo-S-x3	0	3	1		54	0	0	EQUAL	09117ba470e5cb4f
+C-g20	seed1	solo-D-x2	0	3	1		56	0	0	EQUAL	9879c49e9e8e92c2
+C-g20	seed1	solo-D-x3	0	3	1		54	0	0	EQUAL	09117ba470e5cb4f
+C-g20	seed1	solo-K-x2	0	3	1		102	0	0	EQUAL	20d6b635123a1cf1
+C-g20	seed1	solo-K-x3	0	3	1		62	0	0	EQUAL	cc4336150323cdf5
+C-g20	seed1	party-KDS-x3	0	3	3		82	0	0	EQUAL	b8045e3f28682b73
+C-g20	seed1	party-KS-x3	0	3	2		64	0	0	EQUAL	1762d5789d7e52ac
+C-g20	seed1	solo-S-x2	3	0	1	110		0	0	EQUAL	cb5aaaaee3b0ad26
+C-g20	seed1	solo-S-x3	3	0	1	77		0	0	EQUAL	7f5c8bc709f113a4
+C-g20	seed1	solo-D-x2	3	0	1	110		0	0	EQUAL	cb5aaaaee3b0ad26
+C-g20	seed1	solo-D-x3	3	0	1	77		0	0	EQUAL	7f5c8bc709f113a4
+C-g20	seed1	solo-K-x2	3	0	1	140		0	0	EQUAL	241132879075f3f0
+C-g20	seed1	solo-K-x3	3	0	1	94		0	0	EQUAL	d480a1cd3dc33de6
+C-g20	seed1	party-KDS-x3	3	0	3	165		0	0	EQUAL	1b215c095853f6e8
+C-g20	seed1	party-KS-x3	3	0	2	108		0	0	EQUAL	fed5ad5d1add88a0
+C-g20	seed2	solo-S-x2	3	3	2	118	62	0	0	EQUAL	ec5f8aefd6e5e4ea
+C-g20	seed2	solo-S-x3	3	3	2	83	49	0	0	EQUAL	0a3154e5887bf0bf
+C-g20	seed2	solo-D-x2	3	3	2	118	62	0	0	EQUAL	ec5f8aefd6e5e4ea
+C-g20	seed2	solo-D-x3	3	3	2	83	49	0	0	EQUAL	0a3154e5887bf0bf
+C-g20	seed2	solo-K-x2	3	3	2	169	97	0	0	EQUAL	9aaab3c6c41a47d3
+C-g20	seed2	solo-K-x3	3	3	2	118	60	0	0	EQUAL	558e999b08afeec2
+C-g20	seed2	party-KDS-x3	3	3	6	143	81	0	0	EQUAL	22e81f2d38647f0d
+C-g20	seed2	party-KS-x3	3	3	4	119	65	0	0	EQUAL	03799ab36bea3ccb
+C-g20	seed2	solo-S-x2	0	3	1		62	0	0	EQUAL	d1970f7b6b12a816
+C-g20	seed2	solo-S-x3	0	3	1		49	0	0	EQUAL	a62968dfdc14ec5a
+C-g20	seed2	solo-D-x2	0	3	1		62	0	0	EQUAL	d1970f7b6b12a816
+C-g20	seed2	solo-D-x3	0	3	1		49	0	0	EQUAL	a62968dfdc14ec5a
+C-g20	seed2	solo-K-x2	0	3	1		97	0	0	EQUAL	71e6f95d0e5db461
+C-g20	seed2	solo-K-x3	0	3	1		60	0	0	EQUAL	b3042f0c8d7c5fc2
+C-g20	seed2	party-KDS-x3	0	3	3		81	0	0	EQUAL	5c1159783ed7e637
+C-g20	seed2	party-KS-x3	0	3	2		65	0	0	EQUAL	d7f33a8e41c884fc
+C-g20	seed2	solo-S-x2	3	0	1	103		0	0	EQUAL	5b2f4a6888c98ac0
+C-g20	seed2	solo-S-x3	3	0	1	75		0	0	EQUAL	1ac75625b30df970
+C-g20	seed2	solo-D-x2	3	0	1	103		0	0	EQUAL	5b2f4a6888c98ac0
+C-g20	seed2	solo-D-x3	3	0	1	75		0	0	EQUAL	1ac75625b30df970
+C-g20	seed2	solo-K-x2	3	0	1	134		0	0	EQUAL	ec61b30e612d2a29
+C-g20	seed2	solo-K-x3	3	0	1	96		0	0	EQUAL	0df9debd427650bb
+C-g20	seed2	party-KDS-x3	3	0	3	101		0	0	EQUAL	5bd3e3ea2f6e3937
+C-g20	seed2	party-KS-x3	3	0	2	116		0	0	EQUAL	b06fd424ec257160
+C-g20	seed3	solo-S-x2	3	3	2	109	67	0	0	EQUAL	303feb23e31f2150
+C-g20	seed3	solo-S-x3	3	3	2	97	56	0	0	EQUAL	19a82459fb92c239
+C-g20	seed3	solo-D-x2	3	3	2	109	67	0	0	EQUAL	303feb23e31f2150
+C-g20	seed3	solo-D-x3	3	3	2	97	56	0	0	EQUAL	19a82459fb92c239
+C-g20	seed3	solo-K-x2	3	3	2	152	69	0	0	EQUAL	6730dc703b54cd55
+C-g20	seed3	solo-K-x3	3	3	2	105	55	0	0	EQUAL	e8efbd8f0025e82b
+C-g20	seed3	party-KDS-x3	3	3	6	131	81	0	0	EQUAL	54def96c3d161c45
+C-g20	seed3	party-KS-x3	3	3	4	126	80	0	0	EQUAL	5bad31f457bbb39a
+C-g20	seed3	solo-S-x2	0	3	1		67	0	0	EQUAL	8c12c133283c1505
+C-g20	seed3	solo-S-x3	0	3	1		56	0	0	EQUAL	b09db946e9f5bcee
+C-g20	seed3	solo-D-x2	0	3	1		67	0	0	EQUAL	8c12c133283c1505
+C-g20	seed3	solo-D-x3	0	3	1		56	0	0	EQUAL	b09db946e9f5bcee
+C-g20	seed3	solo-K-x2	0	3	1		69	0	0	EQUAL	b96f393a39d40b12
+C-g20	seed3	solo-K-x3	0	3	1		55	0	0	EQUAL	ff0c1e4785c68b07
+C-g20	seed3	party-KDS-x3	0	3	3		81	0	0	EQUAL	da3f987f1e291848
+C-g20	seed3	party-KS-x3	0	3	2		80	0	0	EQUAL	0a63570cc3bd8905
+C-g20	seed3	solo-S-x2	3	0	1	102		0	0	EQUAL	e0876ef441d49162
+C-g20	seed3	solo-S-x3	3	0	1	74		0	0	EQUAL	6faec98c3b1ef518
+C-g20	seed3	solo-D-x2	3	0	1	102		0	0	EQUAL	e0876ef441d49162
+C-g20	seed3	solo-D-x3	3	0	1	74		0	0	EQUAL	6faec98c3b1ef518
+C-g20	seed3	solo-K-x2	3	0	1	124		0	0	EQUAL	be540ea9ecb29682
+C-g20	seed3	solo-K-x3	3	0	1	104		0	0	EQUAL	a5032cfab7c91f0b
+C-g20	seed3	party-KDS-x3	3	0	3	109		0	0	EQUAL	a97fb60376945dfd
+C-g20	seed3	party-KS-x3	3	0	2	115		0	0	EQUAL	fcaada05809e56d6
+C-g20	seed4	solo-S-x2	3	3	2	125	58	0	0	EQUAL	881ab259b8c842b3
+C-g20	seed4	solo-S-x3	3	3	2	84	45	0	0	EQUAL	f6758ff565116f11
+C-g20	seed4	solo-D-x2	3	3	2	125	58	0	0	EQUAL	881ab259b8c842b3
+C-g20	seed4	solo-D-x3	3	3	2	84	45	0	0	EQUAL	f6758ff565116f11
+C-g20	seed4	solo-K-x2	3	3	2	173	99	0	0	EQUAL	5c2a3b9b1afb51aa
+C-g20	seed4	solo-K-x3	3	3	2	107	63	0	0	EQUAL	2ea8061a03288dc6
+C-g20	seed4	party-KDS-x3	3	3	6	146	83	0	0	EQUAL	154e4c41a8da67ba
+C-g20	seed4	party-KS-x3	3	3	4	117	77	0	0	EQUAL	2faad6276c46d3d8
+C-g20	seed4	solo-S-x2	0	3	1		58	0	0	EQUAL	33f485b35f68b260
+C-g20	seed4	solo-S-x3	0	3	1		45	0	0	EQUAL	1caa2d085be2a1eb
+C-g20	seed4	solo-D-x2	0	3	1		58	0	0	EQUAL	33f485b35f68b260
+C-g20	seed4	solo-D-x3	0	3	1		45	0	0	EQUAL	1caa2d085be2a1eb
+C-g20	seed4	solo-K-x2	0	3	1		99	0	0	EQUAL	0b916bbca2bc094e
+C-g20	seed4	solo-K-x3	0	3	1		63	0	0	EQUAL	02b85a552952dd96
+C-g20	seed4	party-KDS-x3	0	3	3		83	0	0	EQUAL	b40a0506208017c0
+C-g20	seed4	party-KS-x3	0	3	2		77	0	0	EQUAL	f0a815cde882eb07
+C-g20	seed4	solo-S-x2	3	0	1	108		0	0	EQUAL	dfb05cd863b0abe2
+C-g20	seed4	solo-S-x3	3	0	1	69		0	0	EQUAL	dfa26410a3737a85
+C-g20	seed4	solo-D-x2	3	0	1	108		0	0	EQUAL	dfb05cd863b0abe2
+C-g20	seed4	solo-D-x3	3	0	1	69		0	0	EQUAL	dfa26410a3737a85
+C-g20	seed4	solo-K-x2	3	0	1	145		0	0	EQUAL	524fabe860c5be86
+C-g20	seed4	solo-K-x3	3	0	1	95		0	0	EQUAL	1b408ccf2bc6cc80
+C-g20	seed4	party-KDS-x3	3	0	3	123		0	0	EQUAL	621711e7482ac768
+C-g20	seed4	party-KS-x3	3	0	2	97		0	0	EQUAL	6ce7e8da7405a8ff
+C-g20	seed5	solo-S-x2	3	3	2	126	57	0	0	EQUAL	b8d1c070312abf0a
+C-g20	seed5	solo-S-x3	3	3	2	93	49	0	0	EQUAL	29daf80541cae4c9
+C-g20	seed5	solo-D-x2	3	3	2	126	57	0	0	EQUAL	b8d1c070312abf0a
+C-g20	seed5	solo-D-x3	3	3	2	93	49	0	0	EQUAL	29daf80541cae4c9
+C-g20	seed5	solo-K-x2	3	3	2	178	106	0	0	EQUAL	000a4826824fa540
+C-g20	seed5	solo-K-x3	3	3	2	141	87	0	0	EQUAL	876010626094835e
+C-g20	seed5	party-KDS-x3	3	3	6	170	80	0	0	EQUAL	426a30452229d939
+C-g20	seed5	party-KS-x3	3	3	4	120	65	0	0	EQUAL	502deeda0e4008f2
+C-g20	seed5	solo-S-x2	0	3	1		57	0	0	EQUAL	7529abf11543b114
+C-g20	seed5	solo-S-x3	0	3	1		49	0	0	EQUAL	065cae49625b4fd7
+C-g20	seed5	solo-D-x2	0	3	1		57	0	0	EQUAL	7529abf11543b114
+C-g20	seed5	solo-D-x3	0	3	1		49	0	0	EQUAL	065cae49625b4fd7
+C-g20	seed5	solo-K-x2	0	3	1		106	0	0	EQUAL	285df226bdc1d221
+C-g20	seed5	solo-K-x3	0	3	1		87	0	0	EQUAL	a0bb13e9af60c0b0
+C-g20	seed5	party-KDS-x3	0	3	3		80	0	0	EQUAL	6ae40acfdcad793d
+C-g20	seed5	party-KS-x3	0	3	2		65	0	0	EQUAL	ea9523def4e26024
+C-g20	seed5	solo-S-x2	3	0	1	134		0	0	EQUAL	244ba7b16fbe9c56
+C-g20	seed5	solo-S-x3	3	0	1	74		0	0	EQUAL	d4531815bf4963c4
+C-g20	seed5	solo-D-x2	3	0	1	134		0	0	EQUAL	244ba7b16fbe9c56
+C-g20	seed5	solo-D-x3	3	0	1	74		0	0	EQUAL	d4531815bf4963c4
+C-g20	seed5	solo-K-x2	3	0	1	156		0	0	EQUAL	f853342c32fc8b4b
+C-g20	seed5	solo-K-x3	3	0	1	113		0	0	EQUAL	aaeef9045adc8483
+C-g20	seed5	party-KDS-x3	3	0	3	110		0	0	EQUAL	e54827646ad7fba3
+C-g20	seed5	party-KS-x3	3	0	2	108		0	0	EQUAL	af3a2c8783b742d4
+C-g20	seed6	solo-S-x2	3	3	2	121	64	0	0	EQUAL	645acec14f50fbd4
+C-g20	seed6	solo-S-x3	3	3	2	91	45	0	0	EQUAL	b72daf8e27e006b6
+C-g20	seed6	solo-D-x2	3	3	2	121	64	0	0	EQUAL	645acec14f50fbd4
+C-g20	seed6	solo-D-x3	3	3	2	91	45	0	0	EQUAL	b72daf8e27e006b6
+C-g20	seed6	solo-K-x2	3	3	2	162	91	0	0	EQUAL	fc1bd7a1f64150b1
+C-g20	seed6	solo-K-x3	3	3	2	116	70	0	0	EQUAL	f50d2f4c21dac062
+C-g20	seed6	party-KDS-x3	3	3	6	142	75	0	0	EQUAL	c1448531295478ae
+C-g20	seed6	party-KS-x3	3	3	4	116	63	0	0	EQUAL	686e27cd3f8bad03
+C-g20	seed6	solo-S-x2	0	3	1		64	0	0	EQUAL	88784d9a7d7b21e4
+C-g20	seed6	solo-S-x3	0	3	1		45	0	0	EQUAL	b33237cd72ac697e
+C-g20	seed6	solo-D-x2	0	3	1		64	0	0	EQUAL	88784d9a7d7b21e4
+C-g20	seed6	solo-D-x3	0	3	1		45	0	0	EQUAL	b33237cd72ac697e
+C-g20	seed6	solo-K-x2	0	3	1		91	0	0	EQUAL	96a8d9d336b01cdd
+C-g20	seed6	solo-K-x3	0	3	1		70	0	0	EQUAL	e150300730754369
+C-g20	seed6	party-KDS-x3	0	3	3		75	0	0	EQUAL	8b03a68eb7591aee
+C-g20	seed6	party-KS-x3	0	3	2		63	0	0	EQUAL	9800e7f30b116ab1
+C-g20	seed6	solo-S-x2	3	0	1	100		0	0	EQUAL	898891e3460df3ae
+C-g20	seed6	solo-S-x3	3	0	1	79		0	0	EQUAL	87809c565f37550c
+C-g20	seed6	solo-D-x2	3	0	1	100		0	0	EQUAL	898891e3460df3ae
+C-g20	seed6	solo-D-x3	3	0	1	79		0	0	EQUAL	87809c565f37550c
+C-g20	seed6	solo-K-x2	3	0	1	142		0	0	EQUAL	36368337a8805c32
+C-g20	seed6	solo-K-x3	3	0	1	93		0	0	EQUAL	feac682f6fea18b9
+C-g20	seed6	party-KDS-x3	3	0	3	120		0	0	EQUAL	1964cb8a7872fded
+C-g20	seed6	party-KS-x3	3	0	2	102		0	0	EQUAL	246131c59abad474
+C-g20	seed7	solo-S-x2	3	3	2	131	72	0	0	EQUAL	cd84b07aefa23c82
+C-g20	seed7	solo-S-x3	3	3	2	96	58	0	0	EQUAL	2881798272ffa344
+C-g20	seed7	solo-D-x2	3	3	2	131	72	0	0	EQUAL	cd84b07aefa23c82
+C-g20	seed7	solo-D-x3	3	3	2	96	58	0	0	EQUAL	2881798272ffa344
+C-g20	seed7	solo-K-x2	3	3	2	161	91	0	0	EQUAL	5f3d8758f49ee75a
+C-g20	seed7	solo-K-x3	3	3	2	112	67	0	0	EQUAL	9ebc4d021236fa70
+C-g20	seed7	party-KDS-x3	3	3	6	141	83	0	0	EQUAL	8e7124b74bbb75f0
+C-g20	seed7	party-KS-x3	3	3	4	130	72	0	0	EQUAL	bf45666f43abdae6
+C-g20	seed7	solo-S-x2	0	3	1		72	0	0	EQUAL	2815f6d20e17b9f1
+C-g20	seed7	solo-S-x3	0	3	1		58	0	0	EQUAL	e65e69ba75fed379
+C-g20	seed7	solo-D-x2	0	3	1		72	0	0	EQUAL	2815f6d20e17b9f1
+C-g20	seed7	solo-D-x3	0	3	1		58	0	0	EQUAL	e65e69ba75fed379
+C-g20	seed7	solo-K-x2	0	3	1		91	0	0	EQUAL	8b23a93e6cbc6296
+C-g20	seed7	solo-K-x3	0	3	1		67	0	0	EQUAL	3614d7e29e5081f2
+C-g20	seed7	party-KDS-x3	0	3	3		83	0	0	EQUAL	54eb7d42329c8857
+C-g20	seed7	party-KS-x3	0	3	2		72	0	0	EQUAL	534a758531d38809
+C-g20	seed7	solo-S-x2	3	0	1	113		0	0	EQUAL	58fd849689a6170d
+C-g20	seed7	solo-S-x3	3	0	1	87		0	0	EQUAL	3eb5f804bc7edc77
+C-g20	seed7	solo-D-x2	3	0	1	113		0	0	EQUAL	58fd849689a6170d
+C-g20	seed7	solo-D-x3	3	0	1	87		0	0	EQUAL	3eb5f804bc7edc77
+C-g20	seed7	solo-K-x2	3	0	1	139		0	0	EQUAL	4c0a6758b1cf8de3
+C-g20	seed7	solo-K-x3	3	0	1	102		0	0	EQUAL	a5bd35f4e8dba57f
+C-g20	seed7	party-KDS-x3	3	0	3	153		0	0	EQUAL	8bb321d10907afe1
+C-g20	seed7	party-KS-x3	3	0	2	101		0	0	EQUAL	2e33099b09796b29
+C-g20	seed8	solo-S-x2	3	3	2	112	57	0	0	EQUAL	823291c037364d15
+C-g20	seed8	solo-S-x3	3	3	2	92	55	0	0	EQUAL	83b4610decd4ecd1
+C-g20	seed8	solo-D-x2	3	3	2	112	57	0	0	EQUAL	823291c037364d15
+C-g20	seed8	solo-D-x3	3	3	2	92	55	0	0	EQUAL	83b4610decd4ecd1
+C-g20	seed8	solo-K-x2	3	3	2	171	103	0	0	EQUAL	dd4fceaf59079ee2
+C-g20	seed8	solo-K-x3	3	3	2	122	76	0	0	EQUAL	d197880deb8ed1de
+C-g20	seed8	party-KDS-x3	3	3	6	177	80	0	0	EQUAL	59a880b2ee8dbc3b
+C-g20	seed8	party-KS-x3	3	3	4	110	67	0	0	EQUAL	3d7b14d543bab9a0
+C-g20	seed8	solo-S-x2	0	3	1		57	0	0	EQUAL	390a3514224e183b
+C-g20	seed8	solo-S-x3	0	3	1		55	0	0	EQUAL	d622c16109a4d407
+C-g20	seed8	solo-D-x2	0	3	1		57	0	0	EQUAL	390a3514224e183b
+C-g20	seed8	solo-D-x3	0	3	1		55	0	0	EQUAL	d622c16109a4d407
+C-g20	seed8	solo-K-x2	0	3	1		103	0	0	EQUAL	c83683d37bb7af9e
+C-g20	seed8	solo-K-x3	0	3	1		76	0	0	EQUAL	f5aa7e595320cbaa
+C-g20	seed8	party-KDS-x3	0	3	3		80	0	0	EQUAL	c82cbc9b3ea455d5
+C-g20	seed8	party-KS-x3	0	3	2		67	0	0	EQUAL	27b86148ac6fe7be
+C-g20	seed8	solo-S-x2	3	0	1	129		0	0	EQUAL	96fb2a5d598c8450
+C-g20	seed8	solo-S-x3	3	0	1	76		0	0	EQUAL	c5d08dd8e9cc3392
+C-g20	seed8	solo-D-x2	3	0	1	129		0	0	EQUAL	96fb2a5d598c8450
+C-g20	seed8	solo-D-x3	3	0	1	76		0	0	EQUAL	c5d08dd8e9cc3392
+C-g20	seed8	solo-K-x2	3	0	1	142		0	0	EQUAL	a70d55140f9641d7
+C-g20	seed8	solo-K-x3	3	0	1	98		0	0	EQUAL	55dc59a5d6362243
+C-g20	seed8	party-KDS-x3	3	0	3	119		0	0	EQUAL	4ae50b38badf7c90
+C-g20	seed8	party-KS-x3	3	0	2	108		0	0	EQUAL	011694344a52cbd8
+C-g20	seed9	solo-S-x2	3	3	2	123	59	0	0	EQUAL	cb4605d679781a54
+C-g20	seed9	solo-S-x3	3	3	2	83	46	0	0	EQUAL	b0af896a563958ad
+C-g20	seed9	solo-D-x2	3	3	2	123	59	0	0	EQUAL	cb4605d679781a54
+C-g20	seed9	solo-D-x3	3	3	2	83	46	0	0	EQUAL	b0af896a563958ad
+C-g20	seed9	solo-K-x2	3	3	2	160	97	0	0	EQUAL	92661c22d0aa2ab5
+C-g20	seed9	solo-K-x3	3	3	2	125	79	0	0	EQUAL	17988f6d071d05d6
+C-g20	seed9	party-KDS-x3	3	3	6	137	76	0	0	EQUAL	92d388e9568331a7
+C-g20	seed9	party-KS-x3	3	3	4	128	84	0	0	EQUAL	405ba8f771eb8e70
+C-g20	seed9	solo-S-x2	0	3	1		59	0	0	EQUAL	8097559ddbb1d913
+C-g20	seed9	solo-S-x3	0	3	1		46	0	0	EQUAL	1b2932bcce2efaef
+C-g20	seed9	solo-D-x2	0	3	1		59	0	0	EQUAL	8097559ddbb1d913
+C-g20	seed9	solo-D-x3	0	3	1		46	0	0	EQUAL	1b2932bcce2efaef
+C-g20	seed9	solo-K-x2	0	3	1		97	0	0	EQUAL	8c04838bcbc953c4
+C-g20	seed9	solo-K-x3	0	3	1		79	0	0	EQUAL	f0bc704a375bc2a7
+C-g20	seed9	party-KDS-x3	0	3	3		76	0	0	EQUAL	a65dd75fd8cb1ad1
+C-g20	seed9	party-KS-x3	0	3	2		84	0	0	EQUAL	59e3a1e2e33b944a
+C-g20	seed9	solo-S-x2	3	0	1	106		0	0	EQUAL	b821d28a74b08f57
+C-g20	seed9	solo-S-x3	3	0	1	90		0	0	EQUAL	01038bd790cf3442
+C-g20	seed9	solo-D-x2	3	0	1	106		0	0	EQUAL	b821d28a74b08f57
+C-g20	seed9	solo-D-x3	3	0	1	90		0	0	EQUAL	01038bd790cf3442
+C-g20	seed9	solo-K-x2	3	0	1	134		0	0	EQUAL	15d611aca5c70751
+C-g20	seed9	solo-K-x3	3	0	1	105		0	0	EQUAL	3f335e6a3873f396
+C-g20	seed9	party-KDS-x3	3	0	3	114		0	0	EQUAL	11072f3896bc7d6f
+C-g20	seed9	party-KS-x3	3	0	2	118		0	0	EQUAL	3b8b371e20a47920
+C-g20	seed10	solo-S-x2	3	3	2	121	64	0	0	EQUAL	413e2198222b8c51
+C-g20	seed10	solo-S-x3	3	3	2	88	52	0	0	EQUAL	264f3ac02d8607e3
+C-g20	seed10	solo-D-x2	3	3	2	121	64	0	0	EQUAL	413e2198222b8c51
+C-g20	seed10	solo-D-x3	3	3	2	88	52	0	0	EQUAL	264f3ac02d8607e3
+C-g20	seed10	solo-K-x2	3	3	2	161	95	0	0	EQUAL	50e3d45e4d91703a
+C-g20	seed10	solo-K-x3	3	3	2	114	67	0	0	EQUAL	9c6ad6c684fb392e
+C-g20	seed10	party-KDS-x3	3	3	6	139	80	0	0	EQUAL	ed384cf94b22e37f
+C-g20	seed10	party-KS-x3	3	3	4	130	79	0	0	EQUAL	cd29b7d2ed909989
+C-g20	seed10	solo-S-x2	0	3	1		64	0	0	EQUAL	676d52b727f2ecb2
+C-g20	seed10	solo-S-x3	0	3	1		52	0	0	EQUAL	5597312a78644440
+C-g20	seed10	solo-D-x2	0	3	1		64	0	0	EQUAL	676d52b727f2ecb2
+C-g20	seed10	solo-D-x3	0	3	1		52	0	0	EQUAL	5597312a78644440
+C-g20	seed10	solo-K-x2	0	3	1		95	0	0	EQUAL	4c04b6fedd2690e8
+C-g20	seed10	solo-K-x3	0	3	1		67	0	0	EQUAL	1a467a29bb8b1758
+C-g20	seed10	party-KDS-x3	0	3	3		80	0	0	EQUAL	28215cb43ecf69c1
+C-g20	seed10	party-KS-x3	0	3	2		79	0	0	EQUAL	6d12c7c9752119fb
+C-g20	seed10	solo-S-x2	3	0	1	122		0	0	EQUAL	801d68fe732c6ac2
+C-g20	seed10	solo-S-x3	3	0	1	82		0	0	EQUAL	9dab9d959f4c59f5
+C-g20	seed10	solo-D-x2	3	0	1	122		0	0	EQUAL	801d68fe732c6ac2
+C-g20	seed10	solo-D-x3	3	0	1	82		0	0	EQUAL	9dab9d959f4c59f5
+C-g20	seed10	solo-K-x2	3	0	1	150		0	0	EQUAL	f8de01ca7f07017e
+C-g20	seed10	solo-K-x3	3	0	1	89		0	0	EQUAL	d0248c17ce10346b
+C-g20	seed10	party-KDS-x3	3	0	3	122		0	0	EQUAL	aaa8a46fea594f3c
+C-g20	seed10	party-KS-x3	3	0	2	114		0	0	EQUAL	cf5eed50475d5f6e
+C-g20	seed11	solo-S-x2	3	3	2	117	61	0	0	EQUAL	06bd99bdd5065916
+C-g20	seed11	solo-S-x3	3	3	2	109	58	0	0	EQUAL	354379c216b33d5b
+C-g20	seed11	solo-D-x2	3	3	2	117	61	0	0	EQUAL	06bd99bdd5065916
+C-g20	seed11	solo-D-x3	3	3	2	109	58	0	0	EQUAL	354379c216b33d5b
+C-g20	seed11	solo-K-x2	3	3	2	163	98	0	0	EQUAL	adc0c80f4b3db274
+C-g20	seed11	solo-K-x3	3	3	2	126	67	0	0	EQUAL	a5ba69c2a7f58020
+C-g20	seed11	party-KDS-x3	3	3	6	211	96	0	0	EQUAL	567af642a6fda574
+C-g20	seed11	party-KS-x3	3	3	4	165	89	0	0	EQUAL	362f8572b6a0d963
+C-g20	seed11	solo-S-x2	0	3	1		61	0	0	EQUAL	03b0e69d2897d6fe
+C-g20	seed11	solo-S-x3	0	3	1		58	0	0	EQUAL	80bd30eb64273f00
+C-g20	seed11	solo-D-x2	0	3	1		61	0	0	EQUAL	03b0e69d2897d6fe
+C-g20	seed11	solo-D-x3	0	3	1		58	0	0	EQUAL	80bd30eb64273f00
+C-g20	seed11	solo-K-x2	0	3	1		98	0	0	EQUAL	92ea7fa00d6a827f
+C-g20	seed11	solo-K-x3	0	3	1		67	0	0	EQUAL	89c1c176bc916d45
+C-g20	seed11	party-KDS-x3	0	3	3		96	0	0	EQUAL	9ac59491bd0adb79
+C-g20	seed11	party-KS-x3	0	3	2		89	0	0	EQUAL	15918dc25eb96efe
+C-g20	seed11	solo-S-x2	3	0	1	122		0	0	EQUAL	0857794e080cfb15
+C-g20	seed11	solo-S-x3	3	0	1	95		0	0	EQUAL	eb6db471334b2994
+C-g20	seed11	solo-D-x2	3	0	1	122		0	0	EQUAL	0857794e080cfb15
+C-g20	seed11	solo-D-x3	3	0	1	95		0	0	EQUAL	eb6db471334b2994
+C-g20	seed11	solo-K-x2	3	0	1	148		0	0	EQUAL	7130537c446bf5fc
+C-g20	seed11	solo-K-x3	3	0	1	96		0	0	EQUAL	9054c4f363d94e4b
+C-g20	seed11	party-KDS-x3	3	0	3	137		0	0	EQUAL	1cab11273b844e83
+C-g20	seed11	party-KS-x3	3	0	2	135		0	0	EQUAL	cf0a4ab66093d965
+C-g20	seed12	solo-S-x2	3	3	2	120	60	0	0	EQUAL	d9f131dc8dfcee53
+C-g20	seed12	solo-S-x3	3	3	2	96	46	0	0	EQUAL	e5ce0c3644ee86f9
+C-g20	seed12	solo-D-x2	3	3	2	120	60	0	0	EQUAL	d9f131dc8dfcee53
+C-g20	seed12	solo-D-x3	3	3	2	96	46	0	0	EQUAL	e5ce0c3644ee86f9
+C-g20	seed12	solo-K-x2	3	3	2	166	87	0	0	EQUAL	b60cff0364e4ed7c
+C-g20	seed12	solo-K-x3	3	3	2	127	75	0	0	EQUAL	83cc5b5678326081
+C-g20	seed12	party-KDS-x3	3	3	6	127	79	0	0	EQUAL	dd532aefd2904432
+C-g20	seed12	party-KS-x3	3	3	4	166	108	0	0	EQUAL	c45387d0a1604e1d
+C-g20	seed12	solo-S-x2	0	3	1		60	0	0	EQUAL	0122e09991c2c9a6
+C-g20	seed12	solo-S-x3	0	3	1		46	0	0	EQUAL	2c04687a01af2b6f
+C-g20	seed12	solo-D-x2	0	3	1		60	0	0	EQUAL	0122e09991c2c9a6
+C-g20	seed12	solo-D-x3	0	3	1		46	0	0	EQUAL	2c04687a01af2b6f
+C-g20	seed12	solo-K-x2	0	3	1		87	0	0	EQUAL	c1c325a0bc6a2591
+C-g20	seed12	solo-K-x3	0	3	1		75	0	0	EQUAL	ec808de2215b7a0d
+C-g20	seed12	party-KDS-x3	0	3	3		79	0	0	EQUAL	394c20edc624954f
+C-g20	seed12	party-KS-x3	0	3	2		108	0	0	EQUAL	02cf58f6b7e6c4a9
+C-g20	seed12	solo-S-x2	3	0	1	125		0	0	EQUAL	3868d01e5558197d
+C-g20	seed12	solo-S-x3	3	0	1	62		0	0	EQUAL	a8f42d1cba298acb
+C-g20	seed12	solo-D-x2	3	0	1	125		0	0	EQUAL	3868d01e5558197d
+C-g20	seed12	solo-D-x3	3	0	1	62		0	0	EQUAL	a8f42d1cba298acb
+C-g20	seed12	solo-K-x2	3	0	1	128		0	0	EQUAL	0f569a289a04c979
+C-g20	seed12	solo-K-x3	3	0	1	108		0	0	EQUAL	50a0b7d52b1630ca
+C-g20	seed12	party-KDS-x3	3	0	3	112		0	0	EQUAL	fbb99dc09fbb1aa4
+C-g20	seed12	party-KS-x3	3	0	2	168		0	0	EQUAL	7a82b90f30fa3958
+C-g20	seed13	solo-S-x2	3	3	2	126	66	0	0	EQUAL	4a0cc443790649f6
+C-g20	seed13	solo-S-x3	3	3	2	82	53	0	0	EQUAL	b7b40e521a6ce989
+C-g20	seed13	solo-D-x2	3	3	2	126	66	0	0	EQUAL	4a0cc443790649f6
+C-g20	seed13	solo-D-x3	3	3	2	82	53	0	0	EQUAL	b7b40e521a6ce989
+C-g20	seed13	solo-K-x2	3	3	2	160	98	0	0	EQUAL	9c74f820ed0ee44a
+C-g20	seed13	solo-K-x3	3	3	2	118	62	0	0	EQUAL	70946b645d2bf908
+C-g20	seed13	party-KDS-x3	3	3	6	161	82	0	0	EQUAL	5c87fda8716c9a70
+C-g20	seed13	party-KS-x3	3	3	4	114	70	0	0	EQUAL	224ec1f7e012f650
+C-g20	seed13	solo-S-x2	0	3	1		66	0	0	EQUAL	9b98d066cebc9296
+C-g20	seed13	solo-S-x3	0	3	1		53	0	0	EQUAL	cb1e4fa32e7efd5f
+C-g20	seed13	solo-D-x2	0	3	1		66	0	0	EQUAL	9b98d066cebc9296
+C-g20	seed13	solo-D-x3	0	3	1		53	0	0	EQUAL	cb1e4fa32e7efd5f
+C-g20	seed13	solo-K-x2	0	3	1		98	0	0	EQUAL	219f00ef33149a43
+C-g20	seed13	solo-K-x3	0	3	1		62	0	0	EQUAL	8b1bb4583a77d630
+C-g20	seed13	party-KDS-x3	0	3	3		82	0	0	EQUAL	cd005b86eba86e95
+C-g20	seed13	party-KS-x3	0	3	2		70	0	0	EQUAL	21ad1af8ee986091
+C-g20	seed13	solo-S-x2	3	0	1	109		0	0	EQUAL	031184f530cfe518
+C-g20	seed13	solo-S-x3	3	0	1	72		0	0	EQUAL	3cf730aabbf1208a
+C-g20	seed13	solo-D-x2	3	0	1	109		0	0	EQUAL	031184f530cfe518
+C-g20	seed13	solo-D-x3	3	0	1	72		0	0	EQUAL	3cf730aabbf1208a
+C-g20	seed13	solo-K-x2	3	0	1	141		0	0	EQUAL	dfc62d915d01a894
+C-g20	seed13	solo-K-x3	3	0	1	100		0	0	EQUAL	e33a87a2a00d06d7
+C-g20	seed13	party-KDS-x3	3	0	3	114		0	0	EQUAL	d086b6004d381a51
+C-g20	seed13	party-KS-x3	3	0	2	93		0	0	EQUAL	da7b50261a100aaf
+C-g20	seed14	solo-S-x2	3	3	2	119	56	0	0	EQUAL	cc6542d74e4687ce
+C-g20	seed14	solo-S-x3	3	3	2	93	44	0	0	EQUAL	792c28c4dd0f6ed1
+C-g20	seed14	solo-D-x2	3	3	2	119	56	0	0	EQUAL	cc6542d74e4687ce
+C-g20	seed14	solo-D-x3	3	3	2	93	44	0	0	EQUAL	792c28c4dd0f6ed1
+C-g20	seed14	solo-K-x2	3	3	2	168	85	0	0	EQUAL	cdaa31593a3dd129
+C-g20	seed14	solo-K-x3	3	3	2	121	71	0	0	EQUAL	dbf0eb3f3a42d9c3
+C-g20	seed14	party-KDS-x3	3	3	6	213	81	0	0	EQUAL	8c036e8ccfc4d2df
+C-g20	seed14	party-KS-x3	3	3	4	132	77	0	0	EQUAL	bc2e035b7a31eb12
+C-g20	seed14	solo-S-x2	0	3	1		56	0	0	EQUAL	dcebb012b1a22c62
+C-g20	seed14	solo-S-x3	0	3	1		44	0	0	EQUAL	1d2b90d4bda527e2
+C-g20	seed14	solo-D-x2	0	3	1		56	0	0	EQUAL	dcebb012b1a22c62
+C-g20	seed14	solo-D-x3	0	3	1		44	0	0	EQUAL	1d2b90d4bda527e2
+C-g20	seed14	solo-K-x2	0	3	1		85	0	0	EQUAL	0c198f24db478926
+C-g20	seed14	solo-K-x3	0	3	1		71	0	0	EQUAL	cef623e80c364e6b
+C-g20	seed14	party-KDS-x3	0	3	3		81	0	0	EQUAL	3d244fe127b5ab73
+C-g20	seed14	party-KS-x3	0	3	2		77	0	0	EQUAL	a803071cfe745d9e
+C-g20	seed14	solo-S-x2	3	0	1	105		0	0	EQUAL	e3fa28620c3213dc
+C-g20	seed14	solo-S-x3	3	0	1	72		0	0	EQUAL	f905680db5f40914
+C-g20	seed14	solo-D-x2	3	0	1	105		0	0	EQUAL	e3fa28620c3213dc
+C-g20	seed14	solo-D-x3	3	0	1	72		0	0	EQUAL	f905680db5f40914
+C-g20	seed14	solo-K-x2	3	0	1	142		0	0	EQUAL	d9a772a1cc7836ca
+C-g20	seed14	solo-K-x3	3	0	1	102		0	0	EQUAL	2ad9d09cc2fbc936
+C-g20	seed14	party-KDS-x3	3	0	3	146		0	0	EQUAL	f69e89ae208619e4
+C-g20	seed14	party-KS-x3	3	0	2	101		0	0	EQUAL	d5ad4ab898d44dfd
+C-g20	seed15	solo-S-x2	3	3	2	117	54	0	0	EQUAL	678557f38d5d1973
+C-g20	seed15	solo-S-x3	3	3	2	93	46	0	0	EQUAL	edd16f65a6ad6c2e
+C-g20	seed15	solo-D-x2	3	3	2	117	54	0	0	EQUAL	678557f38d5d1973
+C-g20	seed15	solo-D-x3	3	3	2	93	46	0	0	EQUAL	edd16f65a6ad6c2e
+C-g20	seed15	solo-K-x2	3	3	2	176	90	0	0	EQUAL	83097118c5951ee8
+C-g20	seed15	solo-K-x3	3	3	2	118	66	0	0	EQUAL	06653b870401e504
+C-g20	seed15	party-KDS-x3	3	3	6	203	90	0	0	EQUAL	59f2329ae7967c4c
+C-g20	seed15	party-KS-x3	3	3	4	122	70	0	0	EQUAL	89caadf45b9e2c77
+C-g20	seed15	solo-S-x2	0	3	1		54	0	0	EQUAL	cf478143918e96f4
+C-g20	seed15	solo-S-x3	0	3	1		46	0	0	EQUAL	c0e5e0620a759ea6
+C-g20	seed15	solo-D-x2	0	3	1		54	0	0	EQUAL	cf478143918e96f4
+C-g20	seed15	solo-D-x3	0	3	1		46	0	0	EQUAL	c0e5e0620a759ea6
+C-g20	seed15	solo-K-x2	0	3	1		90	0	0	EQUAL	a51d53d442550302
+C-g20	seed15	solo-K-x3	0	3	1		66	0	0	EQUAL	d6af94c418ba665c
+C-g20	seed15	party-KDS-x3	0	3	3		90	0	0	EQUAL	d2cd299425f441b3
+C-g20	seed15	party-KS-x3	0	3	2		70	0	0	EQUAL	dcaa0ffec307b80f
+C-g20	seed15	solo-S-x2	3	0	1	107		0	0	EQUAL	dd586468ee37c3d9
+C-g20	seed15	solo-S-x3	3	0	1	76		0	0	EQUAL	077d5ae736b80107
+C-g20	seed15	solo-D-x2	3	0	1	107		0	0	EQUAL	dd586468ee37c3d9
+C-g20	seed15	solo-D-x3	3	0	1	76		0	0	EQUAL	077d5ae736b80107
+C-g20	seed15	solo-K-x2	3	0	1	140		0	0	EQUAL	3600b26248db4da0
+C-g20	seed15	solo-K-x3	3	0	1	97		0	0	EQUAL	aabde51dee551269
+C-g20	seed15	party-KDS-x3	3	0	3	126		0	0	EQUAL	a8f00c15ecb8b6c1
+C-g20	seed15	party-KS-x3	3	0	2	91		0	0	EQUAL	841642c94cd15dfc
+C-g20	seed16	solo-S-x2	3	3	2	114	56	0	0	EQUAL	a21a1da9ff27b47c
+C-g20	seed16	solo-S-x3	3	3	2	86	45	0	0	EQUAL	d6223153bcead8bb
+C-g20	seed16	solo-D-x2	3	3	2	114	56	0	0	EQUAL	a21a1da9ff27b47c
+C-g20	seed16	solo-D-x3	3	3	2	86	45	0	0	EQUAL	d6223153bcead8bb
+C-g20	seed16	solo-K-x2	3	3	2	168	100	0	0	EQUAL	ca32e2fd514719c0
+C-g20	seed16	solo-K-x3	3	3	2	131	79	0	0	EQUAL	fb0a28d624f7e6a2
+C-g20	seed16	party-KDS-x3	3	3	6	197	78	0	0	EQUAL	d18489741c4fdc25
+C-g20	seed16	party-KS-x3	3	3	4	130	73	0	0	EQUAL	614a2d514df9112b
+C-g20	seed16	solo-S-x2	0	3	1		56	0	0	EQUAL	c7a58e6526872710
+C-g20	seed16	solo-S-x3	0	3	1		45	0	0	EQUAL	6058d86e0c7ab4ff
+C-g20	seed16	solo-D-x2	0	3	1		56	0	0	EQUAL	c7a58e6526872710
+C-g20	seed16	solo-D-x3	0	3	1		45	0	0	EQUAL	6058d86e0c7ab4ff
+C-g20	seed16	solo-K-x2	0	3	1		100	0	0	EQUAL	a4743a3660483852
+C-g20	seed16	solo-K-x3	0	3	1		79	0	0	EQUAL	468110b8645552ba
+C-g20	seed16	party-KDS-x3	0	3	3		78	0	0	EQUAL	8313f3d1e05bc661
+C-g20	seed16	party-KS-x3	0	3	2		73	0	0	EQUAL	4c13ea4bf6dc0716
+C-g20	seed16	solo-S-x2	3	0	1	113		0	0	EQUAL	3529d4bf413e3206
+C-g20	seed16	solo-S-x3	3	0	1	91		0	0	EQUAL	f647000049902bb0
+C-g20	seed16	solo-D-x2	3	0	1	113		0	0	EQUAL	3529d4bf413e3206
+C-g20	seed16	solo-D-x3	3	0	1	91		0	0	EQUAL	f647000049902bb0
+C-g20	seed16	solo-K-x2	3	0	1	140		0	0	EQUAL	da5d7aaa6c4d025e
+C-g20	seed16	solo-K-x3	3	0	1	97		0	0	EQUAL	96eea118221849a7
+C-g20	seed16	party-KDS-x3	3	0	3	151		0	0	EQUAL	e49f88f4926cc457
+C-g20	seed16	party-KS-x3	3	0	2	108		0	0	EQUAL	f27ff2daebcb33ce
+C-g20	seed17	solo-S-x2	3	3	2	129	54	0	0	EQUAL	9c5fceded0790c1e
+C-g20	seed17	solo-S-x3	3	3	2	85	50	0	0	EQUAL	74b5cdf8dc1992fc
+C-g20	seed17	solo-D-x2	3	3	2	129	54	0	0	EQUAL	9c5fceded0790c1e
+C-g20	seed17	solo-D-x3	3	3	2	85	50	0	0	EQUAL	74b5cdf8dc1992fc
+C-g20	seed17	solo-K-x2	3	3	2	158	97	0	0	EQUAL	4b7d28afcd04272d
+C-g20	seed17	solo-K-x3	3	3	2	111	65	0	0	EQUAL	7f5eb80b8c088ba6
+C-g20	seed17	party-KDS-x3	3	3	6	160	80	0	0	EQUAL	f58967cdfe464de7
+C-g20	seed17	party-KS-x3	3	3	4	128	86	0	0	EQUAL	adc6171d6277a154
+C-g20	seed17	solo-S-x2	0	3	1		54	0	0	EQUAL	17c43609b5c14023
+C-g20	seed17	solo-S-x3	0	3	1		50	0	0	EQUAL	36a39f4053580dc1
+C-g20	seed17	solo-D-x2	0	3	1		54	0	0	EQUAL	17c43609b5c14023
+C-g20	seed17	solo-D-x3	0	3	1		50	0	0	EQUAL	36a39f4053580dc1
+C-g20	seed17	solo-K-x2	0	3	1		97	0	0	EQUAL	362c9cdbaf78a37a
+C-g20	seed17	solo-K-x3	0	3	1		65	0	0	EQUAL	54fdc2e9c2786bbd
+C-g20	seed17	party-KDS-x3	0	3	3		80	0	0	EQUAL	86d4e7ba18fe0ba7
+C-g20	seed17	party-KS-x3	0	3	2		86	0	0	EQUAL	55e9a611b38e0db0
+C-g20	seed17	solo-S-x2	3	0	1	105		0	0	EQUAL	e560220c465c828a
+C-g20	seed17	solo-S-x3	3	0	1	83		0	0	EQUAL	f798db61e0e94c57
+C-g20	seed17	solo-D-x2	3	0	1	105		0	0	EQUAL	e560220c465c828a
+C-g20	seed17	solo-D-x3	3	0	1	83		0	0	EQUAL	f798db61e0e94c57
+C-g20	seed17	solo-K-x2	3	0	1	148		0	0	EQUAL	aa750ba95cbd5e24
+C-g20	seed17	solo-K-x3	3	0	1	95		0	0	EQUAL	35d764ce1bb07133
+C-g20	seed17	party-KDS-x3	3	0	3	141		0	0	EQUAL	82873538da8133bb
+C-g20	seed17	party-KS-x3	3	0	2	106		0	0	EQUAL	092774d4af712c16
+C-g20	seed18	solo-S-x2	3	3	2	113	56	0	0	EQUAL	c8ef33ba39702c92
+C-g20	seed18	solo-S-x3	3	3	2	89	46	0	0	EQUAL	d16a0cf2bb15f4c2
+C-g20	seed18	solo-D-x2	3	3	2	113	56	0	0	EQUAL	c8ef33ba39702c92
+C-g20	seed18	solo-D-x3	3	3	2	89	46	0	0	EQUAL	d16a0cf2bb15f4c2
+C-g20	seed18	solo-K-x2	3	3	2	169	103	0	0	EQUAL	f4bc97b2048c6c16
+C-g20	seed18	solo-K-x3	3	3	2	105	63	0	0	EQUAL	29be70248c3b2de7
+C-g20	seed18	party-KDS-x3	3	3	6	132	75	0	0	EQUAL	d812d0c6f47faf21
+C-g20	seed18	party-KS-x3	3	3	4	146	78	0	0	EQUAL	80668fd3a5fdbd1b
+C-g20	seed18	solo-S-x2	0	3	1		56	0	0	EQUAL	a1d2faa03bb016c4
+C-g20	seed18	solo-S-x3	0	3	1		46	0	0	EQUAL	6f75c3e3fdd87d7c
+C-g20	seed18	solo-D-x2	0	3	1		56	0	0	EQUAL	a1d2faa03bb016c4
+C-g20	seed18	solo-D-x3	0	3	1		46	0	0	EQUAL	6f75c3e3fdd87d7c
+C-g20	seed18	solo-K-x2	0	3	1		103	0	0	EQUAL	74076700af41f026
+C-g20	seed18	solo-K-x3	0	3	1		63	0	0	EQUAL	4de017a7195a8468
+C-g20	seed18	party-KDS-x3	0	3	3		75	0	0	EQUAL	4ed13de19cdd6492
+C-g20	seed18	party-KS-x3	0	3	2		78	0	0	EQUAL	8c01d283d9ff8454
+C-g20	seed18	solo-S-x2	3	0	1	127		0	0	EQUAL	07fdf2d03d035294
+C-g20	seed18	solo-S-x3	3	0	1	83		0	0	EQUAL	39a59b4dff7ca77e
+C-g20	seed18	solo-D-x2	3	0	1	127		0	0	EQUAL	07fdf2d03d035294
+C-g20	seed18	solo-D-x3	3	0	1	83		0	0	EQUAL	39a59b4dff7ca77e
+C-g20	seed18	solo-K-x2	3	0	1	143		0	0	EQUAL	85b82fea2921626b
+C-g20	seed18	solo-K-x3	3	0	1	101		0	0	EQUAL	f660cf46bd1eccde
+C-g20	seed18	party-KDS-x3	3	0	3	156		0	0	EQUAL	13491ba796ff1252
+C-g20	seed18	party-KS-x3	3	0	2	112		0	0	EQUAL	23ede5d5a053b235
+C-g20	seed19	solo-S-x2	3	3	2	112	52	0	0	EQUAL	24d8b73ca66dfe08
+C-g20	seed19	solo-S-x3	3	3	2	94	48	0	0	EQUAL	a4361d961b12215f
+C-g20	seed19	solo-D-x2	3	3	2	112	52	0	0	EQUAL	24d8b73ca66dfe08
+C-g20	seed19	solo-D-x3	3	3	2	94	48	0	0	EQUAL	a4361d961b12215f
+C-g20	seed19	solo-K-x2	3	3	2	172	102	0	0	EQUAL	4763269f5a86e3d8
+C-g20	seed19	solo-K-x3	3	3	2	120	60	0	0	EQUAL	1d3c98b663c6ebe3
+C-g20	seed19	party-KDS-x3	3	3	6	166	92	0	0	EQUAL	fc08e4df262f1895
+C-g20	seed19	party-KS-x3	3	3	4	141	86	0	0	EQUAL	ff4a38dd077324ed
+C-g20	seed19	solo-S-x2	0	3	1		52	0	0	EQUAL	8f0feb285a7fba86
+C-g20	seed19	solo-S-x3	0	3	1		48	0	0	EQUAL	af6a22b8f2b2bf25
+C-g20	seed19	solo-D-x2	0	3	1		52	0	0	EQUAL	8f0feb285a7fba86
+C-g20	seed19	solo-D-x3	0	3	1		48	0	0	EQUAL	af6a22b8f2b2bf25
+C-g20	seed19	solo-K-x2	0	3	1		102	0	0	EQUAL	a7f05a96f26f9cf9
+C-g20	seed19	solo-K-x3	0	3	1		60	0	0	EQUAL	356046125cb860bc
+C-g20	seed19	party-KDS-x3	0	3	3		92	0	0	EQUAL	83fddf583bcdd801
+C-g20	seed19	party-KS-x3	0	3	2		86	0	0	EQUAL	10b61fb23edbe778
+C-g20	seed19	solo-S-x2	3	0	1	102		0	0	EQUAL	2f6b0260cd23a28e
+C-g20	seed19	solo-S-x3	3	0	1	82		0	0	EQUAL	fb1e064b26757d03
+C-g20	seed19	solo-D-x2	3	0	1	102		0	0	EQUAL	2f6b0260cd23a28e
+C-g20	seed19	solo-D-x3	3	0	1	82		0	0	EQUAL	fb1e064b26757d03
+C-g20	seed19	solo-K-x2	3	0	1	158		0	0	EQUAL	69e932a33c8c8646
+C-g20	seed19	solo-K-x3	3	0	1	99		0	0	EQUAL	92bdcc30d842a1e8
+C-g20	seed19	party-KDS-x3	3	0	3	108		0	0	EQUAL	da2ca5bc4eb5897c
+C-g20	seed19	party-KS-x3	3	0	2	117		0	0	EQUAL	f4f79699fa9359c1
+R30	seed0	solo-S-x2	3	3	2	138	80	0	0	EQUAL	32c495afa3dc1998
+R30	seed0	solo-S-x3	3	3	2	118	65	0	0	EQUAL	177c2e412e49518d
+R30	seed0	solo-D-x2	3	3	2	138	80	0	0	EQUAL	32c495afa3dc1998
+R30	seed0	solo-D-x3	3	3	2	118	65	0	0	EQUAL	177c2e412e49518d
+R30	seed0	solo-K-x2	3	3	2	171	93	0	0	EQUAL	f2fa2fc6dbb261f9
+R30	seed0	solo-K-x3	3	3	2	117	71	0	0	EQUAL	dccd8fbbf4027989
+R30	seed0	party-KDS-x3	3	3	6	141	81	0	0	EQUAL	dc506baa38f5b74a
+R30	seed0	party-KS-x3	3	3	4	119	77	0	0	EQUAL	1eaefc6dd9d9595b
+R30	seed0	solo-S-x2	0	3	1		80	0	0	EQUAL	39dc09d0bcfef28e
+R30	seed0	solo-S-x3	0	3	1		65	0	0	EQUAL	27a400b1ba4a513d
+R30	seed0	solo-D-x2	0	3	1		80	0	0	EQUAL	39dc09d0bcfef28e
+R30	seed0	solo-D-x3	0	3	1		65	0	0	EQUAL	27a400b1ba4a513d
+R30	seed0	solo-K-x2	0	3	1		93	0	0	EQUAL	3ac4279e8f0b78da
+R30	seed0	solo-K-x3	0	3	1		71	0	0	EQUAL	bd5e0cbbc106a3c5
+R30	seed0	party-KDS-x3	0	3	3		81	0	0	EQUAL	798865aea9a6f4b6
+R30	seed0	party-KS-x3	0	3	2		77	0	0	EQUAL	00171247d942b5ac
+R30	seed0	solo-S-x2	3	0	1	133		0	0	EQUAL	238a47f8c6785848
+R30	seed0	solo-S-x3	3	0	1	92		0	0	EQUAL	c979c6fc91913e18
+R30	seed0	solo-D-x2	3	0	1	133		0	0	EQUAL	238a47f8c6785848
+R30	seed0	solo-D-x3	3	0	1	92		0	0	EQUAL	c979c6fc91913e18
+R30	seed0	solo-K-x2	3	0	1	135		0	0	EQUAL	f73563e45c116134
+R30	seed0	solo-K-x3	3	0	1	107		0	0	EQUAL	50c06d34fe8ed8c2
+R30	seed0	party-KDS-x3	3	0	3	113		0	0	EQUAL	81a5eb22db3bf865
+R30	seed0	party-KS-x3	3	0	2	106		0	0	EQUAL	bf6550620d1bb23a
+R30	seed1	solo-S-x2	3	3	2	140	89	0	0	EQUAL	14c01caff4a5d611
+R30	seed1	solo-S-x3	3	3	2	112	61	0	0	EQUAL	7910734de0a1f4dd
+R30	seed1	solo-D-x2	3	3	2	140	89	0	0	EQUAL	14c01caff4a5d611
+R30	seed1	solo-D-x3	3	3	2	112	61	0	0	EQUAL	7910734de0a1f4dd
+R30	seed1	solo-K-x2	3	3	2	168	102	0	0	EQUAL	188cea88c3e36526
+R30	seed1	solo-K-x3	3	3	2	98	62	0	0	EQUAL	ee68091956832f87
+R30	seed1	party-KDS-x3	3	3	6	146	82	0	0	EQUAL	5dfbc0bb700e6b16
+R30	seed1	party-KS-x3	3	3	4	123	64	0	0	EQUAL	e88ac6dc6813e77f
+R30	seed1	solo-S-x2	0	3	1		89	0	0	EQUAL	0b21b3d9f7211d98
+R30	seed1	solo-S-x3	0	3	1		61	0	0	EQUAL	9de7d9c760dcf0a3
+R30	seed1	solo-D-x2	0	3	1		89	0	0	EQUAL	0b21b3d9f7211d98
+R30	seed1	solo-D-x3	0	3	1		61	0	0	EQUAL	9de7d9c760dcf0a3
+R30	seed1	solo-K-x2	0	3	1		102	0	0	EQUAL	20d6b635123a1cf1
+R30	seed1	solo-K-x3	0	3	1		62	0	0	EQUAL	cc4336150323cdf5
+R30	seed1	party-KDS-x3	0	3	3		82	0	0	EQUAL	0f24c41e54227fd0
+R30	seed1	party-KS-x3	0	3	2		64	0	0	EQUAL	eaaa554885f07768
+R30	seed1	solo-S-x2	3	0	1	133		0	0	EQUAL	747f5ad9a8a85489
+R30	seed1	solo-S-x3	3	0	1	94		0	0	EQUAL	f5c344e34b1b9ab0
+R30	seed1	solo-D-x2	3	0	1	133		0	0	EQUAL	747f5ad9a8a85489
+R30	seed1	solo-D-x3	3	0	1	94		0	0	EQUAL	f5c344e34b1b9ab0
+R30	seed1	solo-K-x2	3	0	1	140		0	0	EQUAL	241132879075f3f0
+R30	seed1	solo-K-x3	3	0	1	94		0	0	EQUAL	d480a1cd3dc33de6
+R30	seed1	party-KDS-x3	3	0	3	111		0	0	EQUAL	cdacae98422c5430
+R30	seed1	party-KS-x3	3	0	2	106		0	0	EQUAL	2cc7a0e89324135c
+R30	seed2	solo-S-x2	3	3	2	134	79	0	0	EQUAL	2507804a83f156fc
+R30	seed2	solo-S-x3	3	3	2	93	53	0	0	EQUAL	2cb3cd680afa966a
+R30	seed2	solo-D-x2	3	3	2	134	79	0	0	EQUAL	2507804a83f156fc
+R30	seed2	solo-D-x3	3	3	2	93	53	0	0	EQUAL	2cb3cd680afa966a
+R30	seed2	solo-K-x2	3	3	2	169	97	0	0	EQUAL	9aaab3c6c41a47d3
+R30	seed2	solo-K-x3	3	3	2	118	60	0	0	EQUAL	558e999b08afeec2
+R30	seed2	party-KDS-x3	3	3	6	149	81	0	0	EQUAL	9a4f2157397ad1e0
+R30	seed2	party-KS-x3	3	3	4	119	65	0	0	EQUAL	b22ecde53a06735d
+R30	seed2	solo-S-x2	0	3	1		79	0	0	EQUAL	a998ed32c83e8509
+R30	seed2	solo-S-x3	0	3	1		53	0	0	EQUAL	9e600ace25bfb53a
+R30	seed2	solo-D-x2	0	3	1		79	0	0	EQUAL	a998ed32c83e8509
+R30	seed2	solo-D-x3	0	3	1		53	0	0	EQUAL	9e600ace25bfb53a
+R30	seed2	solo-K-x2	0	3	1		97	0	0	EQUAL	71e6f95d0e5db461
+R30	seed2	solo-K-x3	0	3	1		60	0	0	EQUAL	b3042f0c8d7c5fc2
+R30	seed2	party-KDS-x3	0	3	3		81	0	0	EQUAL	0ce1912583d4c630
+R30	seed2	party-KS-x3	0	3	2		65	0	0	EQUAL	ddc39572072c9d71
+R30	seed2	solo-S-x2	3	0	1	135		0	0	EQUAL	5403bba772db1222
+R30	seed2	solo-S-x3	3	0	1	77		0	0	EQUAL	3975a94acc60cf46
+R30	seed2	solo-D-x2	3	0	1	135		0	0	EQUAL	5403bba772db1222
+R30	seed2	solo-D-x3	3	0	1	77		0	0	EQUAL	3975a94acc60cf46
+R30	seed2	solo-K-x2	3	0	1	134		0	0	EQUAL	ec61b30e612d2a29
+R30	seed2	solo-K-x3	3	0	1	96		0	0	EQUAL	0df9debd427650bb
+R30	seed2	party-KDS-x3	3	0	3	106		0	0	EQUAL	88a92563d6d04399
+R30	seed2	party-KS-x3	3	0	2	117		0	0	EQUAL	1fd3bde69365632a
+R30	seed3	solo-S-x2	3	3	2	144	86	0	0	EQUAL	695ec05a74359641
+R30	seed3	solo-S-x3	3	3	2	117	68	0	0	EQUAL	2def24236d35f6a6
+R30	seed3	solo-D-x2	3	3	2	144	86	0	0	EQUAL	695ec05a74359641
+R30	seed3	solo-D-x3	3	3	2	117	68	0	0	EQUAL	2def24236d35f6a6
+R30	seed3	solo-K-x2	3	3	2	152	69	0	0	EQUAL	6730dc703b54cd55
+R30	seed3	solo-K-x3	3	3	2	105	55	0	0	EQUAL	e8efbd8f0025e82b
+R30	seed3	party-KDS-x3	3	3	6	125	81	0	0	EQUAL	e7b34c443b35f74e
+R30	seed3	party-KS-x3	3	3	4	126	80	0	0	EQUAL	03cb497e81b1de92
+R30	seed3	solo-S-x2	0	3	1		86	0	0	EQUAL	e9fb2635550717cd
+R30	seed3	solo-S-x3	0	3	1		68	0	0	EQUAL	0d7e4911b70f1efe
+R30	seed3	solo-D-x2	0	3	1		86	0	0	EQUAL	e9fb2635550717cd
+R30	seed3	solo-D-x3	0	3	1		68	0	0	EQUAL	0d7e4911b70f1efe
+R30	seed3	solo-K-x2	0	3	1		69	0	0	EQUAL	b96f393a39d40b12
+R30	seed3	solo-K-x3	0	3	1		55	0	0	EQUAL	ff0c1e4785c68b07
+R30	seed3	party-KDS-x3	0	3	3		81	0	0	EQUAL	4e0bf096b9e598f8
+R30	seed3	party-KS-x3	0	3	2		80	0	0	EQUAL	c85a145d29e3930a
+R30	seed3	solo-S-x2	3	0	1	128		0	0	EQUAL	2c0859c8632d17c1
+R30	seed3	solo-S-x3	3	0	1	82		0	0	EQUAL	910c05e2f8a89c67
+R30	seed3	solo-D-x2	3	0	1	128		0	0	EQUAL	2c0859c8632d17c1
+R30	seed3	solo-D-x3	3	0	1	82		0	0	EQUAL	910c05e2f8a89c67
+R30	seed3	solo-K-x2	3	0	1	124		0	0	EQUAL	be540ea9ecb29682
+R30	seed3	solo-K-x3	3	0	1	104		0	0	EQUAL	a5032cfab7c91f0b
+R30	seed3	party-KDS-x3	3	0	3	126		0	0	EQUAL	0e5682aefc8e7d53
+R30	seed3	party-KS-x3	3	0	2	115		0	0	EQUAL	85875dc75bdf31b3
+R30	seed4	solo-S-x2	3	3	2	143	79	0	0	EQUAL	7ffced0824efc600
+R30	seed4	solo-S-x3	3	3	2	89	44	0	0	EQUAL	f766c97d09346e4a
+R30	seed4	solo-D-x2	3	3	2	143	79	0	0	EQUAL	7ffced0824efc600
+R30	seed4	solo-D-x3	3	3	2	89	44	0	0	EQUAL	f766c97d09346e4a
+R30	seed4	solo-K-x2	3	3	2	173	99	0	0	EQUAL	5c2a3b9b1afb51aa
+R30	seed4	solo-K-x3	3	3	2	107	63	0	0	EQUAL	2ea8061a03288dc6
+R30	seed4	party-KDS-x3	3	3	6	134	83	0	0	EQUAL	a23e611b2afdd3cb
+R30	seed4	party-KS-x3	3	3	4	117	77	0	0	EQUAL	0a56e58e6234a5e4
+R30	seed4	solo-S-x2	0	3	1		79	0	0	EQUAL	52a21fcd4d3907b8
+R30	seed4	solo-S-x3	0	3	1		44	0	0	EQUAL	cd225f56bf4e41fe
+R30	seed4	solo-D-x2	0	3	1		79	0	0	EQUAL	52a21fcd4d3907b8
+R30	seed4	solo-D-x3	0	3	1		44	0	0	EQUAL	cd225f56bf4e41fe
+R30	seed4	solo-K-x2	0	3	1		99	0	0	EQUAL	0b916bbca2bc094e
+R30	seed4	solo-K-x3	0	3	1		63	0	0	EQUAL	02b85a552952dd96
+R30	seed4	party-KDS-x3	0	3	3		83	0	0	EQUAL	a32777931e994623
+R30	seed4	party-KS-x3	0	3	2		77	0	0	EQUAL	fb61c9a9993663a1
+R30	seed4	solo-S-x2	3	0	1	125		0	0	EQUAL	7926fa6dc4cac945
+R30	seed4	solo-S-x3	3	0	1	84		0	0	EQUAL	f164908084dafc05
+R30	seed4	solo-D-x2	3	0	1	125		0	0	EQUAL	7926fa6dc4cac945
+R30	seed4	solo-D-x3	3	0	1	84		0	0	EQUAL	f164908084dafc05
+R30	seed4	solo-K-x2	3	0	1	145		0	0	EQUAL	524fabe860c5be86
+R30	seed4	solo-K-x3	3	0	1	95		0	0	EQUAL	1b408ccf2bc6cc80
+R30	seed4	party-KDS-x3	3	0	3	139		0	0	EQUAL	674a17aba4771219
+R30	seed4	party-KS-x3	3	0	2	97		0	0	EQUAL	12e0f13dea26bb6b
+R30	seed5	solo-S-x2	3	3	2	120	70	0	0	EQUAL	c077f630da9c7003
+R30	seed5	solo-S-x3	3	3	2	84	58	0	0	EQUAL	4f5bc5b015718640
+R30	seed5	solo-D-x2	3	3	2	120	70	0	0	EQUAL	c077f630da9c7003
+R30	seed5	solo-D-x3	3	3	2	84	58	0	0	EQUAL	4f5bc5b015718640
+R30	seed5	solo-K-x2	3	3	2	178	106	0	0	EQUAL	000a4826824fa540
+R30	seed5	solo-K-x3	3	3	2	141	87	0	0	EQUAL	876010626094835e
+R30	seed5	party-KDS-x3	3	3	6	157	80	0	0	EQUAL	593dc262ea4c7e43
+R30	seed5	party-KS-x3	3	3	4	120	65	0	0	EQUAL	60fcf9bebaed0ef6
+R30	seed5	solo-S-x2	0	3	1		70	0	0	EQUAL	a9a31182487877a9
+R30	seed5	solo-S-x3	0	3	1		58	0	0	EQUAL	5eb86295d2509d51
+R30	seed5	solo-D-x2	0	3	1		70	0	0	EQUAL	a9a31182487877a9
+R30	seed5	solo-D-x3	0	3	1		58	0	0	EQUAL	5eb86295d2509d51
+R30	seed5	solo-K-x2	0	3	1		106	0	0	EQUAL	285df226bdc1d221
+R30	seed5	solo-K-x3	0	3	1		87	0	0	EQUAL	a0bb13e9af60c0b0
+R30	seed5	party-KDS-x3	0	3	3		80	0	0	EQUAL	d5ffea1735669e67
+R30	seed5	party-KS-x3	0	3	2		65	0	0	EQUAL	d90688b5dba7a5cf
+R30	seed5	solo-S-x2	3	0	1	124		0	0	EQUAL	ed5a5543dfdd072c
+R30	seed5	solo-S-x3	3	0	1	96		0	0	EQUAL	1338470dfc9d875a
+R30	seed5	solo-D-x2	3	0	1	124		0	0	EQUAL	ed5a5543dfdd072c
+R30	seed5	solo-D-x3	3	0	1	96		0	0	EQUAL	1338470dfc9d875a
+R30	seed5	solo-K-x2	3	0	1	156		0	0	EQUAL	f853342c32fc8b4b
+R30	seed5	solo-K-x3	3	0	1	113		0	0	EQUAL	aaeef9045adc8483
+R30	seed5	party-KDS-x3	3	0	3	112		0	0	EQUAL	d59c21d96da5423f
+R30	seed5	party-KS-x3	3	0	2	108		0	0	EQUAL	88cae4a881ff8b42
+R30	seed6	solo-S-x2	3	3	2	105	70	0	0	EQUAL	f02ac9eb7ad1f75f
+R30	seed6	solo-S-x3	3	3	2	96	47	0	0	EQUAL	250473329fabf84b
+R30	seed6	solo-D-x2	3	3	2	105	70	0	0	EQUAL	f02ac9eb7ad1f75f
+R30	seed6	solo-D-x3	3	3	2	96	47	0	0	EQUAL	250473329fabf84b
+R30	seed6	solo-K-x2	3	3	2	162	91	0	0	EQUAL	fc1bd7a1f64150b1
+R30	seed6	solo-K-x3	3	3	2	116	70	0	0	EQUAL	f50d2f4c21dac062
+R30	seed6	party-KDS-x3	3	3	6	142	75	0	0	EQUAL	93354e82c83abccd
+R30	seed6	party-KS-x3	3	3	4	116	63	0	0	EQUAL	48985073e4204605
+R30	seed6	solo-S-x2	0	3	1		70	0	0	EQUAL	c18de9d20dac1e10
+R30	seed6	solo-S-x3	0	3	1		47	0	0	EQUAL	b8f3c82dbbf584e9
+R30	seed6	solo-D-x2	0	3	1		70	0	0	EQUAL	c18de9d20dac1e10
+R30	seed6	solo-D-x3	0	3	1		47	0	0	EQUAL	b8f3c82dbbf584e9
+R30	seed6	solo-K-x2	0	3	1		91	0	0	EQUAL	96a8d9d336b01cdd
+R30	seed6	solo-K-x3	0	3	1		70	0	0	EQUAL	e150300730754369
+R30	seed6	party-KDS-x3	0	3	3		75	0	0	EQUAL	8344db96d8424649
+R30	seed6	party-KS-x3	0	3	2		63	0	0	EQUAL	57de50b9c7c84c8d
+R30	seed6	solo-S-x2	3	0	1	122		0	0	EQUAL	1b113d196249ce07
+R30	seed6	solo-S-x3	3	0	1	76		0	0	EQUAL	bc1e4b8ed21af426
+R30	seed6	solo-D-x2	3	0	1	122		0	0	EQUAL	1b113d196249ce07
+R30	seed6	solo-D-x3	3	0	1	76		0	0	EQUAL	bc1e4b8ed21af426
+R30	seed6	solo-K-x2	3	0	1	142		0	0	EQUAL	36368337a8805c32
+R30	seed6	solo-K-x3	3	0	1	93		0	0	EQUAL	feac682f6fea18b9
+R30	seed6	party-KDS-x3	3	0	3	110		0	0	EQUAL	020990b68df34526
+R30	seed6	party-KS-x3	3	0	2	102		0	0	EQUAL	bdd813fb109bd3df
+R30	seed7	solo-S-x2	3	3	2	139	75	0	0	EQUAL	1be8bd95fa20f366
+R30	seed7	solo-S-x3	3	3	2	111	68	0	0	EQUAL	f951f57b92c38594
+R30	seed7	solo-D-x2	3	3	2	139	75	0	0	EQUAL	1be8bd95fa20f366
+R30	seed7	solo-D-x3	3	3	2	111	68	0	0	EQUAL	f951f57b92c38594
+R30	seed7	solo-K-x2	3	3	2	161	91	0	0	EQUAL	5f3d8758f49ee75a
+R30	seed7	solo-K-x3	3	3	2	112	67	0	0	EQUAL	9ebc4d021236fa70
+R30	seed7	party-KDS-x3	3	3	6	125	83	0	0	EQUAL	1c5cbba224f8e95c
+R30	seed7	party-KS-x3	3	3	4	131	72	0	0	EQUAL	c36a142c9c35d549
+R30	seed7	solo-S-x2	0	3	1		75	0	0	EQUAL	2593271c140b5ba4
+R30	seed7	solo-S-x3	0	3	1		68	0	0	EQUAL	669ba7e153ed54b0
+R30	seed7	solo-D-x2	0	3	1		75	0	0	EQUAL	2593271c140b5ba4
+R30	seed7	solo-D-x3	0	3	1		68	0	0	EQUAL	669ba7e153ed54b0
+R30	seed7	solo-K-x2	0	3	1		91	0	0	EQUAL	8b23a93e6cbc6296
+R30	seed7	solo-K-x3	0	3	1		67	0	0	EQUAL	3614d7e29e5081f2
+R30	seed7	party-KDS-x3	0	3	3		83	0	0	EQUAL	cec865b977e764a6
+R30	seed7	party-KS-x3	0	3	2		72	0	0	EQUAL	30a2718f0dc1127c
+R30	seed7	solo-S-x2	3	0	1	117		0	0	EQUAL	61297bf618d6d5d7
+R30	seed7	solo-S-x3	3	0	1	80		0	0	EQUAL	8289a138abc1717c
+R30	seed7	solo-D-x2	3	0	1	117		0	0	EQUAL	61297bf618d6d5d7
+R30	seed7	solo-D-x3	3	0	1	80		0	0	EQUAL	8289a138abc1717c
+R30	seed7	solo-K-x2	3	0	1	139		0	0	EQUAL	4c0a6758b1cf8de3
+R30	seed7	solo-K-x3	3	0	1	102		0	0	EQUAL	a5bd35f4e8dba57f
+R30	seed7	party-KDS-x3	3	0	3	136		0	0	EQUAL	09111d3c075a014d
+R30	seed7	party-KS-x3	3	0	2	101		0	0	EQUAL	0c1b876fc9a300cb
+R30	seed8	solo-S-x2	3	3	2	119	77	0	0	EQUAL	c7562320c582321b
+R30	seed8	solo-S-x3	3	3	2	90	47	0	0	EQUAL	445aabac73eeb2e3
+R30	seed8	solo-D-x2	3	3	2	119	77	0	0	EQUAL	c7562320c582321b
+R30	seed8	solo-D-x3	3	3	2	90	47	0	0	EQUAL	445aabac73eeb2e3
+R30	seed8	solo-K-x2	3	3	2	171	103	0	0	EQUAL	dd4fceaf59079ee2
+R30	seed8	solo-K-x3	3	3	2	122	76	0	0	EQUAL	d197880deb8ed1de
+R30	seed8	party-KDS-x3	3	3	6	149	80	0	0	EQUAL	6d1e0d96045a4a77
+R30	seed8	party-KS-x3	3	3	4	110	67	0	0	EQUAL	d2a5f8b47e079920
+R30	seed8	solo-S-x2	0	3	1		77	0	0	EQUAL	9b7bdef009a94f5a
+R30	seed8	solo-S-x3	0	3	1		47	0	0	EQUAL	bfb8ce4ce332f961
+R30	seed8	solo-D-x2	0	3	1		77	0	0	EQUAL	9b7bdef009a94f5a
+R30	seed8	solo-D-x3	0	3	1		47	0	0	EQUAL	bfb8ce4ce332f961
+R30	seed8	solo-K-x2	0	3	1		103	0	0	EQUAL	c83683d37bb7af9e
+R30	seed8	solo-K-x3	0	3	1		76	0	0	EQUAL	f5aa7e595320cbaa
+R30	seed8	party-KDS-x3	0	3	3		80	0	0	EQUAL	a621703624d1be33
+R30	seed8	party-KS-x3	0	3	2		67	0	0	EQUAL	bee17dde5159057a
+R30	seed8	solo-S-x2	3	0	1	127		0	0	EQUAL	9bb76c9ccbc9b148
+R30	seed8	solo-S-x3	3	0	1	67		0	0	EQUAL	e13a9a8486697d10
+R30	seed8	solo-D-x2	3	0	1	127		0	0	EQUAL	9bb76c9ccbc9b148
+R30	seed8	solo-D-x3	3	0	1	67		0	0	EQUAL	e13a9a8486697d10
+R30	seed8	solo-K-x2	3	0	1	142		0	0	EQUAL	a70d55140f9641d7
+R30	seed8	solo-K-x3	3	0	1	98		0	0	EQUAL	55dc59a5d6362243
+R30	seed8	party-KDS-x3	3	0	3	107		0	0	EQUAL	3273928f55bf534a
+R30	seed8	party-KS-x3	3	0	2	108		0	0	EQUAL	d200e45d1f85f347
+R30	seed9	solo-S-x2	3	3	2	157	88	0	0	EQUAL	a8adc9cfb1352954
+R30	seed9	solo-S-x3	3	3	2	90	55	0	0	EQUAL	9b940cc1060f27d4
+R30	seed9	solo-D-x2	3	3	2	157	88	0	0	EQUAL	a8adc9cfb1352954
+R30	seed9	solo-D-x3	3	3	2	90	55	0	0	EQUAL	9b940cc1060f27d4
+R30	seed9	solo-K-x2	3	3	2	160	97	0	0	EQUAL	92661c22d0aa2ab5
+R30	seed9	solo-K-x3	3	3	2	125	79	0	0	EQUAL	17988f6d071d05d6
+R30	seed9	party-KDS-x3	3	3	6	123	76	0	0	EQUAL	0a0d7b904c7e3213
+R30	seed9	party-KS-x3	3	3	4	128	84	0	0	EQUAL	e0cfd86641c143e0
+R30	seed9	solo-S-x2	0	3	1		88	0	0	EQUAL	bb6b10cc6b75b748
+R30	seed9	solo-S-x3	0	3	1		55	0	0	EQUAL	9d402b32c44f6905
+R30	seed9	solo-D-x2	0	3	1		88	0	0	EQUAL	bb6b10cc6b75b748
+R30	seed9	solo-D-x3	0	3	1		55	0	0	EQUAL	9d402b32c44f6905
+R30	seed9	solo-K-x2	0	3	1		97	0	0	EQUAL	8c04838bcbc953c4
+R30	seed9	solo-K-x3	0	3	1		79	0	0	EQUAL	f0bc704a375bc2a7
+R30	seed9	party-KDS-x3	0	3	3		76	0	0	EQUAL	a8bb169dc24d1a3c
+R30	seed9	party-KS-x3	0	3	2		84	0	0	EQUAL	3c69ebb61a9afc42
+R30	seed9	solo-S-x2	3	0	1	158		0	0	EQUAL	3474785fccf85703
+R30	seed9	solo-S-x3	3	0	1	84		0	0	EQUAL	0f1f2193ed825844
+R30	seed9	solo-D-x2	3	0	1	158		0	0	EQUAL	3474785fccf85703
+R30	seed9	solo-D-x3	3	0	1	84		0	0	EQUAL	0f1f2193ed825844
+R30	seed9	solo-K-x2	3	0	1	134		0	0	EQUAL	15d611aca5c70751
+R30	seed9	solo-K-x3	3	0	1	105		0	0	EQUAL	3f335e6a3873f396
+R30	seed9	party-KDS-x3	3	0	3	122		0	0	EQUAL	5db39ec0855c4c08
+R30	seed9	party-KS-x3	3	0	2	118		0	0	EQUAL	7acfb2819d1a7f3c
+R30	seed10	solo-S-x2	3	3	2	128	73	0	0	EQUAL	59ee4257dee15772
+R30	seed10	solo-S-x3	3	3	2	98	53	0	0	EQUAL	b48f563867e3e044
+R30	seed10	solo-D-x2	3	3	2	128	73	0	0	EQUAL	59ee4257dee15772
+R30	seed10	solo-D-x3	3	3	2	98	53	0	0	EQUAL	b48f563867e3e044
+R30	seed10	solo-K-x2	3	3	2	161	95	0	0	EQUAL	50e3d45e4d91703a
+R30	seed10	solo-K-x3	3	3	2	114	67	0	0	EQUAL	9c6ad6c684fb392e
+R30	seed10	party-KDS-x3	3	3	6	132	80	0	0	EQUAL	3d329d1513bf74f3
+R30	seed10	party-KS-x3	3	3	4	130	79	0	0	EQUAL	7a43c4b399b2aaa8
+R30	seed10	solo-S-x2	0	3	1		73	0	0	EQUAL	8e626609d87df565
+R30	seed10	solo-S-x3	0	3	1		53	0	0	EQUAL	80aa1d2a677cf1d6
+R30	seed10	solo-D-x2	0	3	1		73	0	0	EQUAL	8e626609d87df565
+R30	seed10	solo-D-x3	0	3	1		53	0	0	EQUAL	80aa1d2a677cf1d6
+R30	seed10	solo-K-x2	0	3	1		95	0	0	EQUAL	4c04b6fedd2690e8
+R30	seed10	solo-K-x3	0	3	1		67	0	0	EQUAL	1a467a29bb8b1758
+R30	seed10	party-KDS-x3	0	3	3		80	0	0	EQUAL	039d48fa2c2c9bbc
+R30	seed10	party-KS-x3	0	3	2		79	0	0	EQUAL	95da9ec65f920f48
+R30	seed10	solo-S-x2	3	0	1	114		0	0	EQUAL	6598f9a401054045
+R30	seed10	solo-S-x3	3	0	1	82		0	0	EQUAL	8efb881c4ac71401
+R30	seed10	solo-D-x2	3	0	1	114		0	0	EQUAL	6598f9a401054045
+R30	seed10	solo-D-x3	3	0	1	82		0	0	EQUAL	8efb881c4ac71401
+R30	seed10	solo-K-x2	3	0	1	150		0	0	EQUAL	f8de01ca7f07017e
+R30	seed10	solo-K-x3	3	0	1	89		0	0	EQUAL	d0248c17ce10346b
+R30	seed10	party-KDS-x3	3	0	3	118		0	0	EQUAL	1b0d2871eea741e1
+R30	seed10	party-KS-x3	3	0	2	114		0	0	EQUAL	8ac1ba8614c9f06f
+R30	seed11	solo-S-x2	3	3	2	154	85	0	0	EQUAL	c22791d8209839fc
+R30	seed11	solo-S-x3	3	3	2	112	65	0	0	EQUAL	459427b7c1973886
+R30	seed11	solo-D-x2	3	3	2	154	85	0	0	EQUAL	c22791d8209839fc
+R30	seed11	solo-D-x3	3	3	2	112	65	0	0	EQUAL	459427b7c1973886
+R30	seed11	solo-K-x2	3	3	2	163	98	0	0	EQUAL	adc0c80f4b3db274
+R30	seed11	solo-K-x3	3	3	2	126	67	0	0	EQUAL	a5ba69c2a7f58020
+R30	seed11	party-KDS-x3	3	3	6	152	96	0	0	EQUAL	d42dc9edc979b9a2
+R30	seed11	party-KS-x3	3	3	4	141	93	0	0	EQUAL	c61e6951f94445fd
+R30	seed11	solo-S-x2	0	3	1		85	0	0	EQUAL	82b8ae161c2f6c27
+R30	seed11	solo-S-x3	0	3	1		65	0	0	EQUAL	14327e015c398ebc
+R30	seed11	solo-D-x2	0	3	1		85	0	0	EQUAL	82b8ae161c2f6c27
+R30	seed11	solo-D-x3	0	3	1		65	0	0	EQUAL	14327e015c398ebc
+R30	seed11	solo-K-x2	0	3	1		98	0	0	EQUAL	92ea7fa00d6a827f
+R30	seed11	solo-K-x3	0	3	1		67	0	0	EQUAL	89c1c176bc916d45
+R30	seed11	party-KDS-x3	0	3	3		96	0	0	EQUAL	5135bba86637615f
+R30	seed11	party-KS-x3	0	3	2		93	0	0	EQUAL	42e2541c9ccdf196
+R30	seed11	solo-S-x2	3	0	1	141		0	0	EQUAL	4f8455ca9f312e32
+R30	seed11	solo-S-x3	3	0	1	97		0	0	EQUAL	bc6688d1c12b8e7f
+R30	seed11	solo-D-x2	3	0	1	141		0	0	EQUAL	4f8455ca9f312e32
+R30	seed11	solo-D-x3	3	0	1	97		0	0	EQUAL	bc6688d1c12b8e7f
+R30	seed11	solo-K-x2	3	0	1	148		0	0	EQUAL	7130537c446bf5fc
+R30	seed11	solo-K-x3	3	0	1	96		0	0	EQUAL	9054c4f363d94e4b
+R30	seed11	party-KDS-x3	3	0	3	135		0	0	EQUAL	d841d48ab22d4019
+R30	seed11	party-KS-x3	3	0	2	144		0	0	EQUAL	cebe4b9aca77c820
+R30	seed12	solo-S-x2	3	3	2	141	77	0	0	EQUAL	5ecbc0a4b55a8cce
+R30	seed12	solo-S-x3	3	3	2	95	54	0	0	EQUAL	aafebe893076c390
+R30	seed12	solo-D-x2	3	3	2	141	77	0	0	EQUAL	5ecbc0a4b55a8cce
+R30	seed12	solo-D-x3	3	3	2	95	54	0	0	EQUAL	aafebe893076c390
+R30	seed12	solo-K-x2	3	3	2	166	87	0	0	EQUAL	b60cff0364e4ed7c
+R30	seed12	solo-K-x3	3	3	2	127	75	0	0	EQUAL	83cc5b5678326081
+R30	seed12	party-KDS-x3	3	3	6	135	79	0	0	EQUAL	2ae5803b4070135d
+R30	seed12	party-KS-x3	3	3	4	168	108	0	0	EQUAL	fd523e0654b7762d
+R30	seed12	solo-S-x2	0	3	1		77	0	0	EQUAL	ea1303ade318c66f
+R30	seed12	solo-S-x3	0	3	1		54	0	0	EQUAL	486cd414ca5b4087
+R30	seed12	solo-D-x2	0	3	1		77	0	0	EQUAL	ea1303ade318c66f
+R30	seed12	solo-D-x3	0	3	1		54	0	0	EQUAL	486cd414ca5b4087
+R30	seed12	solo-K-x2	0	3	1		87	0	0	EQUAL	c1c325a0bc6a2591
+R30	seed12	solo-K-x3	0	3	1		75	0	0	EQUAL	ec808de2215b7a0d
+R30	seed12	party-KDS-x3	0	3	3		79	0	0	EQUAL	299b98788d006d5e
+R30	seed12	party-KS-x3	0	3	2		108	0	0	EQUAL	af8baf38cd3ea49d
+R30	seed12	solo-S-x2	3	0	1	127		0	0	EQUAL	e66535bf396e15b0
+R30	seed12	solo-S-x3	3	0	1	77		0	0	EQUAL	6507652fedcfa053
+R30	seed12	solo-D-x2	3	0	1	127		0	0	EQUAL	e66535bf396e15b0
+R30	seed12	solo-D-x3	3	0	1	77		0	0	EQUAL	6507652fedcfa053
+R30	seed12	solo-K-x2	3	0	1	128		0	0	EQUAL	0f569a289a04c979
+R30	seed12	solo-K-x3	3	0	1	108		0	0	EQUAL	50a0b7d52b1630ca
+R30	seed12	party-KDS-x3	3	0	3	113		0	0	EQUAL	f6c87ec2b43aadb4
+R30	seed12	party-KS-x3	3	0	2	142		0	0	EQUAL	c97be8eacabb06c2
+R30	seed13	solo-S-x2	3	3	2	114	70	0	0	EQUAL	138fd46543ec94c3
+R30	seed13	solo-S-x3	3	3	2	90	51	0	0	EQUAL	52f338181dcd09de
+R30	seed13	solo-D-x2	3	3	2	114	70	0	0	EQUAL	138fd46543ec94c3
+R30	seed13	solo-D-x3	3	3	2	90	51	0	0	EQUAL	52f338181dcd09de
+R30	seed13	solo-K-x2	3	3	2	160	98	0	0	EQUAL	9c74f820ed0ee44a
+R30	seed13	solo-K-x3	3	3	2	118	62	0	0	EQUAL	70946b645d2bf908
+R30	seed13	party-KDS-x3	3	3	6	164	82	0	0	EQUAL	afa43dba197122c2
+R30	seed13	party-KS-x3	3	3	4	114	70	0	0	EQUAL	9c670cacfc3c7e33
+R30	seed13	solo-S-x2	0	3	1		70	0	0	EQUAL	7cd87cbcf8931141
+R30	seed13	solo-S-x3	0	3	1		51	0	0	EQUAL	e8ade2db46bf1688
+R30	seed13	solo-D-x2	0	3	1		70	0	0	EQUAL	7cd87cbcf8931141
+R30	seed13	solo-D-x3	0	3	1		51	0	0	EQUAL	e8ade2db46bf1688
+R30	seed13	solo-K-x2	0	3	1		98	0	0	EQUAL	219f00ef33149a43
+R30	seed13	solo-K-x3	0	3	1		62	0	0	EQUAL	8b1bb4583a77d630
+R30	seed13	party-KDS-x3	0	3	3		82	0	0	EQUAL	c67c859df61d2226
+R30	seed13	party-KS-x3	0	3	2		70	0	0	EQUAL	35c955543f4d7d73
+R30	seed13	solo-S-x2	3	0	1	114		0	0	EQUAL	003237b2ee2935de
+R30	seed13	solo-S-x3	3	0	1	93		0	0	EQUAL	16b438e6fbc83604
+R30	seed13	solo-D-x2	3	0	1	114		0	0	EQUAL	003237b2ee2935de
+R30	seed13	solo-D-x3	3	0	1	93		0	0	EQUAL	16b438e6fbc83604
+R30	seed13	solo-K-x2	3	0	1	141		0	0	EQUAL	dfc62d915d01a894
+R30	seed13	solo-K-x3	3	0	1	100		0	0	EQUAL	e33a87a2a00d06d7
+R30	seed13	party-KDS-x3	3	0	3	109		0	0	EQUAL	6e53ec1da35d4588
+R30	seed13	party-KS-x3	3	0	2	93		0	0	EQUAL	19c4f5395243040b
+R30	seed14	solo-S-x2	3	3	2	144	77	0	0	EQUAL	9c804fa84e77e88f
+R30	seed14	solo-S-x3	3	3	2	93	53	0	0	EQUAL	edf00045ba6734d6
+R30	seed14	solo-D-x2	3	3	2	144	77	0	0	EQUAL	9c804fa84e77e88f
+R30	seed14	solo-D-x3	3	3	2	93	53	0	0	EQUAL	edf00045ba6734d6
+R30	seed14	solo-K-x2	3	3	2	168	85	0	0	EQUAL	cdaa31593a3dd129
+R30	seed14	solo-K-x3	3	3	2	121	71	0	0	EQUAL	dbf0eb3f3a42d9c3
+R30	seed14	party-KDS-x3	3	3	6	198	81	0	0	EQUAL	f245b756c1cbc0cc
+R30	seed14	party-KS-x3	3	3	4	141	77	0	0	EQUAL	23157c9add481ea4
+R30	seed14	solo-S-x2	0	3	1		77	0	0	EQUAL	6d4f280273129655
+R30	seed14	solo-S-x3	0	3	1		53	0	0	EQUAL	d7ee2c3b1d59ac8f
+R30	seed14	solo-D-x2	0	3	1		77	0	0	EQUAL	6d4f280273129655
+R30	seed14	solo-D-x3	0	3	1		53	0	0	EQUAL	d7ee2c3b1d59ac8f
+R30	seed14	solo-K-x2	0	3	1		85	0	0	EQUAL	0c198f24db478926
+R30	seed14	solo-K-x3	0	3	1		71	0	0	EQUAL	cef623e80c364e6b
+R30	seed14	party-KDS-x3	0	3	3		81	0	0	EQUAL	4f98c6ec30033ccd
+R30	seed14	party-KS-x3	0	3	2		77	0	0	EQUAL	c112c2019cec615e
+R30	seed14	solo-S-x2	3	0	1	125		0	0	EQUAL	9f37f5dd7c785b12
+R30	seed14	solo-S-x3	3	0	1	82		0	0	EQUAL	225ec573f17a86c1
+R30	seed14	solo-D-x2	3	0	1	125		0	0	EQUAL	9f37f5dd7c785b12
+R30	seed14	solo-D-x3	3	0	1	82		0	0	EQUAL	225ec573f17a86c1
+R30	seed14	solo-K-x2	3	0	1	142		0	0	EQUAL	d9a772a1cc7836ca
+R30	seed14	solo-K-x3	3	0	1	102		0	0	EQUAL	2ad9d09cc2fbc936
+R30	seed14	party-KDS-x3	3	0	3	125		0	0	EQUAL	546f0668f9459c7f
+R30	seed14	party-KS-x3	3	0	2	101		0	0	EQUAL	871279f58fd2ebbe
+R30	seed15	solo-S-x2	3	3	2	131	72	0	0	EQUAL	037e9cc2957703fe
+R30	seed15	solo-S-x3	3	3	2	96	46	0	0	EQUAL	7952a141a04346d5
+R30	seed15	solo-D-x2	3	3	2	131	72	0	0	EQUAL	037e9cc2957703fe
+R30	seed15	solo-D-x3	3	3	2	96	46	0	0	EQUAL	7952a141a04346d5
+R30	seed15	solo-K-x2	3	3	2	176	90	0	0	EQUAL	83097118c5951ee8
+R30	seed15	solo-K-x3	3	3	2	118	66	0	0	EQUAL	06653b870401e504
+R30	seed15	party-KDS-x3	3	3	6	189	90	0	0	EQUAL	ccfff4995558be59
+R30	seed15	party-KS-x3	3	3	4	122	70	0	0	EQUAL	5f8955710fe10607
+R30	seed15	solo-S-x2	0	3	1		72	0	0	EQUAL	446d4a3b01a53747
+R30	seed15	solo-S-x3	0	3	1		46	0	0	EQUAL	80d98ea5016d2794
+R30	seed15	solo-D-x2	0	3	1		72	0	0	EQUAL	446d4a3b01a53747
+R30	seed15	solo-D-x3	0	3	1		46	0	0	EQUAL	80d98ea5016d2794
+R30	seed15	solo-K-x2	0	3	1		90	0	0	EQUAL	a51d53d442550302
+R30	seed15	solo-K-x3	0	3	1		66	0	0	EQUAL	d6af94c418ba665c
+R30	seed15	party-KDS-x3	0	3	3		90	0	0	EQUAL	ba2e8bcbbc371343
+R30	seed15	party-KS-x3	0	3	2		70	0	0	EQUAL	9acaa77f83660c3a
+R30	seed15	solo-S-x2	3	0	1	133		0	0	EQUAL	52617e647c52afb4
+R30	seed15	solo-S-x3	3	0	1	72		0	0	EQUAL	fb93f1b223eb70f2
+R30	seed15	solo-D-x2	3	0	1	133		0	0	EQUAL	52617e647c52afb4
+R30	seed15	solo-D-x3	3	0	1	72		0	0	EQUAL	fb93f1b223eb70f2
+R30	seed15	solo-K-x2	3	0	1	140		0	0	EQUAL	3600b26248db4da0
+R30	seed15	solo-K-x3	3	0	1	97		0	0	EQUAL	aabde51dee551269
+R30	seed15	party-KDS-x3	3	0	3	113		0	0	EQUAL	0011d218cdcac638
+R30	seed15	party-KS-x3	3	0	2	91		0	0	EQUAL	a47d6b14c64c06bd
+R30	seed16	solo-S-x2	3	3	2	135	79	0	0	EQUAL	7ddf89c70d02e382
+R30	seed16	solo-S-x3	3	3	2	98	58	0	0	EQUAL	6efd165ccdc78434
+R30	seed16	solo-D-x2	3	3	2	135	79	0	0	EQUAL	7ddf89c70d02e382
+R30	seed16	solo-D-x3	3	3	2	98	58	0	0	EQUAL	6efd165ccdc78434
+R30	seed16	solo-K-x2	3	3	2	168	100	0	0	EQUAL	ca32e2fd514719c0
+R30	seed16	solo-K-x3	3	3	2	131	79	0	0	EQUAL	fb0a28d624f7e6a2
+R30	seed16	party-KDS-x3	3	3	6	154	78	0	0	EQUAL	654b40572c9a1841
+R30	seed16	party-KS-x3	3	3	4	130	73	0	0	EQUAL	7cdcd002840abe57
+R30	seed16	solo-S-x2	0	3	1		79	0	0	EQUAL	eac3f73f3e39d678
+R30	seed16	solo-S-x3	0	3	1		58	0	0	EQUAL	67b810cf3e9a6155
+R30	seed16	solo-D-x2	0	3	1		79	0	0	EQUAL	eac3f73f3e39d678
+R30	seed16	solo-D-x3	0	3	1		58	0	0	EQUAL	67b810cf3e9a6155
+R30	seed16	solo-K-x2	0	3	1		100	0	0	EQUAL	a4743a3660483852
+R30	seed16	solo-K-x3	0	3	1		79	0	0	EQUAL	468110b8645552ba
+R30	seed16	party-KDS-x3	0	3	3		78	0	0	EQUAL	f7983688afbbe6fe
+R30	seed16	party-KS-x3	0	3	2		73	0	0	EQUAL	8458a57d10ce661c
+R30	seed16	solo-S-x2	3	0	1	111		0	0	EQUAL	c6a21574a90207ae
+R30	seed16	solo-S-x3	3	0	1	75		0	0	EQUAL	15fde3b27542d63c
+R30	seed16	solo-D-x2	3	0	1	111		0	0	EQUAL	c6a21574a90207ae
+R30	seed16	solo-D-x3	3	0	1	75		0	0	EQUAL	15fde3b27542d63c
+R30	seed16	solo-K-x2	3	0	1	140		0	0	EQUAL	da5d7aaa6c4d025e
+R30	seed16	solo-K-x3	3	0	1	97		0	0	EQUAL	96eea118221849a7
+R30	seed16	party-KDS-x3	3	0	3	104		0	0	EQUAL	e0cf53104c2462f7
+R30	seed16	party-KS-x3	3	0	2	108		0	0	EQUAL	e291848554f3326f
+R30	seed17	solo-S-x2	3	3	2	137	77	0	0	EQUAL	843b3d35bfb3f1f0
+R30	seed17	solo-S-x3	3	3	2	97	50	0	0	EQUAL	4a68a4282d18cdd4
+R30	seed17	solo-D-x2	3	3	2	137	77	0	0	EQUAL	843b3d35bfb3f1f0
+R30	seed17	solo-D-x3	3	3	2	97	50	0	0	EQUAL	4a68a4282d18cdd4
+R30	seed17	solo-K-x2	3	3	2	158	97	0	0	EQUAL	4b7d28afcd04272d
+R30	seed17	solo-K-x3	3	3	2	111	65	0	0	EQUAL	7f5eb80b8c088ba6
+R30	seed17	party-KDS-x3	3	3	6	190	80	0	0	EQUAL	d284760003cfeb78
+R30	seed17	party-KS-x3	3	3	4	128	86	0	0	EQUAL	ee5ae2329a651d2d
+R30	seed17	solo-S-x2	0	3	1		77	0	0	EQUAL	fb087182cddbf486
+R30	seed17	solo-S-x3	0	3	1		50	0	0	EQUAL	f0833030963a8061
+R30	seed17	solo-D-x2	0	3	1		77	0	0	EQUAL	fb087182cddbf486
+R30	seed17	solo-D-x3	0	3	1		50	0	0	EQUAL	f0833030963a8061
+R30	seed17	solo-K-x2	0	3	1		97	0	0	EQUAL	362c9cdbaf78a37a
+R30	seed17	solo-K-x3	0	3	1		65	0	0	EQUAL	54fdc2e9c2786bbd
+R30	seed17	party-KDS-x3	0	3	3		80	0	0	EQUAL	915b8937c66f64d3
+R30	seed17	party-KS-x3	0	3	2		86	0	0	EQUAL	546ce992f3cba511
+R30	seed17	solo-S-x2	3	0	1	131		0	0	EQUAL	67f0e5d8f284de7d
+R30	seed17	solo-S-x3	3	0	1	80		0	0	EQUAL	07710e3edeb58640
+R30	seed17	solo-D-x2	3	0	1	131		0	0	EQUAL	67f0e5d8f284de7d
+R30	seed17	solo-D-x3	3	0	1	80		0	0	EQUAL	07710e3edeb58640
+R30	seed17	solo-K-x2	3	0	1	148		0	0	EQUAL	aa750ba95cbd5e24
+R30	seed17	solo-K-x3	3	0	1	95		0	0	EQUAL	35d764ce1bb07133
+R30	seed17	party-KDS-x3	3	0	3	133		0	0	EQUAL	73407c2dc133eefe
+R30	seed17	party-KS-x3	3	0	2	106		0	0	EQUAL	83827308b9dd7d27
+R30	seed18	solo-S-x2	3	3	2	154	75	0	0	EQUAL	5ffa309261ebe816
+R30	seed18	solo-S-x3	3	3	2	99	49	0	0	EQUAL	a9fa3798ba41a0b3
+R30	seed18	solo-D-x2	3	3	2	154	75	0	0	EQUAL	5ffa309261ebe816
+R30	seed18	solo-D-x3	3	3	2	99	49	0	0	EQUAL	a9fa3798ba41a0b3
+R30	seed18	solo-K-x2	3	3	2	169	103	0	0	EQUAL	f4bc97b2048c6c16
+R30	seed18	solo-K-x3	3	3	2	105	63	0	0	EQUAL	29be70248c3b2de7
+R30	seed18	party-KDS-x3	3	3	6	132	75	0	0	EQUAL	92b9dcabadad5745
+R30	seed18	party-KS-x3	3	3	4	146	78	0	0	EQUAL	6475c964610620a9
+R30	seed18	solo-S-x2	0	3	1		75	0	0	EQUAL	2881e547bb1ec65f
+R30	seed18	solo-S-x3	0	3	1		49	0	0	EQUAL	43b4efcbde079351
+R30	seed18	solo-D-x2	0	3	1		75	0	0	EQUAL	2881e547bb1ec65f
+R30	seed18	solo-D-x3	0	3	1		49	0	0	EQUAL	43b4efcbde079351
+R30	seed18	solo-K-x2	0	3	1		103	0	0	EQUAL	74076700af41f026
+R30	seed18	solo-K-x3	0	3	1		63	0	0	EQUAL	4de017a7195a8468
+R30	seed18	party-KDS-x3	0	3	3		75	0	0	EQUAL	6d44a22004a501d9
+R30	seed18	party-KS-x3	0	3	2		78	0	0	EQUAL	c44ad3bf8b489535
+R30	seed18	solo-S-x2	3	0	1	131		0	0	EQUAL	502f328ba124fded
+R30	seed18	solo-S-x3	3	0	1	85		0	0	EQUAL	42a81784230ee5bb
+R30	seed18	solo-D-x2	3	0	1	131		0	0	EQUAL	502f328ba124fded
+R30	seed18	solo-D-x3	3	0	1	85		0	0	EQUAL	42a81784230ee5bb
+R30	seed18	solo-K-x2	3	0	1	143		0	0	EQUAL	85b82fea2921626b
+R30	seed18	solo-K-x3	3	0	1	101		0	0	EQUAL	f660cf46bd1eccde
+R30	seed18	party-KDS-x3	3	0	3	114		0	0	EQUAL	c0b403ebdf3bc884
+R30	seed18	party-KS-x3	3	0	2	112		0	0	EQUAL	3018688f24fa0075
+R30	seed19	solo-S-x2	3	3	2	147	82	0	0	EQUAL	839ff7ff2f0be794
+R30	seed19	solo-S-x3	3	3	2	100	52	0	0	EQUAL	6f7b3b11bfe5cd2a
+R30	seed19	solo-D-x2	3	3	2	147	82	0	0	EQUAL	839ff7ff2f0be794
+R30	seed19	solo-D-x3	3	3	2	100	52	0	0	EQUAL	6f7b3b11bfe5cd2a
+R30	seed19	solo-K-x2	3	3	2	172	102	0	0	EQUAL	4763269f5a86e3d8
+R30	seed19	solo-K-x3	3	3	2	120	60	0	0	EQUAL	1d3c98b663c6ebe3
+R30	seed19	party-KDS-x3	3	3	6	196	92	0	0	EQUAL	c329e5efd9593947
+R30	seed19	party-KS-x3	3	3	4	141	86	0	0	EQUAL	8447bc2c51514136
+R30	seed19	solo-S-x2	0	3	1		82	0	0	EQUAL	ac906162c06e160f
+R30	seed19	solo-S-x3	0	3	1		52	0	0	EQUAL	71b664e623f0c481
+R30	seed19	solo-D-x2	0	3	1		82	0	0	EQUAL	ac906162c06e160f
+R30	seed19	solo-D-x3	0	3	1		52	0	0	EQUAL	71b664e623f0c481
+R30	seed19	solo-K-x2	0	3	1		102	0	0	EQUAL	a7f05a96f26f9cf9
+R30	seed19	solo-K-x3	0	3	1		60	0	0	EQUAL	356046125cb860bc
+R30	seed19	party-KDS-x3	0	3	3		92	0	0	EQUAL	d02bcc55c6b362e6
+R30	seed19	party-KS-x3	0	3	2		86	0	0	EQUAL	62d717b72aa32f88
+R30	seed19	solo-S-x2	3	0	1	132		0	0	EQUAL	f4d5817658376ebd
+R30	seed19	solo-S-x3	3	0	1	78		0	0	EQUAL	dedbd89ad81a1cae
+R30	seed19	solo-D-x2	3	0	1	132		0	0	EQUAL	f4d5817658376ebd
+R30	seed19	solo-D-x3	3	0	1	78		0	0	EQUAL	dedbd89ad81a1cae
+R30	seed19	solo-K-x2	3	0	1	158		0	0	EQUAL	69e932a33c8c8646
+R30	seed19	solo-K-x3	3	0	1	99		0	0	EQUAL	92bdcc30d842a1e8
+R30	seed19	party-KDS-x3	3	0	3	108		0	0	EQUAL	6f5f6365d839607b
+R30	seed19	party-KS-x3	3	0	2	117		0	0	EQUAL	e48e10691eead787
+C-g20+R30	seed0	solo-S-x2	3	3	2	138	80	0	0	EQUAL	32c495afa3dc1998
+C-g20+R30	seed0	solo-S-x3	3	3	2	118	65	0	0	EQUAL	177c2e412e49518d
+C-g20+R30	seed0	solo-D-x2	3	3	2	138	80	0	0	EQUAL	32c495afa3dc1998
+C-g20+R30	seed0	solo-D-x3	3	3	2	118	65	0	0	EQUAL	177c2e412e49518d
+C-g20+R30	seed0	solo-K-x2	3	3	2	171	93	0	0	EQUAL	f2fa2fc6dbb261f9
+C-g20+R30	seed0	solo-K-x3	3	3	2	117	71	0	0	EQUAL	dccd8fbbf4027989
+C-g20+R30	seed0	party-KDS-x3	3	3	6	141	81	0	0	EQUAL	dc506baa38f5b74a
+C-g20+R30	seed0	party-KS-x3	3	3	4	119	77	0	0	EQUAL	1eaefc6dd9d9595b
+C-g20+R30	seed0	solo-S-x2	0	3	1		80	0	0	EQUAL	39dc09d0bcfef28e
+C-g20+R30	seed0	solo-S-x3	0	3	1		65	0	0	EQUAL	27a400b1ba4a513d
+C-g20+R30	seed0	solo-D-x2	0	3	1		80	0	0	EQUAL	39dc09d0bcfef28e
+C-g20+R30	seed0	solo-D-x3	0	3	1		65	0	0	EQUAL	27a400b1ba4a513d
+C-g20+R30	seed0	solo-K-x2	0	3	1		93	0	0	EQUAL	3ac4279e8f0b78da
+C-g20+R30	seed0	solo-K-x3	0	3	1		71	0	0	EQUAL	bd5e0cbbc106a3c5
+C-g20+R30	seed0	party-KDS-x3	0	3	3		81	0	0	EQUAL	798865aea9a6f4b6
+C-g20+R30	seed0	party-KS-x3	0	3	2		77	0	0	EQUAL	00171247d942b5ac
+C-g20+R30	seed0	solo-S-x2	3	0	1	133		0	0	EQUAL	238a47f8c6785848
+C-g20+R30	seed0	solo-S-x3	3	0	1	92		0	0	EQUAL	c979c6fc91913e18
+C-g20+R30	seed0	solo-D-x2	3	0	1	133		0	0	EQUAL	238a47f8c6785848
+C-g20+R30	seed0	solo-D-x3	3	0	1	92		0	0	EQUAL	c979c6fc91913e18
+C-g20+R30	seed0	solo-K-x2	3	0	1	135		0	0	EQUAL	f73563e45c116134
+C-g20+R30	seed0	solo-K-x3	3	0	1	107		0	0	EQUAL	50c06d34fe8ed8c2
+C-g20+R30	seed0	party-KDS-x3	3	0	3	113		0	0	EQUAL	81a5eb22db3bf865
+C-g20+R30	seed0	party-KS-x3	3	0	2	106		0	0	EQUAL	bf6550620d1bb23a
+C-g20+R30	seed1	solo-S-x2	3	3	2	140	89	0	0	EQUAL	14c01caff4a5d611
+C-g20+R30	seed1	solo-S-x3	3	3	2	112	61	0	0	EQUAL	7910734de0a1f4dd
+C-g20+R30	seed1	solo-D-x2	3	3	2	140	89	0	0	EQUAL	14c01caff4a5d611
+C-g20+R30	seed1	solo-D-x3	3	3	2	112	61	0	0	EQUAL	7910734de0a1f4dd
+C-g20+R30	seed1	solo-K-x2	3	3	2	168	102	0	0	EQUAL	188cea88c3e36526
+C-g20+R30	seed1	solo-K-x3	3	3	2	98	62	0	0	EQUAL	ee68091956832f87
+C-g20+R30	seed1	party-KDS-x3	3	3	6	168	82	0	0	EQUAL	e749a5e3b7bc666c
+C-g20+R30	seed1	party-KS-x3	3	3	4	123	64	0	0	EQUAL	e88ac6dc6813e77f
+C-g20+R30	seed1	solo-S-x2	0	3	1		89	0	0	EQUAL	0b21b3d9f7211d98
+C-g20+R30	seed1	solo-S-x3	0	3	1		61	0	0	EQUAL	9de7d9c760dcf0a3
+C-g20+R30	seed1	solo-D-x2	0	3	1		89	0	0	EQUAL	0b21b3d9f7211d98
+C-g20+R30	seed1	solo-D-x3	0	3	1		61	0	0	EQUAL	9de7d9c760dcf0a3
+C-g20+R30	seed1	solo-K-x2	0	3	1		102	0	0	EQUAL	20d6b635123a1cf1
+C-g20+R30	seed1	solo-K-x3	0	3	1		62	0	0	EQUAL	cc4336150323cdf5
+C-g20+R30	seed1	party-KDS-x3	0	3	3		82	0	0	EQUAL	9273c47cfb0714e7
+C-g20+R30	seed1	party-KS-x3	0	3	2		64	0	0	EQUAL	eaaa554885f07768
+C-g20+R30	seed1	solo-S-x2	3	0	1	133		0	0	EQUAL	747f5ad9a8a85489
+C-g20+R30	seed1	solo-S-x3	3	0	1	94		0	0	EQUAL	f5c344e34b1b9ab0
+C-g20+R30	seed1	solo-D-x2	3	0	1	133		0	0	EQUAL	747f5ad9a8a85489
+C-g20+R30	seed1	solo-D-x3	3	0	1	94		0	0	EQUAL	f5c344e34b1b9ab0
+C-g20+R30	seed1	solo-K-x2	3	0	1	140		0	0	EQUAL	241132879075f3f0
+C-g20+R30	seed1	solo-K-x3	3	0	1	94		0	0	EQUAL	d480a1cd3dc33de6
+C-g20+R30	seed1	party-KDS-x3	3	0	3	111		0	0	EQUAL	cdacae98422c5430
+C-g20+R30	seed1	party-KS-x3	3	0	2	106		0	0	EQUAL	2cc7a0e89324135c
+C-g20+R30	seed2	solo-S-x2	3	3	2	134	79	0	0	EQUAL	2507804a83f156fc
+C-g20+R30	seed2	solo-S-x3	3	3	2	93	53	0	0	EQUAL	2cb3cd680afa966a
+C-g20+R30	seed2	solo-D-x2	3	3	2	134	79	0	0	EQUAL	2507804a83f156fc
+C-g20+R30	seed2	solo-D-x3	3	3	2	93	53	0	0	EQUAL	2cb3cd680afa966a
+C-g20+R30	seed2	solo-K-x2	3	3	2	169	97	0	0	EQUAL	9aaab3c6c41a47d3
+C-g20+R30	seed2	solo-K-x3	3	3	2	118	60	0	0	EQUAL	558e999b08afeec2
+C-g20+R30	seed2	party-KDS-x3	3	3	6	149	81	0	0	EQUAL	9a4f2157397ad1e0
+C-g20+R30	seed2	party-KS-x3	3	3	4	119	65	0	0	EQUAL	b22ecde53a06735d
+C-g20+R30	seed2	solo-S-x2	0	3	1		79	0	0	EQUAL	a998ed32c83e8509
+C-g20+R30	seed2	solo-S-x3	0	3	1		53	0	0	EQUAL	9e600ace25bfb53a
+C-g20+R30	seed2	solo-D-x2	0	3	1		79	0	0	EQUAL	a998ed32c83e8509
+C-g20+R30	seed2	solo-D-x3	0	3	1		53	0	0	EQUAL	9e600ace25bfb53a
+C-g20+R30	seed2	solo-K-x2	0	3	1		97	0	0	EQUAL	71e6f95d0e5db461
+C-g20+R30	seed2	solo-K-x3	0	3	1		60	0	0	EQUAL	b3042f0c8d7c5fc2
+C-g20+R30	seed2	party-KDS-x3	0	3	3		81	0	0	EQUAL	0ce1912583d4c630
+C-g20+R30	seed2	party-KS-x3	0	3	2		65	0	0	EQUAL	ddc39572072c9d71
+C-g20+R30	seed2	solo-S-x2	3	0	1	135		0	0	EQUAL	5403bba772db1222
+C-g20+R30	seed2	solo-S-x3	3	0	1	77		0	0	EQUAL	3975a94acc60cf46
+C-g20+R30	seed2	solo-D-x2	3	0	1	135		0	0	EQUAL	5403bba772db1222
+C-g20+R30	seed2	solo-D-x3	3	0	1	77		0	0	EQUAL	3975a94acc60cf46
+C-g20+R30	seed2	solo-K-x2	3	0	1	134		0	0	EQUAL	ec61b30e612d2a29
+C-g20+R30	seed2	solo-K-x3	3	0	1	96		0	0	EQUAL	0df9debd427650bb
+C-g20+R30	seed2	party-KDS-x3	3	0	3	106		0	0	EQUAL	88a92563d6d04399
+C-g20+R30	seed2	party-KS-x3	3	0	2	117		0	0	EQUAL	1fd3bde69365632a
+C-g20+R30	seed3	solo-S-x2	3	3	2	144	86	0	0	EQUAL	695ec05a74359641
+C-g20+R30	seed3	solo-S-x3	3	3	2	117	68	0	0	EQUAL	2def24236d35f6a6
+C-g20+R30	seed3	solo-D-x2	3	3	2	144	86	0	0	EQUAL	695ec05a74359641
+C-g20+R30	seed3	solo-D-x3	3	3	2	117	68	0	0	EQUAL	2def24236d35f6a6
+C-g20+R30	seed3	solo-K-x2	3	3	2	152	69	0	0	EQUAL	6730dc703b54cd55
+C-g20+R30	seed3	solo-K-x3	3	3	2	105	55	0	0	EQUAL	e8efbd8f0025e82b
+C-g20+R30	seed3	party-KDS-x3	3	3	6	125	81	0	0	EQUAL	e7b34c443b35f74e
+C-g20+R30	seed3	party-KS-x3	3	3	4	126	80	0	0	EQUAL	03cb497e81b1de92
+C-g20+R30	seed3	solo-S-x2	0	3	1		86	0	0	EQUAL	e9fb2635550717cd
+C-g20+R30	seed3	solo-S-x3	0	3	1		68	0	0	EQUAL	0d7e4911b70f1efe
+C-g20+R30	seed3	solo-D-x2	0	3	1		86	0	0	EQUAL	e9fb2635550717cd
+C-g20+R30	seed3	solo-D-x3	0	3	1		68	0	0	EQUAL	0d7e4911b70f1efe
+C-g20+R30	seed3	solo-K-x2	0	3	1		69	0	0	EQUAL	b96f393a39d40b12
+C-g20+R30	seed3	solo-K-x3	0	3	1		55	0	0	EQUAL	ff0c1e4785c68b07
+C-g20+R30	seed3	party-KDS-x3	0	3	3		81	0	0	EQUAL	4e0bf096b9e598f8
+C-g20+R30	seed3	party-KS-x3	0	3	2		80	0	0	EQUAL	c85a145d29e3930a
+C-g20+R30	seed3	solo-S-x2	3	0	1	128		0	0	EQUAL	2c0859c8632d17c1
+C-g20+R30	seed3	solo-S-x3	3	0	1	82		0	0	EQUAL	910c05e2f8a89c67
+C-g20+R30	seed3	solo-D-x2	3	0	1	128		0	0	EQUAL	2c0859c8632d17c1
+C-g20+R30	seed3	solo-D-x3	3	0	1	82		0	0	EQUAL	910c05e2f8a89c67
+C-g20+R30	seed3	solo-K-x2	3	0	1	124		0	0	EQUAL	be540ea9ecb29682
+C-g20+R30	seed3	solo-K-x3	3	0	1	104		0	0	EQUAL	a5032cfab7c91f0b
+C-g20+R30	seed3	party-KDS-x3	3	0	3	126		0	0	EQUAL	0e5682aefc8e7d53
+C-g20+R30	seed3	party-KS-x3	3	0	2	115		0	0	EQUAL	85875dc75bdf31b3
+C-g20+R30	seed4	solo-S-x2	3	3	2	143	79	0	0	EQUAL	7ffced0824efc600
+C-g20+R30	seed4	solo-S-x3	3	3	2	89	44	0	0	EQUAL	f766c97d09346e4a
+C-g20+R30	seed4	solo-D-x2	3	3	2	143	79	0	0	EQUAL	7ffced0824efc600
+C-g20+R30	seed4	solo-D-x3	3	3	2	89	44	0	0	EQUAL	f766c97d09346e4a
+C-g20+R30	seed4	solo-K-x2	3	3	2	173	99	0	0	EQUAL	5c2a3b9b1afb51aa
+C-g20+R30	seed4	solo-K-x3	3	3	2	107	63	0	0	EQUAL	2ea8061a03288dc6
+C-g20+R30	seed4	party-KDS-x3	3	3	6	134	83	0	0	EQUAL	a23e611b2afdd3cb
+C-g20+R30	seed4	party-KS-x3	3	3	4	117	77	0	0	EQUAL	0a56e58e6234a5e4
+C-g20+R30	seed4	solo-S-x2	0	3	1		79	0	0	EQUAL	52a21fcd4d3907b8
+C-g20+R30	seed4	solo-S-x3	0	3	1		44	0	0	EQUAL	cd225f56bf4e41fe
+C-g20+R30	seed4	solo-D-x2	0	3	1		79	0	0	EQUAL	52a21fcd4d3907b8
+C-g20+R30	seed4	solo-D-x3	0	3	1		44	0	0	EQUAL	cd225f56bf4e41fe
+C-g20+R30	seed4	solo-K-x2	0	3	1		99	0	0	EQUAL	0b916bbca2bc094e
+C-g20+R30	seed4	solo-K-x3	0	3	1		63	0	0	EQUAL	02b85a552952dd96
+C-g20+R30	seed4	party-KDS-x3	0	3	3		83	0	0	EQUAL	a32777931e994623
+C-g20+R30	seed4	party-KS-x3	0	3	2		77	0	0	EQUAL	fb61c9a9993663a1
+C-g20+R30	seed4	solo-S-x2	3	0	1	125		0	0	EQUAL	7926fa6dc4cac945
+C-g20+R30	seed4	solo-S-x3	3	0	1	84		0	0	EQUAL	f164908084dafc05
+C-g20+R30	seed4	solo-D-x2	3	0	1	125		0	0	EQUAL	7926fa6dc4cac945
+C-g20+R30	seed4	solo-D-x3	3	0	1	84		0	0	EQUAL	f164908084dafc05
+C-g20+R30	seed4	solo-K-x2	3	0	1	145		0	0	EQUAL	524fabe860c5be86
+C-g20+R30	seed4	solo-K-x3	3	0	1	95		0	0	EQUAL	1b408ccf2bc6cc80
+C-g20+R30	seed4	party-KDS-x3	3	0	3	139		0	0	EQUAL	674a17aba4771219
+C-g20+R30	seed4	party-KS-x3	3	0	2	97		0	0	EQUAL	12e0f13dea26bb6b
+C-g20+R30	seed5	solo-S-x2	3	3	2	120	70	0	0	EQUAL	c077f630da9c7003
+C-g20+R30	seed5	solo-S-x3	3	3	2	84	58	0	0	EQUAL	4f5bc5b015718640
+C-g20+R30	seed5	solo-D-x2	3	3	2	120	70	0	0	EQUAL	c077f630da9c7003
+C-g20+R30	seed5	solo-D-x3	3	3	2	84	58	0	0	EQUAL	4f5bc5b015718640
+C-g20+R30	seed5	solo-K-x2	3	3	2	178	106	0	0	EQUAL	000a4826824fa540
+C-g20+R30	seed5	solo-K-x3	3	3	2	141	87	0	0	EQUAL	876010626094835e
+C-g20+R30	seed5	party-KDS-x3	3	3	6	157	80	0	0	EQUAL	593dc262ea4c7e43
+C-g20+R30	seed5	party-KS-x3	3	3	4	120	65	0	0	EQUAL	60fcf9bebaed0ef6
+C-g20+R30	seed5	solo-S-x2	0	3	1		70	0	0	EQUAL	a9a31182487877a9
+C-g20+R30	seed5	solo-S-x3	0	3	1		58	0	0	EQUAL	5eb86295d2509d51
+C-g20+R30	seed5	solo-D-x2	0	3	1		70	0	0	EQUAL	a9a31182487877a9
+C-g20+R30	seed5	solo-D-x3	0	3	1		58	0	0	EQUAL	5eb86295d2509d51
+C-g20+R30	seed5	solo-K-x2	0	3	1		106	0	0	EQUAL	285df226bdc1d221
+C-g20+R30	seed5	solo-K-x3	0	3	1		87	0	0	EQUAL	a0bb13e9af60c0b0
+C-g20+R30	seed5	party-KDS-x3	0	3	3		80	0	0	EQUAL	d5ffea1735669e67
+C-g20+R30	seed5	party-KS-x3	0	3	2		65	0	0	EQUAL	d90688b5dba7a5cf
+C-g20+R30	seed5	solo-S-x2	3	0	1	124		0	0	EQUAL	ed5a5543dfdd072c
+C-g20+R30	seed5	solo-S-x3	3	0	1	96		0	0	EQUAL	1338470dfc9d875a
+C-g20+R30	seed5	solo-D-x2	3	0	1	124		0	0	EQUAL	ed5a5543dfdd072c
+C-g20+R30	seed5	solo-D-x3	3	0	1	96		0	0	EQUAL	1338470dfc9d875a
+C-g20+R30	seed5	solo-K-x2	3	0	1	156		0	0	EQUAL	f853342c32fc8b4b
+C-g20+R30	seed5	solo-K-x3	3	0	1	113		0	0	EQUAL	aaeef9045adc8483
+C-g20+R30	seed5	party-KDS-x3	3	0	3	112		0	0	EQUAL	d59c21d96da5423f
+C-g20+R30	seed5	party-KS-x3	3	0	2	108		0	0	EQUAL	88cae4a881ff8b42
+C-g20+R30	seed6	solo-S-x2	3	3	2	105	70	0	0	EQUAL	f02ac9eb7ad1f75f
+C-g20+R30	seed6	solo-S-x3	3	3	2	96	47	0	0	EQUAL	250473329fabf84b
+C-g20+R30	seed6	solo-D-x2	3	3	2	105	70	0	0	EQUAL	f02ac9eb7ad1f75f
+C-g20+R30	seed6	solo-D-x3	3	3	2	96	47	0	0	EQUAL	250473329fabf84b
+C-g20+R30	seed6	solo-K-x2	3	3	2	162	91	0	0	EQUAL	fc1bd7a1f64150b1
+C-g20+R30	seed6	solo-K-x3	3	3	2	116	70	0	0	EQUAL	f50d2f4c21dac062
+C-g20+R30	seed6	party-KDS-x3	3	3	6	142	75	0	0	EQUAL	93354e82c83abccd
+C-g20+R30	seed6	party-KS-x3	3	3	4	116	63	0	0	EQUAL	48985073e4204605
+C-g20+R30	seed6	solo-S-x2	0	3	1		70	0	0	EQUAL	c18de9d20dac1e10
+C-g20+R30	seed6	solo-S-x3	0	3	1		47	0	0	EQUAL	b8f3c82dbbf584e9
+C-g20+R30	seed6	solo-D-x2	0	3	1		70	0	0	EQUAL	c18de9d20dac1e10
+C-g20+R30	seed6	solo-D-x3	0	3	1		47	0	0	EQUAL	b8f3c82dbbf584e9
+C-g20+R30	seed6	solo-K-x2	0	3	1		91	0	0	EQUAL	96a8d9d336b01cdd
+C-g20+R30	seed6	solo-K-x3	0	3	1		70	0	0	EQUAL	e150300730754369
+C-g20+R30	seed6	party-KDS-x3	0	3	3		75	0	0	EQUAL	8344db96d8424649
+C-g20+R30	seed6	party-KS-x3	0	3	2		63	0	0	EQUAL	57de50b9c7c84c8d
+C-g20+R30	seed6	solo-S-x2	3	0	1	122		0	0	EQUAL	1b113d196249ce07
+C-g20+R30	seed6	solo-S-x3	3	0	1	76		0	0	EQUAL	bc1e4b8ed21af426
+C-g20+R30	seed6	solo-D-x2	3	0	1	122		0	0	EQUAL	1b113d196249ce07
+C-g20+R30	seed6	solo-D-x3	3	0	1	76		0	0	EQUAL	bc1e4b8ed21af426
+C-g20+R30	seed6	solo-K-x2	3	0	1	142		0	0	EQUAL	36368337a8805c32
+C-g20+R30	seed6	solo-K-x3	3	0	1	93		0	0	EQUAL	feac682f6fea18b9
+C-g20+R30	seed6	party-KDS-x3	3	0	3	110		0	0	EQUAL	020990b68df34526
+C-g20+R30	seed6	party-KS-x3	3	0	2	102		0	0	EQUAL	bdd813fb109bd3df
+C-g20+R30	seed7	solo-S-x2	3	3	2	139	75	0	0	EQUAL	1be8bd95fa20f366
+C-g20+R30	seed7	solo-S-x3	3	3	2	111	68	0	0	EQUAL	f951f57b92c38594
+C-g20+R30	seed7	solo-D-x2	3	3	2	139	75	0	0	EQUAL	1be8bd95fa20f366
+C-g20+R30	seed7	solo-D-x3	3	3	2	111	68	0	0	EQUAL	f951f57b92c38594
+C-g20+R30	seed7	solo-K-x2	3	3	2	161	91	0	0	EQUAL	5f3d8758f49ee75a
+C-g20+R30	seed7	solo-K-x3	3	3	2	112	67	0	0	EQUAL	9ebc4d021236fa70
+C-g20+R30	seed7	party-KDS-x3	3	3	6	125	83	0	0	EQUAL	1c5cbba224f8e95c
+C-g20+R30	seed7	party-KS-x3	3	3	4	131	72	0	0	EQUAL	c36a142c9c35d549
+C-g20+R30	seed7	solo-S-x2	0	3	1		75	0	0	EQUAL	2593271c140b5ba4
+C-g20+R30	seed7	solo-S-x3	0	3	1		68	0	0	EQUAL	669ba7e153ed54b0
+C-g20+R30	seed7	solo-D-x2	0	3	1		75	0	0	EQUAL	2593271c140b5ba4
+C-g20+R30	seed7	solo-D-x3	0	3	1		68	0	0	EQUAL	669ba7e153ed54b0
+C-g20+R30	seed7	solo-K-x2	0	3	1		91	0	0	EQUAL	8b23a93e6cbc6296
+C-g20+R30	seed7	solo-K-x3	0	3	1		67	0	0	EQUAL	3614d7e29e5081f2
+C-g20+R30	seed7	party-KDS-x3	0	3	3		83	0	0	EQUAL	cec865b977e764a6
+C-g20+R30	seed7	party-KS-x3	0	3	2		72	0	0	EQUAL	30a2718f0dc1127c
+C-g20+R30	seed7	solo-S-x2	3	0	1	117		0	0	EQUAL	61297bf618d6d5d7
+C-g20+R30	seed7	solo-S-x3	3	0	1	80		0	0	EQUAL	8289a138abc1717c
+C-g20+R30	seed7	solo-D-x2	3	0	1	117		0	0	EQUAL	61297bf618d6d5d7
+C-g20+R30	seed7	solo-D-x3	3	0	1	80		0	0	EQUAL	8289a138abc1717c
+C-g20+R30	seed7	solo-K-x2	3	0	1	139		0	0	EQUAL	4c0a6758b1cf8de3
+C-g20+R30	seed7	solo-K-x3	3	0	1	102		0	0	EQUAL	a5bd35f4e8dba57f
+C-g20+R30	seed7	party-KDS-x3	3	0	3	136		0	0	EQUAL	09111d3c075a014d
+C-g20+R30	seed7	party-KS-x3	3	0	2	101		0	0	EQUAL	0c1b876fc9a300cb
+C-g20+R30	seed8	solo-S-x2	3	3	2	119	77	0	0	EQUAL	c7562320c582321b
+C-g20+R30	seed8	solo-S-x3	3	3	2	90	47	0	0	EQUAL	445aabac73eeb2e3
+C-g20+R30	seed8	solo-D-x2	3	3	2	119	77	0	0	EQUAL	c7562320c582321b
+C-g20+R30	seed8	solo-D-x3	3	3	2	90	47	0	0	EQUAL	445aabac73eeb2e3
+C-g20+R30	seed8	solo-K-x2	3	3	2	171	103	0	0	EQUAL	dd4fceaf59079ee2
+C-g20+R30	seed8	solo-K-x3	3	3	2	122	76	0	0	EQUAL	d197880deb8ed1de
+C-g20+R30	seed8	party-KDS-x3	3	3	6	149	80	0	0	EQUAL	6d1e0d96045a4a77
+C-g20+R30	seed8	party-KS-x3	3	3	4	110	67	0	0	EQUAL	d2a5f8b47e079920
+C-g20+R30	seed8	solo-S-x2	0	3	1		77	0	0	EQUAL	9b7bdef009a94f5a
+C-g20+R30	seed8	solo-S-x3	0	3	1		47	0	0	EQUAL	bfb8ce4ce332f961
+C-g20+R30	seed8	solo-D-x2	0	3	1		77	0	0	EQUAL	9b7bdef009a94f5a
+C-g20+R30	seed8	solo-D-x3	0	3	1		47	0	0	EQUAL	bfb8ce4ce332f961
+C-g20+R30	seed8	solo-K-x2	0	3	1		103	0	0	EQUAL	c83683d37bb7af9e
+C-g20+R30	seed8	solo-K-x3	0	3	1		76	0	0	EQUAL	f5aa7e595320cbaa
+C-g20+R30	seed8	party-KDS-x3	0	3	3		80	0	0	EQUAL	a621703624d1be33
+C-g20+R30	seed8	party-KS-x3	0	3	2		67	0	0	EQUAL	bee17dde5159057a
+C-g20+R30	seed8	solo-S-x2	3	0	1	127		0	0	EQUAL	9bb76c9ccbc9b148
+C-g20+R30	seed8	solo-S-x3	3	0	1	67		0	0	EQUAL	e13a9a8486697d10
+C-g20+R30	seed8	solo-D-x2	3	0	1	127		0	0	EQUAL	9bb76c9ccbc9b148
+C-g20+R30	seed8	solo-D-x3	3	0	1	67		0	0	EQUAL	e13a9a8486697d10
+C-g20+R30	seed8	solo-K-x2	3	0	1	142		0	0	EQUAL	a70d55140f9641d7
+C-g20+R30	seed8	solo-K-x3	3	0	1	98		0	0	EQUAL	55dc59a5d6362243
+C-g20+R30	seed8	party-KDS-x3	3	0	3	107		0	0	EQUAL	3273928f55bf534a
+C-g20+R30	seed8	party-KS-x3	3	0	2	108		0	0	EQUAL	d200e45d1f85f347
+C-g20+R30	seed9	solo-S-x2	3	3	2	157	88	0	0	EQUAL	a8adc9cfb1352954
+C-g20+R30	seed9	solo-S-x3	3	3	2	90	55	0	0	EQUAL	9b940cc1060f27d4
+C-g20+R30	seed9	solo-D-x2	3	3	2	157	88	0	0	EQUAL	a8adc9cfb1352954
+C-g20+R30	seed9	solo-D-x3	3	3	2	90	55	0	0	EQUAL	9b940cc1060f27d4
+C-g20+R30	seed9	solo-K-x2	3	3	2	160	97	0	0	EQUAL	92661c22d0aa2ab5
+C-g20+R30	seed9	solo-K-x3	3	3	2	125	79	0	0	EQUAL	17988f6d071d05d6
+C-g20+R30	seed9	party-KDS-x3	3	3	6	123	76	0	0	EQUAL	0a0d7b904c7e3213
+C-g20+R30	seed9	party-KS-x3	3	3	4	128	84	0	0	EQUAL	e0cfd86641c143e0
+C-g20+R30	seed9	solo-S-x2	0	3	1		88	0	0	EQUAL	bb6b10cc6b75b748
+C-g20+R30	seed9	solo-S-x3	0	3	1		55	0	0	EQUAL	9d402b32c44f6905
+C-g20+R30	seed9	solo-D-x2	0	3	1		88	0	0	EQUAL	bb6b10cc6b75b748
+C-g20+R30	seed9	solo-D-x3	0	3	1		55	0	0	EQUAL	9d402b32c44f6905
+C-g20+R30	seed9	solo-K-x2	0	3	1		97	0	0	EQUAL	8c04838bcbc953c4
+C-g20+R30	seed9	solo-K-x3	0	3	1		79	0	0	EQUAL	f0bc704a375bc2a7
+C-g20+R30	seed9	party-KDS-x3	0	3	3		76	0	0	EQUAL	a8bb169dc24d1a3c
+C-g20+R30	seed9	party-KS-x3	0	3	2		84	0	0	EQUAL	3c69ebb61a9afc42
+C-g20+R30	seed9	solo-S-x2	3	0	1	158		0	0	EQUAL	3474785fccf85703
+C-g20+R30	seed9	solo-S-x3	3	0	1	84		0	0	EQUAL	0f1f2193ed825844
+C-g20+R30	seed9	solo-D-x2	3	0	1	158		0	0	EQUAL	3474785fccf85703
+C-g20+R30	seed9	solo-D-x3	3	0	1	84		0	0	EQUAL	0f1f2193ed825844
+C-g20+R30	seed9	solo-K-x2	3	0	1	134		0	0	EQUAL	15d611aca5c70751
+C-g20+R30	seed9	solo-K-x3	3	0	1	105		0	0	EQUAL	3f335e6a3873f396
+C-g20+R30	seed9	party-KDS-x3	3	0	3	122		0	0	EQUAL	5db39ec0855c4c08
+C-g20+R30	seed9	party-KS-x3	3	0	2	118		0	0	EQUAL	7acfb2819d1a7f3c
+C-g20+R30	seed10	solo-S-x2	3	3	2	128	73	0	0	EQUAL	59ee4257dee15772
+C-g20+R30	seed10	solo-S-x3	3	3	2	98	53	0	0	EQUAL	b48f563867e3e044
+C-g20+R30	seed10	solo-D-x2	3	3	2	128	73	0	0	EQUAL	59ee4257dee15772
+C-g20+R30	seed10	solo-D-x3	3	3	2	98	53	0	0	EQUAL	b48f563867e3e044
+C-g20+R30	seed10	solo-K-x2	3	3	2	161	95	0	0	EQUAL	50e3d45e4d91703a
+C-g20+R30	seed10	solo-K-x3	3	3	2	114	67	0	0	EQUAL	9c6ad6c684fb392e
+C-g20+R30	seed10	party-KDS-x3	3	3	6	132	80	0	0	EQUAL	3d329d1513bf74f3
+C-g20+R30	seed10	party-KS-x3	3	3	4	130	79	0	0	EQUAL	7a43c4b399b2aaa8
+C-g20+R30	seed10	solo-S-x2	0	3	1		73	0	0	EQUAL	8e626609d87df565
+C-g20+R30	seed10	solo-S-x3	0	3	1		53	0	0	EQUAL	80aa1d2a677cf1d6
+C-g20+R30	seed10	solo-D-x2	0	3	1		73	0	0	EQUAL	8e626609d87df565
+C-g20+R30	seed10	solo-D-x3	0	3	1		53	0	0	EQUAL	80aa1d2a677cf1d6
+C-g20+R30	seed10	solo-K-x2	0	3	1		95	0	0	EQUAL	4c04b6fedd2690e8
+C-g20+R30	seed10	solo-K-x3	0	3	1		67	0	0	EQUAL	1a467a29bb8b1758
+C-g20+R30	seed10	party-KDS-x3	0	3	3		80	0	0	EQUAL	039d48fa2c2c9bbc
+C-g20+R30	seed10	party-KS-x3	0	3	2		79	0	0	EQUAL	95da9ec65f920f48
+C-g20+R30	seed10	solo-S-x2	3	0	1	114		0	0	EQUAL	6598f9a401054045
+C-g20+R30	seed10	solo-S-x3	3	0	1	82		0	0	EQUAL	8efb881c4ac71401
+C-g20+R30	seed10	solo-D-x2	3	0	1	114		0	0	EQUAL	6598f9a401054045
+C-g20+R30	seed10	solo-D-x3	3	0	1	82		0	0	EQUAL	8efb881c4ac71401
+C-g20+R30	seed10	solo-K-x2	3	0	1	150		0	0	EQUAL	f8de01ca7f07017e
+C-g20+R30	seed10	solo-K-x3	3	0	1	89		0	0	EQUAL	d0248c17ce10346b
+C-g20+R30	seed10	party-KDS-x3	3	0	3	118		0	0	EQUAL	1b0d2871eea741e1
+C-g20+R30	seed10	party-KS-x3	3	0	2	114		0	0	EQUAL	8ac1ba8614c9f06f
+C-g20+R30	seed11	solo-S-x2	3	3	2	154	85	0	0	EQUAL	c22791d8209839fc
+C-g20+R30	seed11	solo-S-x3	3	3	2	112	65	0	0	EQUAL	459427b7c1973886
+C-g20+R30	seed11	solo-D-x2	3	3	2	154	85	0	0	EQUAL	c22791d8209839fc
+C-g20+R30	seed11	solo-D-x3	3	3	2	112	65	0	0	EQUAL	459427b7c1973886
+C-g20+R30	seed11	solo-K-x2	3	3	2	163	98	0	0	EQUAL	adc0c80f4b3db274
+C-g20+R30	seed11	solo-K-x3	3	3	2	126	67	0	0	EQUAL	a5ba69c2a7f58020
+C-g20+R30	seed11	party-KDS-x3	3	3	6	152	96	0	0	EQUAL	d42dc9edc979b9a2
+C-g20+R30	seed11	party-KS-x3	3	3	4	200	89	0	0	EQUAL	8e3e6af4d4b0b0d3
+C-g20+R30	seed11	solo-S-x2	0	3	1		85	0	0	EQUAL	82b8ae161c2f6c27
+C-g20+R30	seed11	solo-S-x3	0	3	1		65	0	0	EQUAL	14327e015c398ebc
+C-g20+R30	seed11	solo-D-x2	0	3	1		85	0	0	EQUAL	82b8ae161c2f6c27
+C-g20+R30	seed11	solo-D-x3	0	3	1		65	0	0	EQUAL	14327e015c398ebc
+C-g20+R30	seed11	solo-K-x2	0	3	1		98	0	0	EQUAL	92ea7fa00d6a827f
+C-g20+R30	seed11	solo-K-x3	0	3	1		67	0	0	EQUAL	89c1c176bc916d45
+C-g20+R30	seed11	party-KDS-x3	0	3	3		96	0	0	EQUAL	5135bba86637615f
+C-g20+R30	seed11	party-KS-x3	0	3	2		89	0	0	EQUAL	47ac328419bae194
+C-g20+R30	seed11	solo-S-x2	3	0	1	141		0	0	EQUAL	4f8455ca9f312e32
+C-g20+R30	seed11	solo-S-x3	3	0	1	97		0	0	EQUAL	bc6688d1c12b8e7f
+C-g20+R30	seed11	solo-D-x2	3	0	1	141		0	0	EQUAL	4f8455ca9f312e32
+C-g20+R30	seed11	solo-D-x3	3	0	1	97		0	0	EQUAL	bc6688d1c12b8e7f
+C-g20+R30	seed11	solo-K-x2	3	0	1	148		0	0	EQUAL	7130537c446bf5fc
+C-g20+R30	seed11	solo-K-x3	3	0	1	96		0	0	EQUAL	9054c4f363d94e4b
+C-g20+R30	seed11	party-KDS-x3	3	0	3	135		0	0	EQUAL	d841d48ab22d4019
+C-g20+R30	seed11	party-KS-x3	3	0	2	144		0	0	EQUAL	cebe4b9aca77c820
+C-g20+R30	seed12	solo-S-x2	3	3	2	141	77	0	0	EQUAL	5ecbc0a4b55a8cce
+C-g20+R30	seed12	solo-S-x3	3	3	2	95	54	0	0	EQUAL	aafebe893076c390
+C-g20+R30	seed12	solo-D-x2	3	3	2	141	77	0	0	EQUAL	5ecbc0a4b55a8cce
+C-g20+R30	seed12	solo-D-x3	3	3	2	95	54	0	0	EQUAL	aafebe893076c390
+C-g20+R30	seed12	solo-K-x2	3	3	2	166	87	0	0	EQUAL	b60cff0364e4ed7c
+C-g20+R30	seed12	solo-K-x3	3	3	2	127	75	0	0	EQUAL	83cc5b5678326081
+C-g20+R30	seed12	party-KDS-x3	3	3	6	135	79	0	0	EQUAL	2ae5803b4070135d
+C-g20+R30	seed12	party-KS-x3	3	3	4	168	108	0	0	EQUAL	fd523e0654b7762d
+C-g20+R30	seed12	solo-S-x2	0	3	1		77	0	0	EQUAL	ea1303ade318c66f
+C-g20+R30	seed12	solo-S-x3	0	3	1		54	0	0	EQUAL	486cd414ca5b4087
+C-g20+R30	seed12	solo-D-x2	0	3	1		77	0	0	EQUAL	ea1303ade318c66f
+C-g20+R30	seed12	solo-D-x3	0	3	1		54	0	0	EQUAL	486cd414ca5b4087
+C-g20+R30	seed12	solo-K-x2	0	3	1		87	0	0	EQUAL	c1c325a0bc6a2591
+C-g20+R30	seed12	solo-K-x3	0	3	1		75	0	0	EQUAL	ec808de2215b7a0d
+C-g20+R30	seed12	party-KDS-x3	0	3	3		79	0	0	EQUAL	299b98788d006d5e
+C-g20+R30	seed12	party-KS-x3	0	3	2		108	0	0	EQUAL	af8baf38cd3ea49d
+C-g20+R30	seed12	solo-S-x2	3	0	1	127		0	0	EQUAL	e66535bf396e15b0
+C-g20+R30	seed12	solo-S-x3	3	0	1	77		0	0	EQUAL	6507652fedcfa053
+C-g20+R30	seed12	solo-D-x2	3	0	1	127		0	0	EQUAL	e66535bf396e15b0
+C-g20+R30	seed12	solo-D-x3	3	0	1	77		0	0	EQUAL	6507652fedcfa053
+C-g20+R30	seed12	solo-K-x2	3	0	1	128		0	0	EQUAL	0f569a289a04c979
+C-g20+R30	seed12	solo-K-x3	3	0	1	108		0	0	EQUAL	50a0b7d52b1630ca
+C-g20+R30	seed12	party-KDS-x3	3	0	3	113		0	0	EQUAL	f6c87ec2b43aadb4
+C-g20+R30	seed12	party-KS-x3	3	0	2	142		0	0	EQUAL	c97be8eacabb06c2
+C-g20+R30	seed13	solo-S-x2	3	3	2	114	70	0	0	EQUAL	138fd46543ec94c3
+C-g20+R30	seed13	solo-S-x3	3	3	2	90	51	0	0	EQUAL	52f338181dcd09de
+C-g20+R30	seed13	solo-D-x2	3	3	2	114	70	0	0	EQUAL	138fd46543ec94c3
+C-g20+R30	seed13	solo-D-x3	3	3	2	90	51	0	0	EQUAL	52f338181dcd09de
+C-g20+R30	seed13	solo-K-x2	3	3	2	160	98	0	0	EQUAL	9c74f820ed0ee44a
+C-g20+R30	seed13	solo-K-x3	3	3	2	118	62	0	0	EQUAL	70946b645d2bf908
+C-g20+R30	seed13	party-KDS-x3	3	3	6	164	82	0	0	EQUAL	afa43dba197122c2
+C-g20+R30	seed13	party-KS-x3	3	3	4	114	70	0	0	EQUAL	9c670cacfc3c7e33
+C-g20+R30	seed13	solo-S-x2	0	3	1		70	0	0	EQUAL	7cd87cbcf8931141
+C-g20+R30	seed13	solo-S-x3	0	3	1		51	0	0	EQUAL	e8ade2db46bf1688
+C-g20+R30	seed13	solo-D-x2	0	3	1		70	0	0	EQUAL	7cd87cbcf8931141
+C-g20+R30	seed13	solo-D-x3	0	3	1		51	0	0	EQUAL	e8ade2db46bf1688
+C-g20+R30	seed13	solo-K-x2	0	3	1		98	0	0	EQUAL	219f00ef33149a43
+C-g20+R30	seed13	solo-K-x3	0	3	1		62	0	0	EQUAL	8b1bb4583a77d630
+C-g20+R30	seed13	party-KDS-x3	0	3	3		82	0	0	EQUAL	c67c859df61d2226
+C-g20+R30	seed13	party-KS-x3	0	3	2		70	0	0	EQUAL	35c955543f4d7d73
+C-g20+R30	seed13	solo-S-x2	3	0	1	114		0	0	EQUAL	003237b2ee2935de
+C-g20+R30	seed13	solo-S-x3	3	0	1	93		0	0	EQUAL	16b438e6fbc83604
+C-g20+R30	seed13	solo-D-x2	3	0	1	114		0	0	EQUAL	003237b2ee2935de
+C-g20+R30	seed13	solo-D-x3	3	0	1	93		0	0	EQUAL	16b438e6fbc83604
+C-g20+R30	seed13	solo-K-x2	3	0	1	141		0	0	EQUAL	dfc62d915d01a894
+C-g20+R30	seed13	solo-K-x3	3	0	1	100		0	0	EQUAL	e33a87a2a00d06d7
+C-g20+R30	seed13	party-KDS-x3	3	0	3	109		0	0	EQUAL	6e53ec1da35d4588
+C-g20+R30	seed13	party-KS-x3	3	0	2	93		0	0	EQUAL	19c4f5395243040b
+C-g20+R30	seed14	solo-S-x2	3	3	2	144	77	0	0	EQUAL	9c804fa84e77e88f
+C-g20+R30	seed14	solo-S-x3	3	3	2	93	53	0	0	EQUAL	edf00045ba6734d6
+C-g20+R30	seed14	solo-D-x2	3	3	2	144	77	0	0	EQUAL	9c804fa84e77e88f
+C-g20+R30	seed14	solo-D-x3	3	3	2	93	53	0	0	EQUAL	edf00045ba6734d6
+C-g20+R30	seed14	solo-K-x2	3	3	2	168	85	0	0	EQUAL	cdaa31593a3dd129
+C-g20+R30	seed14	solo-K-x3	3	3	2	121	71	0	0	EQUAL	dbf0eb3f3a42d9c3
+C-g20+R30	seed14	party-KDS-x3	3	3	6	198	81	0	0	EQUAL	f245b756c1cbc0cc
+C-g20+R30	seed14	party-KS-x3	3	3	4	141	77	0	0	EQUAL	23157c9add481ea4
+C-g20+R30	seed14	solo-S-x2	0	3	1		77	0	0	EQUAL	6d4f280273129655
+C-g20+R30	seed14	solo-S-x3	0	3	1		53	0	0	EQUAL	d7ee2c3b1d59ac8f
+C-g20+R30	seed14	solo-D-x2	0	3	1		77	0	0	EQUAL	6d4f280273129655
+C-g20+R30	seed14	solo-D-x3	0	3	1		53	0	0	EQUAL	d7ee2c3b1d59ac8f
+C-g20+R30	seed14	solo-K-x2	0	3	1		85	0	0	EQUAL	0c198f24db478926
+C-g20+R30	seed14	solo-K-x3	0	3	1		71	0	0	EQUAL	cef623e80c364e6b
+C-g20+R30	seed14	party-KDS-x3	0	3	3		81	0	0	EQUAL	4f98c6ec30033ccd
+C-g20+R30	seed14	party-KS-x3	0	3	2		77	0	0	EQUAL	c112c2019cec615e
+C-g20+R30	seed14	solo-S-x2	3	0	1	125		0	0	EQUAL	9f37f5dd7c785b12
+C-g20+R30	seed14	solo-S-x3	3	0	1	82		0	0	EQUAL	225ec573f17a86c1
+C-g20+R30	seed14	solo-D-x2	3	0	1	125		0	0	EQUAL	9f37f5dd7c785b12
+C-g20+R30	seed14	solo-D-x3	3	0	1	82		0	0	EQUAL	225ec573f17a86c1
+C-g20+R30	seed14	solo-K-x2	3	0	1	142		0	0	EQUAL	d9a772a1cc7836ca
+C-g20+R30	seed14	solo-K-x3	3	0	1	102		0	0	EQUAL	2ad9d09cc2fbc936
+C-g20+R30	seed14	party-KDS-x3	3	0	3	125		0	0	EQUAL	546f0668f9459c7f
+C-g20+R30	seed14	party-KS-x3	3	0	2	101		0	0	EQUAL	871279f58fd2ebbe
+C-g20+R30	seed15	solo-S-x2	3	3	2	131	72	0	0	EQUAL	037e9cc2957703fe
+C-g20+R30	seed15	solo-S-x3	3	3	2	96	46	0	0	EQUAL	7952a141a04346d5
+C-g20+R30	seed15	solo-D-x2	3	3	2	131	72	0	0	EQUAL	037e9cc2957703fe
+C-g20+R30	seed15	solo-D-x3	3	3	2	96	46	0	0	EQUAL	7952a141a04346d5
+C-g20+R30	seed15	solo-K-x2	3	3	2	176	90	0	0	EQUAL	83097118c5951ee8
+C-g20+R30	seed15	solo-K-x3	3	3	2	118	66	0	0	EQUAL	06653b870401e504
+C-g20+R30	seed15	party-KDS-x3	3	3	6	158	90	0	0	EQUAL	fd57bc2fc890b0c1
+C-g20+R30	seed15	party-KS-x3	3	3	4	122	70	0	0	EQUAL	5f8955710fe10607
+C-g20+R30	seed15	solo-S-x2	0	3	1		72	0	0	EQUAL	446d4a3b01a53747
+C-g20+R30	seed15	solo-S-x3	0	3	1		46	0	0	EQUAL	80d98ea5016d2794
+C-g20+R30	seed15	solo-D-x2	0	3	1		72	0	0	EQUAL	446d4a3b01a53747
+C-g20+R30	seed15	solo-D-x3	0	3	1		46	0	0	EQUAL	80d98ea5016d2794
+C-g20+R30	seed15	solo-K-x2	0	3	1		90	0	0	EQUAL	a51d53d442550302
+C-g20+R30	seed15	solo-K-x3	0	3	1		66	0	0	EQUAL	d6af94c418ba665c
+C-g20+R30	seed15	party-KDS-x3	0	3	3		90	0	0	EQUAL	ba2e8bcbbc371343
+C-g20+R30	seed15	party-KS-x3	0	3	2		70	0	0	EQUAL	9acaa77f83660c3a
+C-g20+R30	seed15	solo-S-x2	3	0	1	133		0	0	EQUAL	52617e647c52afb4
+C-g20+R30	seed15	solo-S-x3	3	0	1	72		0	0	EQUAL	fb93f1b223eb70f2
+C-g20+R30	seed15	solo-D-x2	3	0	1	133		0	0	EQUAL	52617e647c52afb4
+C-g20+R30	seed15	solo-D-x3	3	0	1	72		0	0	EQUAL	fb93f1b223eb70f2
+C-g20+R30	seed15	solo-K-x2	3	0	1	140		0	0	EQUAL	3600b26248db4da0
+C-g20+R30	seed15	solo-K-x3	3	0	1	97		0	0	EQUAL	aabde51dee551269
+C-g20+R30	seed15	party-KDS-x3	3	0	3	113		0	0	EQUAL	0011d218cdcac638
+C-g20+R30	seed15	party-KS-x3	3	0	2	91		0	0	EQUAL	a47d6b14c64c06bd
+C-g20+R30	seed16	solo-S-x2	3	3	2	135	79	0	0	EQUAL	7ddf89c70d02e382
+C-g20+R30	seed16	solo-S-x3	3	3	2	98	58	0	0	EQUAL	6efd165ccdc78434
+C-g20+R30	seed16	solo-D-x2	3	3	2	135	79	0	0	EQUAL	7ddf89c70d02e382
+C-g20+R30	seed16	solo-D-x3	3	3	2	98	58	0	0	EQUAL	6efd165ccdc78434
+C-g20+R30	seed16	solo-K-x2	3	3	2	168	100	0	0	EQUAL	ca32e2fd514719c0
+C-g20+R30	seed16	solo-K-x3	3	3	2	131	79	0	0	EQUAL	fb0a28d624f7e6a2
+C-g20+R30	seed16	party-KDS-x3	3	3	6	154	78	0	0	EQUAL	654b40572c9a1841
+C-g20+R30	seed16	party-KS-x3	3	3	4	130	73	0	0	EQUAL	7cdcd002840abe57
+C-g20+R30	seed16	solo-S-x2	0	3	1		79	0	0	EQUAL	eac3f73f3e39d678
+C-g20+R30	seed16	solo-S-x3	0	3	1		58	0	0	EQUAL	67b810cf3e9a6155
+C-g20+R30	seed16	solo-D-x2	0	3	1		79	0	0	EQUAL	eac3f73f3e39d678
+C-g20+R30	seed16	solo-D-x3	0	3	1		58	0	0	EQUAL	67b810cf3e9a6155
+C-g20+R30	seed16	solo-K-x2	0	3	1		100	0	0	EQUAL	a4743a3660483852
+C-g20+R30	seed16	solo-K-x3	0	3	1		79	0	0	EQUAL	468110b8645552ba
+C-g20+R30	seed16	party-KDS-x3	0	3	3		78	0	0	EQUAL	f7983688afbbe6fe
+C-g20+R30	seed16	party-KS-x3	0	3	2		73	0	0	EQUAL	8458a57d10ce661c
+C-g20+R30	seed16	solo-S-x2	3	0	1	111		0	0	EQUAL	c6a21574a90207ae
+C-g20+R30	seed16	solo-S-x3	3	0	1	75		0	0	EQUAL	15fde3b27542d63c
+C-g20+R30	seed16	solo-D-x2	3	0	1	111		0	0	EQUAL	c6a21574a90207ae
+C-g20+R30	seed16	solo-D-x3	3	0	1	75		0	0	EQUAL	15fde3b27542d63c
+C-g20+R30	seed16	solo-K-x2	3	0	1	140		0	0	EQUAL	da5d7aaa6c4d025e
+C-g20+R30	seed16	solo-K-x3	3	0	1	97		0	0	EQUAL	96eea118221849a7
+C-g20+R30	seed16	party-KDS-x3	3	0	3	104		0	0	EQUAL	e0cf53104c2462f7
+C-g20+R30	seed16	party-KS-x3	3	0	2	108		0	0	EQUAL	e291848554f3326f
+C-g20+R30	seed17	solo-S-x2	3	3	2	137	77	0	0	EQUAL	843b3d35bfb3f1f0
+C-g20+R30	seed17	solo-S-x3	3	3	2	97	50	0	0	EQUAL	4a68a4282d18cdd4
+C-g20+R30	seed17	solo-D-x2	3	3	2	137	77	0	0	EQUAL	843b3d35bfb3f1f0
+C-g20+R30	seed17	solo-D-x3	3	3	2	97	50	0	0	EQUAL	4a68a4282d18cdd4
+C-g20+R30	seed17	solo-K-x2	3	3	2	158	97	0	0	EQUAL	4b7d28afcd04272d
+C-g20+R30	seed17	solo-K-x3	3	3	2	111	65	0	0	EQUAL	7f5eb80b8c088ba6
+C-g20+R30	seed17	party-KDS-x3	3	3	6	190	80	0	0	EQUAL	d284760003cfeb78
+C-g20+R30	seed17	party-KS-x3	3	3	4	128	86	0	0	EQUAL	ee5ae2329a651d2d
+C-g20+R30	seed17	solo-S-x2	0	3	1		77	0	0	EQUAL	fb087182cddbf486
+C-g20+R30	seed17	solo-S-x3	0	3	1		50	0	0	EQUAL	f0833030963a8061
+C-g20+R30	seed17	solo-D-x2	0	3	1		77	0	0	EQUAL	fb087182cddbf486
+C-g20+R30	seed17	solo-D-x3	0	3	1		50	0	0	EQUAL	f0833030963a8061
+C-g20+R30	seed17	solo-K-x2	0	3	1		97	0	0	EQUAL	362c9cdbaf78a37a
+C-g20+R30	seed17	solo-K-x3	0	3	1		65	0	0	EQUAL	54fdc2e9c2786bbd
+C-g20+R30	seed17	party-KDS-x3	0	3	3		80	0	0	EQUAL	915b8937c66f64d3
+C-g20+R30	seed17	party-KS-x3	0	3	2		86	0	0	EQUAL	546ce992f3cba511
+C-g20+R30	seed17	solo-S-x2	3	0	1	131		0	0	EQUAL	67f0e5d8f284de7d
+C-g20+R30	seed17	solo-S-x3	3	0	1	80		0	0	EQUAL	07710e3edeb58640
+C-g20+R30	seed17	solo-D-x2	3	0	1	131		0	0	EQUAL	67f0e5d8f284de7d
+C-g20+R30	seed17	solo-D-x3	3	0	1	80		0	0	EQUAL	07710e3edeb58640
+C-g20+R30	seed17	solo-K-x2	3	0	1	148		0	0	EQUAL	aa750ba95cbd5e24
+C-g20+R30	seed17	solo-K-x3	3	0	1	95		0	0	EQUAL	35d764ce1bb07133
+C-g20+R30	seed17	party-KDS-x3	3	0	3	133		0	0	EQUAL	73407c2dc133eefe
+C-g20+R30	seed17	party-KS-x3	3	0	2	106		0	0	EQUAL	83827308b9dd7d27
+C-g20+R30	seed18	solo-S-x2	3	3	2	154	75	0	0	EQUAL	5ffa309261ebe816
+C-g20+R30	seed18	solo-S-x3	3	3	2	99	49	0	0	EQUAL	a9fa3798ba41a0b3
+C-g20+R30	seed18	solo-D-x2	3	3	2	154	75	0	0	EQUAL	5ffa309261ebe816
+C-g20+R30	seed18	solo-D-x3	3	3	2	99	49	0	0	EQUAL	a9fa3798ba41a0b3
+C-g20+R30	seed18	solo-K-x2	3	3	2	169	103	0	0	EQUAL	f4bc97b2048c6c16
+C-g20+R30	seed18	solo-K-x3	3	3	2	105	63	0	0	EQUAL	29be70248c3b2de7
+C-g20+R30	seed18	party-KDS-x3	3	3	6	132	75	0	0	EQUAL	92b9dcabadad5745
+C-g20+R30	seed18	party-KS-x3	3	3	4	146	78	0	0	EQUAL	6475c964610620a9
+C-g20+R30	seed18	solo-S-x2	0	3	1		75	0	0	EQUAL	2881e547bb1ec65f
+C-g20+R30	seed18	solo-S-x3	0	3	1		49	0	0	EQUAL	43b4efcbde079351
+C-g20+R30	seed18	solo-D-x2	0	3	1		75	0	0	EQUAL	2881e547bb1ec65f
+C-g20+R30	seed18	solo-D-x3	0	3	1		49	0	0	EQUAL	43b4efcbde079351
+C-g20+R30	seed18	solo-K-x2	0	3	1		103	0	0	EQUAL	74076700af41f026
+C-g20+R30	seed18	solo-K-x3	0	3	1		63	0	0	EQUAL	4de017a7195a8468
+C-g20+R30	seed18	party-KDS-x3	0	3	3		75	0	0	EQUAL	6d44a22004a501d9
+C-g20+R30	seed18	party-KS-x3	0	3	2		78	0	0	EQUAL	c44ad3bf8b489535
+C-g20+R30	seed18	solo-S-x2	3	0	1	131		0	0	EQUAL	502f328ba124fded
+C-g20+R30	seed18	solo-S-x3	3	0	1	85		0	0	EQUAL	42a81784230ee5bb
+C-g20+R30	seed18	solo-D-x2	3	0	1	131		0	0	EQUAL	502f328ba124fded
+C-g20+R30	seed18	solo-D-x3	3	0	1	85		0	0	EQUAL	42a81784230ee5bb
+C-g20+R30	seed18	solo-K-x2	3	0	1	143		0	0	EQUAL	85b82fea2921626b
+C-g20+R30	seed18	solo-K-x3	3	0	1	101		0	0	EQUAL	f660cf46bd1eccde
+C-g20+R30	seed18	party-KDS-x3	3	0	3	114		0	0	EQUAL	c0b403ebdf3bc884
+C-g20+R30	seed18	party-KS-x3	3	0	2	112		0	0	EQUAL	3018688f24fa0075
+C-g20+R30	seed19	solo-S-x2	3	3	2	147	82	0	0	EQUAL	839ff7ff2f0be794
+C-g20+R30	seed19	solo-S-x3	3	3	2	100	52	0	0	EQUAL	6f7b3b11bfe5cd2a
+C-g20+R30	seed19	solo-D-x2	3	3	2	147	82	0	0	EQUAL	839ff7ff2f0be794
+C-g20+R30	seed19	solo-D-x3	3	3	2	100	52	0	0	EQUAL	6f7b3b11bfe5cd2a
+C-g20+R30	seed19	solo-K-x2	3	3	2	172	102	0	0	EQUAL	4763269f5a86e3d8
+C-g20+R30	seed19	solo-K-x3	3	3	2	120	60	0	0	EQUAL	1d3c98b663c6ebe3
+C-g20+R30	seed19	party-KDS-x3	3	3	6	196	92	0	0	EQUAL	c329e5efd9593947
+C-g20+R30	seed19	party-KS-x3	3	3	4	141	86	0	0	EQUAL	8447bc2c51514136
+C-g20+R30	seed19	solo-S-x2	0	3	1		82	0	0	EQUAL	ac906162c06e160f
+C-g20+R30	seed19	solo-S-x3	0	3	1		52	0	0	EQUAL	71b664e623f0c481
+C-g20+R30	seed19	solo-D-x2	0	3	1		82	0	0	EQUAL	ac906162c06e160f
+C-g20+R30	seed19	solo-D-x3	0	3	1		52	0	0	EQUAL	71b664e623f0c481
+C-g20+R30	seed19	solo-K-x2	0	3	1		102	0	0	EQUAL	a7f05a96f26f9cf9
+C-g20+R30	seed19	solo-K-x3	0	3	1		60	0	0	EQUAL	356046125cb860bc
+C-g20+R30	seed19	party-KDS-x3	0	3	3		92	0	0	EQUAL	d02bcc55c6b362e6
+C-g20+R30	seed19	party-KS-x3	0	3	2		86	0	0	EQUAL	62d717b72aa32f88
+C-g20+R30	seed19	solo-S-x2	3	0	1	132		0	0	EQUAL	f4d5817658376ebd
+C-g20+R30	seed19	solo-S-x3	3	0	1	78		0	0	EQUAL	dedbd89ad81a1cae
+C-g20+R30	seed19	solo-D-x2	3	0	1	132		0	0	EQUAL	f4d5817658376ebd
+C-g20+R30	seed19	solo-D-x3	3	0	1	78		0	0	EQUAL	dedbd89ad81a1cae
+C-g20+R30	seed19	solo-K-x2	3	0	1	158		0	0	EQUAL	69e932a33c8c8646
+C-g20+R30	seed19	solo-K-x3	3	0	1	99		0	0	EQUAL	92bdcc30d842a1e8
+C-g20+R30	seed19	party-KDS-x3	3	0	3	108		0	0	EQUAL	6f5f6365d839607b
+C-g20+R30	seed19	party-KS-x3	3	0	2	117		0	0	EQUAL	e48e10691eead787

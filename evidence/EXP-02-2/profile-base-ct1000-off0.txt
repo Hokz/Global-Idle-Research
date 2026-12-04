@@ -1,0 +1,73 @@
+total 3234.9 ms
+--- self
+ 76.4%  stepToward base.bundle.mjs:820
+  4.2%  startStep base.bundle.mjs:1216
+  1.3%  withTargeting base.bundle.mjs:2370
+  1.3%  beat base.bundle.mjs:2463
+  1.1%  blockedNow base.bundle.mjs:2098
+  1.1%  followerStep base.bundle.mjs:2423
+  0.9%  play base.bundle.mjs:2600
+  0.9%  toPredecessor base.bundle.mjs:2428
+  0.7%  (anon) base.bundle.mjs:2479
+  0.6%  (anon) base.bundle.mjs:2391
+  0.5%  (anon) base.bundle.mjs:2441
+  0.4%  (anon) base.bundle.mjs:2385
+  0.4%  trailPredecessor base.bundle.mjs:1993
+  0.3%  drain base.bundle.mjs:2393
+  0.3%  neighbourLabels base.bundle.mjs:2063
+  0.3%  creatureStep base.bundle.mjs:2445
+  0.3%  recordDamage base.bundle.mjs:2229
+  0.3%  actionSlots base.bundle.mjs:1858
+  0.3%  regainBlocks base.bundle.mjs:1606
+  0.2%  meleeGoals base.bundle.mjs:812
+  0.2%  chaseStep base.bundle.mjs:1868
+  0.2%  selectStep base.bundle.mjs:2514
+  0.2%  selectCreatureTarget base.bundle.mjs:2282
+  0.2%  meleeAttack base.bundle.mjs:1311
+  0.2%  bySlot base.bundle.mjs:2158
+--- inclusive
+100.0%  window prof.mjs:8
+100.0%  (anon) prof.mjs:1
+100.0%  (root) (native):0
+100.0%  advance base.bundle.mjs:3056
+ 99.8%  simulatePartyHunt base.bundle.mjs:2831
+ 99.2%  play base.bundle.mjs:2600
+ 76.6%  stepToward base.bundle.mjs:820
+ 67.8%  beat base.bundle.mjs:2463
+ 62.8%  startStep base.bundle.mjs:1216
+ 51.4%  creatureStep base.bundle.mjs:2445
+ 26.3%  selectStep base.bundle.mjs:2514
+ 24.9%  selectTargetsForTick base.bundle.mjs:2294
+ 24.6%  (anon) base.bundle.mjs:2300
+ 24.5%  selectCreatureTarget base.bundle.mjs:2282
+ 24.1%  untaunted base.bundle.mjs:2268
+ 22.2%  blocked base.bundle.mjs:2310
+ 22.2%  blocked base.bundle.mjs:2532
+ 22.0%  blockedNow base.bundle.mjs:2098
+ 14.5%  (anon) base.bundle.mjs:2479
+ 12.2%  blockedSwitch base.bundle.mjs:2253
+ 12.1%  (anon) base.bundle.mjs:2255
+  6.8%  followerStep base.bundle.mjs:2423
+  6.7%  chaseStep base.bundle.mjs:1868
+  1.8%  attackStep base.bundle.mjs:2506
+  1.8%  (anon) base.bundle.mjs:2507
+  1.5%  slotStep base.bundle.mjs:2589
+  1.4%  (anon) base.bundle.mjs:2590
+  1.3%  withTargeting base.bundle.mjs:2370
+  1.2%  toPredecessor base.bundle.mjs:2428
+  1.0%  candidatesFor base.bundle.mjs:2211
+  1.0%  (anon) base.bundle.mjs:2541
+  0.9%  actionSlots base.bundle.mjs:1858
+  0.9%  actorAttack base.bundle.mjs:1500
+  0.9%  feed base.bundle.mjs:2398
+  0.7%  (anon) base.bundle.mjs:2213
+  0.7%  meleeAttack base.bundle.mjs:1311
+  0.7%  meleeGoals base.bundle.mjs:812
+  0.7%  (anon) base.bundle.mjs:2441
+  0.6%  reaches base.bundle.mjs:2081
+  0.6%  takenBy base.bundle.mjs:2378
+  0.6%  (anon) base.bundle.mjs:2391
+  0.6%  castAttack base.bundle.mjs:1700
+  0.5%  choose base.bundle.mjs:2204
+  0.5%  periodic base.bundle.mjs:2261
+  0.5%  (anon) base.bundle.mjs:2465

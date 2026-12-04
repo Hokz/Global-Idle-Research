@@ -1,0 +1,9 @@
+ml	nível	comp	perfil	taunt	n	wipes	c/caído	caiu K	caiu D	caiu S	1º caído D	1º caído S	abates	dano	%golpes K	%golpes D	%golpes S	curas do druida	taunts	manaPot	hpPot	%escolhas c/ empate	%tempo perseguindo	PERIODIC	BLOCKED_SWITCH	ALL_BLOCKED	TAUNTED	HOLD	violaçõesDeOrdem	%golpes K antes da 1ª queda do K	%golpes D antes	%golpes S antes
+ml0	20	KDS	R100c0	taunt	60	5	17	17	8	5	0	0	316.1	8634.2	66.0	15.3	18.8	17.3	35.0	56.9	12.5	—	71.0	0	962	460	4073	0	0	72.8	12.5	14.7
+ml0	20	KDS	R100c0	sem taunt	60	0	4	4	1	0	0	0	328.5	8982.9	64.2	17.6	18.2	17.4	0.0	43.6	8.6	—	79.1	0	974	350	0	0	0	65.6	16.9	17.5
+ml0	20	KDsS	R100c0	taunt	60	0	24	24	1	0	0	0	332.8	9035.6	67.6	17.3	15.0	18.8	33.9	49.4	9.6	—	75.5	0	955	476	3567	0	0	75.9	11.2	12.9
+ml0	20	KDsS	R100c0	sem taunt	60	0	15	15	0	0	0	0	343.8	9331.8	64.1	18.7	17.2	17.5	0.0	36.7	8.0	—	82.0	0	943	350	0	0	0	69.2	14.8	16.0
+mlReal	20	KDS	R100c0	taunt	60	0	12	12	8	0	1	0	337.6	12460.8	75.7	11.6	12.7	12.4	42.6	51.6	10.3	—	72.6	0	1000	431	5152	0	0	78.0	10.8	11.2
+mlReal	20	KDS	R100c0	sem taunt	60	0	3	0	3	0	3	0	358.6	13277.3	69.0	16.0	15.1	10.2	0.0	35.7	7.9	—	83.5	0	992	329	0	0	0	69.0	16.0	15.1
+mlReal	20	KDsS	R100c0	taunt	60	11	55	55	15	11	0	0	341.8	13178.1	47.9	30.6	21.5	24.8	27.2	50.1	15.3	—	79.4	0	937	427	2853	0	0	80.6	9.5	9.9
+mlReal	20	KDsS	R100c0	sem taunt	60	9	45	45	18	9	0	0	350.4	13472.4	43.5	32.4	24.1	24.6	0.0	36.8	15.0	—	84.5	0	934	333	0	0	0	72.7	14.5	12.8

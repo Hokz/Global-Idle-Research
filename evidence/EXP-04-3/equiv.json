@@ -1,0 +1,14 @@
+{
+ "noHealEqualsOld": [
+  48,
+  48
+ ],
+ "healDiffers": [
+  24,
+  48
+ ],
+ "ksplitHeal": [
+  48,
+  48
+ ]
+}

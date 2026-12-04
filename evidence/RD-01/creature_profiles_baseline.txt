@@ -1,0 +1,4 @@
+Baseline Hokz/canary@f6b81a85, data-otservbr-global/monster (revisão 2 da contagem)
+arquivos com changeTarget: 1671 | distribuição de chance: {'0': 359, '1-10': 1048, '11-30': 229, '>30': 35}
+entre chance>0 ( 1312 ): {'nearest100 puro': 476, 'misto': 813, 'sem strategiesTarget': 19, 'random100 puro': 4} | soma = 1312
+mistos mais comuns (nearest,health,damage,random): [((70, 10, 10, 10), 700), ((80, 10, 10, 0), 28), ((70, 0, 30, 0), 26), ((80, 0, 0, 20), 12), ((60, 0, 0, 40), 10)]

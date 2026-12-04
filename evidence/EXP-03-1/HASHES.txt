@@ -1,0 +1,20 @@
+EXP-03-1 — evidência, revisão 2 (2026-12-02T22:16:53Z); Node v22.23.5; snapshot GI 112a753f
+Motores: experiments/EXP-03-1/make.py sobre o snapshot -> exp031/eng-lab; sobre exp022/eng-heap-module -> exp031/eng-lab-heap. Bundles: build.mjs (harness.ts) e build-d13.mjs (EXP-02-2/harness.ts).
+Comandos: metrics.mjs lab.bundle.mjs matrix.jsonl 10 300; POLS=P1d4,P1d4+P2 metrics.mjs ... matrix-p1d.jsonl; MAPS=sewers metrics.mjs ... d7-90.jsonl 10 90 (e d7-p1d.jsonl); ksplit.mjs; equiv.mjs; bash cost.sh (cost-d13.jsonl); as linhas P1d4 e P1d4+P2 vieram de chamadas avulsas do cost.mjs com os mesmos argumentos, que POLS='P1d4 P1d4+P2' bash cost.sh repete e anexa; analyze.mjs sobre matrix+matrix-p1d e d7+d7-p1d
+f3d87d62bc990183174060de12a9e94d3a444a2464deede219cfd092be4e8e49  ksplit.json
+92dda35b3f208a1db3f63ad3258afe70c90dd6fce7896d12050d793072efe461  matrix-summary.json
+a9f97983f124d523e36afc1b7bedaf2a6c664597e4348d2955b6469096b7598a  seatlock.json
+4fdfba575521b559ac5bf4be84570fb772d01e0f9b6483ae699a807c49a264ff  cost-d13.jsonl
+03b50e4a3b27ef87aef1be00fe05fb943708eb91f1ad651834087451374a9951  d7-90.jsonl
+b5db8b5dc46da2526a19796059074c29be1f23a1fe40e03413e3d27c5128f07e  d7-p1d.jsonl
+02587229471b5d5a1c414b35f5a4185417b4eef7213b0fe852afe8f172444a46  matrix-p1d.jsonl
+106b7b5652cfcdfbdbbe7715478dacf72d90f836ae44d7f9ff244ce2970d1500  matrix.jsonl
+bb4bf15c62db637ac600cc825a2c9202a34b4f9a5df3260131ca6c9fe5833584  cost-d13-summary.tsv
+697e858bf42ad1f462f4ae2ca820adfce92396bcfa75f665e0553213cd309b72  d7-90-summary.tsv
+a4cc6acd562e8aed370c05de454a97bf0d1636bec9e3ef212d14374b8188b79a  matrix-summary.tsv
+d252bb744604fa9f41c18ba2604aa11bcfddecefba7cc86d3867dfa56bf334b1  equiv-flags-off.txt
+0f9c44c8d440dca77a101e635fc5e6be905d706476ef2bdcc8012e20025b85ab  base.bundle.mjs
+e740bad0c362c6da4ee1f82d806464a73503e787349375958d566a6953146287  d13-lab.bundle.mjs
+6cb1124406a02fbbe9e040b130839dd47af2d49783cf3a595385a09e7ca34b88  d13-labheap.bundle.mjs
+1306a9086f135c647230c48a0a34aa95ff27830ba358fb0b4a44fd78a86fbecb  lab.bundle.mjs
+bfead03fafe8428de46d12ebb79606ab1a9229f09e54d57cfb7bbdf8f8a11fb2  labheap.bundle.mjs

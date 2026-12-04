@@ -1,0 +1,18 @@
+{
+ "static": {
+  "equal": 90,
+  "diff": 0
+ },
+ "checkpoint": {
+  "equal": 90,
+  "diff": 0
+ },
+ "kill-xp": {
+  "equal": 90,
+  "diff": 0
+ },
+ "kill-loot": {
+  "equal": 90,
+  "diff": 0
+ }
+}

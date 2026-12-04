@@ -1,0 +1,354 @@
+[
+ {
+  "lim": 32,
+  "scenario": "hall1",
+  "calls": 32632,
+  "diverge": 9,
+  "limitedNull": 22894,
+  "fullNull": 22885
+ },
+ {
+  "lim": 32,
+  "scenario": "hall2",
+  "calls": 24590,
+  "diverge": 0,
+  "limitedNull": 14512,
+  "fullNull": 14512
+ },
+ {
+  "lim": 32,
+  "scenario": "bend1",
+  "calls": 34736,
+  "diverge": 2,
+  "limitedNull": 25054,
+  "fullNull": 25052
+ },
+ {
+  "lim": 32,
+  "scenario": "sewers",
+  "calls": 27569,
+  "diverge": 181,
+  "limitedNull": 13323,
+  "fullNull": 13142
+ },
+ {
+  "lim": 32,
+  "scenario": "open",
+  "calls": 10203,
+  "diverge": 0,
+  "limitedNull": 4,
+  "fullNull": 4
+ },
+ {
+  "lim": 32,
+  "scenario": "corridor1",
+  "calls": 531,
+  "diverge": 0,
+  "limitedNull": 0,
+  "fullNull": 0
+ },
+ {
+  "lim": 32,
+  "scenario": "corridor2",
+  "calls": 98755,
+  "diverge": 0,
+  "limitedNull": 98158,
+  "fullNull": 98158
+ },
+ {
+  "lim": 32,
+  "scenario": "d13-authored",
+  "calls": 1681,
+  "diverge": 12,
+  "limitedNull": 196,
+  "fullNull": 184
+ },
+ {
+  "lim": 32,
+  "scenario": "d13-worst",
+  "calls": 1613,
+  "diverge": 2,
+  "limitedNull": 178,
+  "fullNull": 176
+ },
+ {
+  "lim": 32,
+  "scenario": "d13-ct1000",
+  "calls": 1782,
+  "diverge": 15,
+  "limitedNull": 341,
+  "fullNull": 326
+ },
+ {
+  "lim": 32,
+  "scenario": "d13-ct1000c100",
+  "calls": 1775,
+  "diverge": 30,
+  "limitedNull": 255,
+  "fullNull": 225
+ },
+ {
+  "lim": 64,
+  "scenario": "hall1",
+  "calls": 32632,
+  "diverge": 0,
+  "limitedNull": 22885,
+  "fullNull": 22885
+ },
+ {
+  "lim": 64,
+  "scenario": "hall2",
+  "calls": 24590,
+  "diverge": 0,
+  "limitedNull": 14512,
+  "fullNull": 14512
+ },
+ {
+  "lim": 64,
+  "scenario": "bend1",
+  "calls": 34736,
+  "diverge": 0,
+  "limitedNull": 25052,
+  "fullNull": 25052
+ },
+ {
+  "lim": 64,
+  "scenario": "sewers",
+  "calls": 24884,
+  "diverge": 2,
+  "limitedNull": 10283,
+  "fullNull": 10281
+ },
+ {
+  "lim": 64,
+  "scenario": "open",
+  "calls": 10203,
+  "diverge": 0,
+  "limitedNull": 4,
+  "fullNull": 4
+ },
+ {
+  "lim": 64,
+  "scenario": "corridor1",
+  "calls": 531,
+  "diverge": 0,
+  "limitedNull": 0,
+  "fullNull": 0
+ },
+ {
+  "lim": 64,
+  "scenario": "corridor2",
+  "calls": 98755,
+  "diverge": 0,
+  "limitedNull": 98158,
+  "fullNull": 98158
+ },
+ {
+  "lim": 64,
+  "scenario": "d13-authored",
+  "calls": 1823,
+  "diverge": 0,
+  "limitedNull": 315,
+  "fullNull": 315
+ },
+ {
+  "lim": 64,
+  "scenario": "d13-worst",
+  "calls": 1613,
+  "diverge": 0,
+  "limitedNull": 176,
+  "fullNull": 176
+ },
+ {
+  "lim": 64,
+  "scenario": "d13-ct1000",
+  "calls": 1865,
+  "diverge": 0,
+  "limitedNull": 333,
+  "fullNull": 333
+ },
+ {
+  "lim": 64,
+  "scenario": "d13-ct1000c100",
+  "calls": 1751,
+  "diverge": 2,
+  "limitedNull": 271,
+  "fullNull": 269
+ },
+ {
+  "lim": 128,
+  "scenario": "hall1",
+  "calls": 32632,
+  "diverge": 0,
+  "limitedNull": 22885,
+  "fullNull": 22885
+ },
+ {
+  "lim": 128,
+  "scenario": "hall2",
+  "calls": 24590,
+  "diverge": 0,
+  "limitedNull": 14512,
+  "fullNull": 14512
+ },
+ {
+  "lim": 128,
+  "scenario": "bend1",
+  "calls": 34736,
+  "diverge": 0,
+  "limitedNull": 25052,
+  "fullNull": 25052
+ },
+ {
+  "lim": 128,
+  "scenario": "sewers",
+  "calls": 24884,
+  "diverge": 0,
+  "limitedNull": 10281,
+  "fullNull": 10281
+ },
+ {
+  "lim": 128,
+  "scenario": "open",
+  "calls": 10203,
+  "diverge": 0,
+  "limitedNull": 4,
+  "fullNull": 4
+ },
+ {
+  "lim": 128,
+  "scenario": "corridor1",
+  "calls": 531,
+  "diverge": 0,
+  "limitedNull": 0,
+  "fullNull": 0
+ },
+ {
+  "lim": 128,
+  "scenario": "corridor2",
+  "calls": 98755,
+  "diverge": 0,
+  "limitedNull": 98158,
+  "fullNull": 98158
+ },
+ {
+  "lim": 128,
+  "scenario": "d13-authored",
+  "calls": 1823,
+  "diverge": 0,
+  "limitedNull": 315,
+  "fullNull": 315
+ },
+ {
+  "lim": 128,
+  "scenario": "d13-worst",
+  "calls": 1613,
+  "diverge": 0,
+  "limitedNull": 176,
+  "fullNull": 176
+ },
+ {
+  "lim": 128,
+  "scenario": "d13-ct1000",
+  "calls": 1865,
+  "diverge": 0,
+  "limitedNull": 333,
+  "fullNull": 333
+ },
+ {
+  "lim": 128,
+  "scenario": "d13-ct1000c100",
+  "calls": 1751,
+  "diverge": 0,
+  "limitedNull": 269,
+  "fullNull": 269
+ },
+ {
+  "lim": 256,
+  "scenario": "hall1",
+  "calls": 32632,
+  "diverge": 0,
+  "limitedNull": 22885,
+  "fullNull": 22885
+ },
+ {
+  "lim": 256,
+  "scenario": "hall2",
+  "calls": 24590,
+  "diverge": 0,
+  "limitedNull": 14512,
+  "fullNull": 14512
+ },
+ {
+  "lim": 256,
+  "scenario": "bend1",
+  "calls": 34736,
+  "diverge": 0,
+  "limitedNull": 25052,
+  "fullNull": 25052
+ },
+ {
+  "lim": 256,
+  "scenario": "sewers",
+  "calls": 24884,
+  "diverge": 0,
+  "limitedNull": 10281,
+  "fullNull": 10281
+ },
+ {
+  "lim": 256,
+  "scenario": "open",
+  "calls": 10203,
+  "diverge": 0,
+  "limitedNull": 4,
+  "fullNull": 4
+ },
+ {
+  "lim": 256,
+  "scenario": "corridor1",
+  "calls": 531,
+  "diverge": 0,
+  "limitedNull": 0,
+  "fullNull": 0
+ },
+ {
+  "lim": 256,
+  "scenario": "corridor2",
+  "calls": 98755,
+  "diverge": 0,
+  "limitedNull": 98158,
+  "fullNull": 98158
+ },
+ {
+  "lim": 256,
+  "scenario": "d13-authored",
+  "calls": 1823,
+  "diverge": 0,
+  "limitedNull": 315,
+  "fullNull": 315
+ },
+ {
+  "lim": 256,
+  "scenario": "d13-worst",
+  "calls": 1613,
+  "diverge": 0,
+  "limitedNull": 176,
+  "fullNull": 176
+ },
+ {
+  "lim": 256,
+  "scenario": "d13-ct1000",
+  "calls": 1865,
+  "diverge": 0,
+  "limitedNull": 333,
+  "fullNull": 333
+ },
+ {
+  "lim": 256,
+  "scenario": "d13-ct1000c100",
+  "calls": 1751,
+  "diverge": 0,
+  "limitedNull": 269,
+  "fullNull": 269
+ }
+]

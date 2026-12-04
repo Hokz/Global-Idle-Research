@@ -1,0 +1,2 @@
+members	iterations	ns_per_eval_with_6_blockers	ns_per_iter_baseline	actions_configured	checksum
+4	2000000	19.6	2.0	ALERT,STOP_HUNT,ALERT,ALERT,ALERT,ALERT	0

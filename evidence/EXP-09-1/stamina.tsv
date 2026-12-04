@@ -1,0 +1,13 @@
+grupo	gold_Vstam0/V0	gold_Cstam0/Cnet	xp_Vstam0/V0	xp_Cstam0/Cnet	itens_Vstam0/V0	itens_Cstam0/Cnet	abates_bloqueados_frac	primeiro_bloqueio_s	stamina_gasta_durante_bloqueio_por_outro_membro_min	runs_desbloqueados_por_queda
+n2	x1	rat	0.604	0.340	0.664	0.328	1.000	0.967	0.664	1200	37.4	8
+n2	x1	synA	0.604	0.340	0.664	0.328	1.000	1.000	0.664	1200	37.4	8
+n2	x4	rat	1.000	1.000	1.000	1.000	1.000	1.000	0.000	NA	0.0	0
+n2	x4	synA	1.000	1.000	1.000	1.000	1.000	1.000	0.000	NA	0.0	0
+n3	x1	rat	0.590	0.318	0.772	0.317	1.000	0.763	0.683	1200	40.0	0
+n3	x1	synA	0.590	0.318	0.772	0.317	1.000	1.000	0.683	1200	40.0	0
+n3	x4	rat	1.000	1.000	1.000	1.000	1.000	1.000	0.000	NA	0.0	0
+n3	x4	synA	1.000	1.000	1.000	1.000	1.000	1.000	0.000	NA	0.0	0
+n4	x1	rat	0.498	0.287	0.822	0.286	1.000	0.555	0.714	1200	40.0	0
+n4	x1	synA	0.498	0.287	0.822	0.286	1.000	1.000	0.714	1200	40.0	0
+n4	x4	rat	1.000	1.000	1.000	1.000	1.000	1.000	0.000	NA	0.0	0
+n4	x4	synA	1.000	1.000	1.000	1.000	1.000	1.000	0.000	NA	0.0	0

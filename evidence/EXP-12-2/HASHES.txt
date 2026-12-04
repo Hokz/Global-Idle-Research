@@ -1,0 +1,8 @@
+# EXP-12-2 — sha256 (gerado 2026-12-04T14:47:06Z)
+2e106cf9f8b582a4f911abc6cc84c6001c159a97149f651e6df49f29158c87fe  experiments/EXP-12-2/run122.mjs
+d0ed2b354986f161444184a2611053c36820d6ef581c8ad645c239bb1b372dab  evidence/EXP-12-2/supply-rules.tsv
+82ae1977a3eeb6365e10944c8e73fdd3eebb8c464371e99684bb7a4e4e54d782  evidence/EXP-12-2/supply-rules-summary.json
+## pacote local do EXP-06-1 (lab63, não copiado)
+fbf2fb9706fc3e9272482139865723afe683f12bcf6a03437d052e42042d47fd  rd6/lab63.bundle.mjs
+## comando (em /home/user/research-local/rd12/EXP-12-2)
+node run122.mjs /home/user/research-local/rd6/lab63.bundle.mjs out 20 600

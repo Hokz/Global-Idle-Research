@@ -1,0 +1,20 @@
+# EXP-05-1 — evidência (R&D-05). Motor: main ea111dbd (cópia em /home/user/research-local/gi-main-ea111, só disco local).
+# Cópia do laboratório: python3 experiments/EXP-05-1/make.py <ea111dbd/packages/game-engine/src> eng51d
+# Bundles (só disco local): node experiments/EXP-05-1/build.mjs experiments/EXP-05-1/harness.ts lab51d.bundle.mjs eng51d/index.ts ; idem base51c.bundle.mjs com o motor ea111dbd sem patch
+# Corridas: node run.mjs <lab51d> <saída> solo|party|mana 20 600 ; ML=real para Magic Level ilustrativo; party ML=real com CREATURES=x5,x6,x8; party dividida com ONLY_COMPS; linhas nos .jsonl na ordem KDDS, KDS, KDsS, KS
+# Modo mana: run.mjs grava minHp 0 e deathTick null como marcadores (não medidos); a coluna minHp% de mana-*-summary.tsv não é medida.
+# Controles: node equiv.mjs <base51c> <lab51d> equiv.json ; resumos: node analyze.mjs <jsonl> > <resumo.tsv>
+# Reprodução: as 8.880 linhas solo/party foram geradas duas vezes (bundles lab51b/lab51c e lab51d); sha idêntico em 8880/8880.
+526db44660c1a051ed8b66ea198a02ef015b01b533278c2e8b7e5f4f03cac740  equiv.json
+fc559dac50b15a2f1ba5e0c69091fbce64da7f8d00087200aac6c464274c97cd  mana-ml0.jsonl
+1cb016f8728a4a880393b9fc6c88ab8841c44af57998b21689eb1976082bae64  mana-mlreal.jsonl
+18624e6348a2e1407372fbb17e8c2fa0c5a5ae7f09a45613522c3c8d342402be  party-ml0.jsonl
+1c3416451c9bb6c11ff3f695d5f0ceb9b60e74695b6d368f649feb2a76d7ca33  party-mlreal.jsonl
+71e9f86b638ac657137382690b548cd67cdae035cf9eb75ee18f0a9c2790aa1a  solo-ml0.jsonl
+318a10cffcefeea111fed01a467776a48c5b9251b84c3cb36156c10c165ae9a5  solo-mlreal.jsonl
+1467839b61a0a35d66325ab35347d53d9293ece9a624af0e149fed5f8d3ffb2b  mana-ml0-summary.tsv
+8d3f210bcd7e317193616f106b28416fd8cd103a8afe252297cb05c0e290c6b2  mana-mlreal-summary.tsv
+ee56d280ff89487f109fa990ada389a3e5500ba879fdb5ad0b21a158a55d6f17  party-ml0-summary.tsv
+2240bbcc3bd1c8d4e23a189b391283ac97298e451fb1cb94b36ec06aff3eac52  party-mlreal-summary.tsv
+e9218bdb0ef218a2e6eeaacd10b7307b4ce074deeec58fab87f282318cbc0753  solo-ml0-summary.tsv
+e4f6898262f9ec87f60bab8a36c0e480f77062a727417223e3adb1722f33849e  solo-mlreal-summary.tsv

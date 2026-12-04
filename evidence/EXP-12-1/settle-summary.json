@@ -1,0 +1,126 @@
+{
+ "partition|base": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|filter": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|stamina": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|light": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|pouch": {
+  "pass": 30,
+  "fail": 0
+ },
+ "partition|negNet": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|negNetLight": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|negFilterSkipsDraw": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|negDrawIneligible": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|negLostPending": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|negDupClaim": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|negDupGold": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|negNoStartGuard": {
+  "pass": 90,
+  "fail": 0
+ },
+ "partition|negFilterTriggers": {
+  "pass": 90,
+  "fail": 0
+ },
+ "checks all true|base": {
+  "pass": 90,
+  "fail": 0
+ },
+ "checks all true|filter": {
+  "pass": 90,
+  "fail": 0
+ },
+ "checks all true|stamina": {
+  "pass": 90,
+  "fail": 0
+ },
+ "checks all true|light": {
+  "pass": 90,
+  "fail": 0
+ },
+ "checks all true|pouch": {
+  "pass": 30,
+  "fail": 0
+ },
+ "OD-6r (autoconsistência do modelo: settle12 só lê as cargas no negativo): base = light": {
+  "pass": 90,
+  "fail": 0
+ },
+ "neg net caught when capacity binds (negNet ≠ negNetLight)": {
+  "pass": 90,
+  "fail": 0
+ },
+ "D1: filter does not move identity stream (base.id = filter.id, draws equal)": {
+  "pass": 90,
+  "fail": 0
+ },
+ "neg filter-skips-draw caught (stream or outcome moves)": {
+  "pass": 90,
+  "fail": 0
+ },
+ "neg draw-ineligible caught (stream moves)": {
+  "pass": 90,
+  "fail": 0
+ },
+ "neg lost-pending caught": {
+  "pass": 87,
+  "fail": 0
+ },
+ "neg no-start-guard caught": {
+  "pass": 87,
+  "fail": 0
+ },
+ "neg dup-claim caught": {
+  "pass": 87,
+  "fail": 0
+ },
+ "neg dup-gold caught": {
+  "pass": 90,
+  "fail": 0
+ },
+ "PDR-3: NOFIT = queda aceita pelo filtro e desperdiçada (filter: NOFIT = capacity_wasted)": {
+  "pass": 90,
+  "fail": 0
+ },
+ "neg filter-triggers not exercised (no filter-rejected drop would overflow)": {
+  "pass": 13,
+  "fail": 0
+ },
+ "neg filter-triggers caught (more NOFIT than correct)": {
+  "pass": 77,
+  "fail": 0
+ }
+}

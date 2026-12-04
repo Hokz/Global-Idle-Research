@@ -1,0 +1,30 @@
+{
+ "partition|base": {
+  "pass": 480,
+  "fail": 0
+ },
+ "same actor HP+MANA same tick: never (shared potion cooldown)": {
+  "pass": 1920,
+  "fail": 0
+ },
+ "zero HP stock: no HP trigger": {
+  "pass": 640,
+  "fail": 0
+ },
+ "zero Mana stock: no MANA trigger": {
+  "pass": 640,
+  "fail": 0
+ },
+ "partition|C-g20": {
+  "pass": 480,
+  "fail": 0
+ },
+ "partition|R30": {
+  "pass": 480,
+  "fail": 0
+ },
+ "partition|C-g20+R30": {
+  "pass": 480,
+  "fail": 0
+ }
+}

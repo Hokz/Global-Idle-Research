@@ -1,0 +1,257 @@
+ml	nível	comp	sorteio	fator	métrica	efeito principal (por 60)	só o fator (por 60)	pares que mudam (só o fator)
+ml0	18	KDS	role	F	wipes	-9.8	-17.0	60/60
+ml0	18	KDS	role	F	c/caído	-1.5	1.0	60/60
+ml0	18	KDS	role	F	caiu D	-10.8	-19.0	60/60
+ml0	18	KDS	role	F	abates	749.5	1566.0	60/60
+ml0	18	KDS	role	P	wipes	-0.8	-1.0	60/60
+ml0	18	KDS	role	P	c/caído	0.5	5.0	60/60
+ml0	18	KDS	role	P	caiu D	-0.3	-1.0	60/60
+ml0	18	KDS	role	P	abates	119.5	285.0	60/60
+ml0	18	KDS	role	H	wipes	0.0	0.0	0/60
+ml0	18	KDS	role	H	c/caído	0.0	0.0	0/60
+ml0	18	KDS	role	H	caiu D	0.0	0.0	0/60
+ml0	18	KDS	role	H	abates	0.0	0.0	0/60
+ml0	18	KDS	role	T	wipes	-4.8	-7.0	60/60
+ml0	18	KDS	role	T	c/caído	1.0	2.0	60/60
+ml0	18	KDS	role	T	caiu D	-10.8	-14.0	60/60
+ml0	18	KDS	role	T	abates	188.0	852.0	60/60
+ml0	18	KDsS	role	F	wipes	—	-6.0	60/60
+ml0	18	KDsS	role	F	c/caído	—	-1.0	60/60
+ml0	18	KDsS	role	F	caiu D	—	-14.0	60/60
+ml0	18	KDsS	role	F	abates	—	596.0	60/60
+ml0	18	KDsS	role	P	wipes	—	1.0	60/60
+ml0	18	KDsS	role	P	c/caído	—	2.0	60/60
+ml0	18	KDsS	role	P	caiu D	—	4.0	60/60
+ml0	18	KDsS	role	P	abates	—	-386.0	60/60
+ml0	18	KDsS	role	H	wipes	—	0.0	0/60
+ml0	18	KDsS	role	H	c/caído	—	0.0	0/60
+ml0	18	KDsS	role	H	caiu D	—	0.0	0/60
+ml0	18	KDsS	role	H	abates	—	0.0	0/60
+ml0	18	KDsS	role	T	wipes	—	-6.0	60/60
+ml0	18	KDsS	role	T	c/caído	—	-1.0	60/60
+ml0	18	KDsS	role	T	caiu D	—	-14.0	60/60
+ml0	18	KDsS	role	T	abates	—	558.0	60/60
+ml0	18	KDS	shared	F	wipes	-8.5	-15.0	60/60
+ml0	18	KDS	shared	F	c/caído	1.3	5.0	60/60
+ml0	18	KDS	shared	F	caiu D	-12.0	-16.0	60/60
+ml0	18	KDS	shared	F	abates	577.3	685.0	60/60
+ml0	18	KDS	shared	P	wipes	-1.0	-1.0	60/60
+ml0	18	KDS	shared	P	c/caído	-0.8	3.0	60/60
+ml0	18	KDS	shared	P	caiu D	-3.5	0.0	60/60
+ml0	18	KDS	shared	P	abates	34.8	-232.0	60/60
+ml0	18	KDS	shared	H	wipes	0.0	0.0	0/60
+ml0	18	KDS	shared	H	c/caído	0.0	0.0	0/60
+ml0	18	KDS	shared	H	caiu D	0.0	0.0	0/60
+ml0	18	KDS	shared	H	abates	0.0	0.0	0/60
+ml0	18	KDS	shared	T	wipes	-1.5	-8.0	60/60
+ml0	18	KDS	shared	T	c/caído	-0.3	2.0	60/60
+ml0	18	KDS	shared	T	caiu D	-8.0	-9.0	60/60
+ml0	18	KDS	shared	T	abates	91.3	438.0	60/60
+ml0	18	KDsS	shared	F	wipes	—	-5.0	60/60
+ml0	18	KDsS	shared	F	c/caído	—	-1.0	60/60
+ml0	18	KDsS	shared	F	caiu D	—	-17.0	60/60
+ml0	18	KDsS	shared	F	abates	—	650.0	60/60
+ml0	18	KDsS	shared	P	wipes	—	0.0	60/60
+ml0	18	KDsS	shared	P	c/caído	—	2.0	60/60
+ml0	18	KDsS	shared	P	caiu D	—	0.0	60/60
+ml0	18	KDsS	shared	P	abates	—	-158.0	60/60
+ml0	18	KDsS	shared	H	wipes	—	0.0	0/60
+ml0	18	KDsS	shared	H	c/caído	—	0.0	0/60
+ml0	18	KDsS	shared	H	caiu D	—	0.0	0/60
+ml0	18	KDsS	shared	H	abates	—	0.0	0/60
+ml0	18	KDsS	shared	T	wipes	—	-5.0	60/60
+ml0	18	KDsS	shared	T	c/caído	—	-4.0	60/60
+ml0	18	KDsS	shared	T	caiu D	—	-17.0	60/60
+ml0	18	KDsS	shared	T	abates	—	646.0	60/60
+ml0	20	KDS	role	F	wipes	-12.0	-23.0	60/60
+ml0	20	KDS	role	F	c/caído	-0.5	1.0	60/60
+ml0	20	KDS	role	F	caiu D	-13.8	-22.0	60/60
+ml0	20	KDS	role	F	abates	696.8	1628.0	60/60
+ml0	20	KDS	role	P	wipes	-2.5	-3.0	60/60
+ml0	20	KDS	role	P	c/caído	0.0	2.0	60/60
+ml0	20	KDS	role	P	caiu D	-3.8	-2.0	60/60
+ml0	20	KDS	role	P	abates	319.3	491.0	60/60
+ml0	20	KDS	role	H	wipes	0.0	0.0	0/60
+ml0	20	KDS	role	H	c/caído	0.0	0.0	0/60
+ml0	20	KDS	role	H	caiu D	0.0	0.0	0/60
+ml0	20	KDS	role	H	abates	0.0	0.0	0/60
+ml0	20	KDS	role	T	wipes	-4.0	-11.0	60/60
+ml0	20	KDS	role	T	c/caído	1.0	3.0	60/60
+ml0	20	KDS	role	T	caiu D	-6.8	-11.0	60/60
+ml0	20	KDS	role	T	abates	269.3	859.0	60/60
+ml0	20	KDsS	role	F	wipes	—	-9.0	60/60
+ml0	20	KDsS	role	F	c/caído	—	8.0	60/60
+ml0	20	KDsS	role	F	caiu D	—	-18.0	60/60
+ml0	20	KDsS	role	F	abates	—	727.0	60/60
+ml0	20	KDsS	role	P	wipes	—	-1.0	60/60
+ml0	20	KDsS	role	P	c/caído	—	6.0	60/60
+ml0	20	KDsS	role	P	caiu D	—	1.0	60/60
+ml0	20	KDsS	role	P	abates	—	-338.0	60/60
+ml0	20	KDsS	role	H	wipes	—	0.0	0/60
+ml0	20	KDsS	role	H	c/caído	—	0.0	0/60
+ml0	20	KDsS	role	H	caiu D	—	0.0	0/60
+ml0	20	KDsS	role	H	abates	—	0.0	0/60
+ml0	20	KDsS	role	T	wipes	—	-9.0	60/60
+ml0	20	KDsS	role	T	c/caído	—	1.0	60/60
+ml0	20	KDsS	role	T	caiu D	—	-18.0	60/60
+ml0	20	KDsS	role	T	abates	—	389.0	60/60
+ml0	20	KDS	shared	F	wipes	-12.3	-19.0	60/60
+ml0	20	KDS	shared	F	c/caído	-1.0	-2.0	60/60
+ml0	20	KDS	shared	F	caiu D	-14.8	-20.0	60/60
+ml0	20	KDS	shared	F	abates	895.8	966.0	60/60
+ml0	20	KDS	shared	P	wipes	-0.3	-2.0	60/60
+ml0	20	KDS	shared	P	c/caído	1.5	0.0	60/60
+ml0	20	KDS	shared	P	caiu D	0.3	2.0	60/60
+ml0	20	KDS	shared	P	abates	-19.8	-201.0	60/60
+ml0	20	KDS	shared	H	wipes	0.0	0.0	0/60
+ml0	20	KDS	shared	H	c/caído	0.0	0.0	0/60
+ml0	20	KDS	shared	H	caiu D	0.0	0.0	0/60
+ml0	20	KDS	shared	H	abates	0.0	0.0	0/60
+ml0	20	KDS	shared	T	wipes	-0.8	-7.0	60/60
+ml0	20	KDS	shared	T	c/caído	1.0	2.0	60/60
+ml0	20	KDS	shared	T	caiu D	-4.8	-9.0	60/60
+ml0	20	KDS	shared	T	abates	-135.3	-34.0	60/60
+ml0	20	KDsS	shared	F	wipes	—	-5.0	60/60
+ml0	20	KDsS	shared	F	c/caído	—	7.0	60/60
+ml0	20	KDsS	shared	F	caiu D	—	-23.0	60/60
+ml0	20	KDsS	shared	F	abates	—	992.0	60/60
+ml0	20	KDsS	shared	P	wipes	—	2.0	60/60
+ml0	20	KDsS	shared	P	c/caído	—	5.0	60/60
+ml0	20	KDsS	shared	P	caiu D	—	-7.0	60/60
+ml0	20	KDsS	shared	P	abates	—	247.0	60/60
+ml0	20	KDsS	shared	H	wipes	—	0.0	0/60
+ml0	20	KDsS	shared	H	c/caído	—	0.0	0/60
+ml0	20	KDsS	shared	H	caiu D	—	0.0	0/60
+ml0	20	KDsS	shared	H	abates	—	0.0	0/60
+ml0	20	KDsS	shared	T	wipes	—	-5.0	60/60
+ml0	20	KDsS	shared	T	c/caído	—	0.0	60/60
+ml0	20	KDsS	shared	T	caiu D	—	-23.0	60/60
+ml0	20	KDsS	shared	T	abates	—	668.0	60/60
+mlReal	18	KDS	role	F	wipes	-4.0	-9.0	60/60
+mlReal	18	KDS	role	F	c/caído	-2.8	-11.0	60/60
+mlReal	18	KDS	role	F	caiu D	-0.3	-11.0	60/60
+mlReal	18	KDS	role	F	abates	313.0	1068.0	60/60
+mlReal	18	KDS	role	P	wipes	-2.5	-3.0	60/60
+mlReal	18	KDS	role	P	c/caído	-9.3	-12.0	60/60
+mlReal	18	KDS	role	P	caiu D	-5.8	-13.0	60/60
+mlReal	18	KDS	role	P	abates	408.0	714.0	60/60
+mlReal	18	KDS	role	H	wipes	0.0	0.0	0/60
+mlReal	18	KDS	role	H	c/caído	0.0	0.0	0/60
+mlReal	18	KDS	role	H	caiu D	0.0	0.0	0/60
+mlReal	18	KDS	role	H	abates	0.0	0.0	0/60
+mlReal	18	KDS	role	T	wipes	-1.0	-3.0	60/60
+mlReal	18	KDS	role	T	c/caído	-2.8	1.0	60/60
+mlReal	18	KDS	role	T	caiu D	-13.3	-19.0	60/60
+mlReal	18	KDS	role	T	abates	171.0	200.0	60/60
+mlReal	18	KDsS	role	F	wipes	—	-21.0	60/60
+mlReal	18	KDsS	role	F	c/caído	—	-1.0	60/60
+mlReal	18	KDsS	role	F	caiu D	—	-41.0	60/60
+mlReal	18	KDsS	role	F	abates	—	3315.0	60/60
+mlReal	18	KDsS	role	P	wipes	—	-1.0	60/60
+mlReal	18	KDsS	role	P	c/caído	—	1.0	60/60
+mlReal	18	KDsS	role	P	caiu D	—	-10.0	60/60
+mlReal	18	KDsS	role	P	abates	—	260.0	60/60
+mlReal	18	KDsS	role	H	wipes	—	0.0	0/60
+mlReal	18	KDsS	role	H	c/caído	—	0.0	0/60
+mlReal	18	KDsS	role	H	caiu D	—	0.0	0/60
+mlReal	18	KDsS	role	H	abates	—	0.0	0/60
+mlReal	18	KDsS	role	T	wipes	—	-20.0	60/60
+mlReal	18	KDsS	role	T	c/caído	—	-1.0	60/60
+mlReal	18	KDsS	role	T	caiu D	—	-34.0	60/60
+mlReal	18	KDsS	role	T	abates	—	2351.0	60/60
+mlReal	18	KDS	shared	F	wipes	-0.3	-6.0	60/60
+mlReal	18	KDS	shared	F	c/caído	3.3	-4.0	60/60
+mlReal	18	KDS	shared	F	caiu D	1.0	-2.0	60/60
+mlReal	18	KDS	shared	F	abates	46.3	201.0	60/60
+mlReal	18	KDS	shared	P	wipes	-1.3	-3.0	60/60
+mlReal	18	KDS	shared	P	c/caído	-6.8	-10.0	60/60
+mlReal	18	KDS	shared	P	caiu D	-6.0	-9.0	60/60
+mlReal	18	KDS	shared	P	abates	-11.3	-271.0	60/60
+mlReal	18	KDS	shared	H	wipes	0.0	0.0	0/60
+mlReal	18	KDS	shared	H	c/caído	0.0	0.0	0/60
+mlReal	18	KDS	shared	H	caiu D	0.0	0.0	0/60
+mlReal	18	KDS	shared	H	abates	0.0	0.0	0/60
+mlReal	18	KDS	shared	T	wipes	-0.3	0.0	60/60
+mlReal	18	KDS	shared	T	c/caído	1.8	1.0	60/60
+mlReal	18	KDS	shared	T	caiu D	-11.0	-11.0	60/60
+mlReal	18	KDS	shared	T	abates	2.8	-95.0	60/60
+mlReal	18	KDsS	shared	F	wipes	—	-17.0	60/60
+mlReal	18	KDsS	shared	F	c/caído	—	1.0	60/60
+mlReal	18	KDsS	shared	F	caiu D	—	-36.0	60/60
+mlReal	18	KDsS	shared	F	abates	—	3234.0	60/60
+mlReal	18	KDsS	shared	P	wipes	—	2.0	60/60
+mlReal	18	KDsS	shared	P	c/caído	—	3.0	60/60
+mlReal	18	KDsS	shared	P	caiu D	—	-1.0	60/60
+mlReal	18	KDsS	shared	P	abates	—	66.0	60/60
+mlReal	18	KDsS	shared	H	wipes	—	0.0	0/60
+mlReal	18	KDsS	shared	H	c/caído	—	0.0	0/60
+mlReal	18	KDsS	shared	H	caiu D	—	0.0	0/60
+mlReal	18	KDsS	shared	H	abates	—	0.0	0/60
+mlReal	18	KDsS	shared	T	wipes	—	-14.0	60/60
+mlReal	18	KDsS	shared	T	c/caído	—	-3.0	60/60
+mlReal	18	KDsS	shared	T	caiu D	—	-27.0	60/60
+mlReal	18	KDsS	shared	T	abates	—	2160.0	60/60
+mlReal	20	KDS	role	F	wipes	0.0	-3.0	60/60
+mlReal	20	KDS	role	F	c/caído	4.8	5.0	60/60
+mlReal	20	KDS	role	F	caiu D	5.0	5.0	60/60
+mlReal	20	KDS	role	F	abates	-32.5	22.0	60/60
+mlReal	20	KDS	role	P	wipes	-4.0	-4.0	60/60
+mlReal	20	KDS	role	P	c/caído	-5.3	-8.0	60/60
+mlReal	20	KDS	role	P	caiu D	-6.0	-6.0	60/60
+mlReal	20	KDS	role	P	abates	369.5	410.0	60/60
+mlReal	20	KDS	role	H	wipes	0.0	0.0	0/60
+mlReal	20	KDS	role	H	c/caído	0.0	0.0	0/60
+mlReal	20	KDS	role	H	caiu D	0.0	0.0	0/60
+mlReal	20	KDS	role	H	abates	0.0	0.0	0/60
+mlReal	20	KDS	role	T	wipes	-0.5	1.0	60/60
+mlReal	20	KDS	role	T	c/caído	3.8	5.0	60/60
+mlReal	20	KDS	role	T	caiu D	-7.0	-5.0	60/60
+mlReal	20	KDS	role	T	abates	61.0	-101.0	60/60
+mlReal	20	KDsS	role	F	wipes	—	-27.0	60/60
+mlReal	20	KDsS	role	F	c/caído	—	0.0	60/60
+mlReal	20	KDsS	role	F	caiu D	—	-51.0	60/60
+mlReal	20	KDsS	role	F	abates	—	5094.0	60/60
+mlReal	20	KDsS	role	P	wipes	—	-3.0	60/60
+mlReal	20	KDsS	role	P	c/caído	—	0.0	60/60
+mlReal	20	KDsS	role	P	caiu D	—	-4.0	60/60
+mlReal	20	KDsS	role	P	abates	—	467.0	60/60
+mlReal	20	KDsS	role	H	wipes	—	0.0	0/60
+mlReal	20	KDsS	role	H	c/caído	—	0.0	0/60
+mlReal	20	KDsS	role	H	caiu D	—	0.0	0/60
+mlReal	20	KDsS	role	H	abates	—	0.0	0/60
+mlReal	20	KDsS	role	T	wipes	—	-26.0	60/60
+mlReal	20	KDsS	role	T	c/caído	—	0.0	60/60
+mlReal	20	KDsS	role	T	caiu D	—	-43.0	60/60
+mlReal	20	KDsS	role	T	abates	—	3838.0	60/60
+mlReal	20	KDS	shared	F	wipes	-2.0	3.0	60/60
+mlReal	20	KDS	shared	F	c/caído	8.8	7.0	60/60
+mlReal	20	KDS	shared	F	caiu D	7.8	8.0	60/60
+mlReal	20	KDS	shared	F	abates	145.3	-82.0	60/60
+mlReal	20	KDS	shared	P	wipes	-3.0	1.0	60/60
+mlReal	20	KDS	shared	P	c/caído	-5.3	-8.0	60/60
+mlReal	20	KDS	shared	P	caiu D	-5.8	-4.0	60/60
+mlReal	20	KDS	shared	P	abates	228.8	436.0	60/60
+mlReal	20	KDS	shared	H	wipes	0.0	0.0	0/60
+mlReal	20	KDS	shared	H	c/caído	0.0	0.0	0/60
+mlReal	20	KDS	shared	H	caiu D	0.0	0.0	0/60
+mlReal	20	KDS	shared	H	abates	0.0	0.0	0/60
+mlReal	20	KDS	shared	T	wipes	-2.5	2.0	59/60
+mlReal	20	KDS	shared	T	c/caído	1.8	5.0	59/60
+mlReal	20	KDS	shared	T	caiu D	-9.8	-7.0	59/60
+mlReal	20	KDS	shared	T	abates	187.3	-266.0	59/60
+mlReal	20	KDsS	shared	F	wipes	—	-20.0	60/60
+mlReal	20	KDsS	shared	F	c/caído	—	0.0	60/60
+mlReal	20	KDsS	shared	F	caiu D	—	-40.0	60/60
+mlReal	20	KDsS	shared	F	abates	—	4346.0	60/60
+mlReal	20	KDsS	shared	P	wipes	—	2.0	60/60
+mlReal	20	KDsS	shared	P	c/caído	—	0.0	60/60
+mlReal	20	KDsS	shared	P	caiu D	—	-3.0	60/60
+mlReal	20	KDsS	shared	P	abates	—	236.0	60/60
+mlReal	20	KDsS	shared	H	wipes	—	0.0	0/60
+mlReal	20	KDsS	shared	H	c/caído	—	0.0	0/60
+mlReal	20	KDsS	shared	H	caiu D	—	0.0	0/60
+mlReal	20	KDsS	shared	H	abates	—	0.0	0/60
+mlReal	20	KDsS	shared	T	wipes	—	-22.0	60/60
+mlReal	20	KDsS	shared	T	c/caído	—	0.0	60/60
+mlReal	20	KDsS	shared	T	caiu D	—	-30.0	60/60
+mlReal	20	KDsS	shared	T	abates	—	3317.0	60/60

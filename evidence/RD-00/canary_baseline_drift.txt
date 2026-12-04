@@ -1,0 +1,25 @@
+# git diff --stat baseline f6b81a85 -> upstream 666a60f6 (subsistemas)
+ src/creatures/combat/charm_proc.hpp              |  50 ----
+ src/creatures/combat/combat.cpp                  | 256 ++++++++++------
+ src/creatures/combat/combat.hpp                  |  11 -
+ src/creatures/combat/condition.cpp               | 361 ++---------------------
+ src/creatures/combat/condition.hpp               |  44 +--
+ src/creatures/combat/crippling_aura.cpp          |  63 ----
+ src/creatures/combat/crippling_aura.hpp          |  59 ----
+ src/creatures/combat/effective_combat_values.hpp |  99 -------
+ src/creatures/combat/elemental_stance.hpp        | 147 ---------
+ src/creatures/combat/mana_shield_absorption.hpp  |  55 ----
+ src/creatures/combat/spells.cpp                  |  51 +++-
+ src/creatures/creature.cpp                       |  85 +-----
+ src/creatures/monsters/monster.cpp               |  25 +-
+ src/creatures/monsters/monsters.cpp              |  14 +-
+ src/creatures/monsters/spawns/spawn_monster.cpp  |  80 +++--
+ src/creatures/monsters/spawns/spawn_monster.hpp  |  12 +-
+ src/game/scheduling/dispatcher.cpp               |   2 +
+ src/game/scheduling/dispatcher.hpp               |   5 +
+ src/game/scheduling/dispatcher_policy.hpp        |  13 +
+ src/game/scheduling/monster_compute_service.cpp  |   2 +
+ 20 files changed, 343 insertions(+), 1091 deletions(-)
+
+is-ancestor:
+no

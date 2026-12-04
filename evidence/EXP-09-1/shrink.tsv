@@ -1,0 +1,13 @@
+grupo	runs_com_queda	valor_Cnet/CnoShrink	runs_com_excedente	excedente_max_oz_medio	recusas_com_carga_acima_da_capacidade_media	valor_no_pool_na_1a_queda/final
+n2	x1	rat	8	1.000	8	438	26.3	1.000
+n2	x1	synA	8	1.000	8	439	40.3	1.000
+n2	x4	rat	10	1.000	0	NA	NA	0.450
+n2	x4	synA	10	0.712	7	223	45.7	0.919
+n3	x1	rat	0	NA	0	NA	NA	NA
+n3	x1	synA	0	NA	0	NA	NA	NA
+n3	x4	rat	10	0.953	10	170	8.1	0.589
+n3	x4	synA	10	0.969	10	903	111.0	0.988
+n4	x1	rat	0	NA	0	NA	NA	NA
+n4	x1	synA	0	NA	0	NA	NA	NA
+n4	x4	rat	10	0.952	10	457	5.0	0.153
+n4	x4	synA	10	0.786	10	988	135.4	0.569

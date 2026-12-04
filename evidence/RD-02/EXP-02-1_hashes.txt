@@ -1,0 +1,45 @@
+EXP-02-1 — rodada final (R&D-02, revisão 2)
+Data: 2026-12-02, início 19:39:08 UTC, fim 20:36:28 UTC (4 fragmentos em paralelo, 4 vCPU)
+
+sha256 do recorte determinístico (sem tempos), recomposto: ba21c2ef7d326a93115c9ba65a8dea7d053c2065b9aa4ec6307bcb747f6d2df6
+sha256 por fragmento (saída "ok" de cada processo):
+  s1 PARTS=ACD                                   bd6cbbe1677ddfd7b39f84606631c6a3e31730dc9ea0eb7c575185f4297478a5
+  s2 PARTS=B SCN=SOLO_D4,SOLO_D16,SEWERS_P4_C8,SEWERS_P4_C16   93df1fdc9212ccd7d9a58e7d9b6bcd50380e618c2fb3ec9305716fb2f39c989b
+  s3 PARTS=B SCN=PARTY4_D4,UNREACH_P4_U2,UNREACH_P4_U8,OPEN128_P4_D16   2ee399362a323a058da3d5df1bb9a374cb01e48cfa8f2fb13c2ee9f95002dd00
+  s4 PARTS=B SCN=PARTY4_D8,PARTY4_D16,PARTY4_D32,CORRIDOR_P4_C4,CORRIDOR_P4_C8,CORRIDOR_P4_C16   455d7aea24ecd39dd61ae6b79353d1194bce9fba31fee5e14fc375ab2dbd4ece
+Prova de que fragmentar não muda o resultado: no modo quick, execução única e fragmentos recompostos deram o mesmo sha
+  455e3c43a5fb9af55f693370d2729f84aa0960f17e625e75157b0c2faa1f94b4
+
+sha256 dos arquivos:
+  run.mjs           ce42b6a2d24d0c08e8a2af4bd67e373a7412d46e3c95891adfc337f1676c1f75
+  merge.mjs         70303c12aa2857cb664a30e9877cab21ffdab5416b758adce03cdaf7a2fdb9cf
+  memo_negative.mjs 6a87d660f5b7dbb3942735479ea25ded51e0f00d5de5f2e6bd0a40b4328ec0a9
+  build-bundle.sh   43a6557055e5aaaa8f435e5159859ea21de9abee2775aaac8bca589d1a006422
+  gi-entry.ts       41349b9528764a31545adaad4e1aef99e9796e6eb2c9aac98ae7ccbc774a2ae7
+  bundle local (não publicado; motor do GI 112a753f) 4e61e7256675887d836021aab1ae27bc604a87bd93f912fc26f4ea28b0b2f7ff
+  rookgaard.json do snapshot (lido em tempo de execução, não copiado) bf340411bf0af7e7760f37ea7020c9b11fe3d8c3fdbf3137f6a92cc2673be92c
+  EXP-02-1_memo_negative.json 3ad44abf5e6cb85fd8882e64b0f4d92e3ff5aaddbe6a990e06d591b58d4f1a2c
+
+Comandos (a partir de experiments/EXP-02-1/; bundle em disco local):
+  PARTS=ACD node --expose-gc run.mjs <bundle> s1
+  PARTS=B SCN=<lista> node --expose-gc run.mjs <bundle> s2|s3|s4
+  node merge.mjs <out> s1 s2 s3 s4
+  node memo_negative.mjs <bundle> EXP-02-1_memo_negative.json
+  (execução única equivalente: node --expose-gc run.mjs <bundle> <out>)
+
+Ambiente: {"node":"v22.23.5","v8":"12.4.254.21-node.57","cpu":"Intel(R) Xeon(R) Processor @ 2.30GHz","cores":4,"mem_gb":16,"platform":"linux 6.18.44-fc-v1098","quick":false,"gc_exposed":true}
+
+Sementes:
+  Parte A: mapas openMap(w,h,0.2, 1000+w); consultas com semente 77 + w + ocupantes (queriesFor), a mesma para REACHABLE e UNREACHABLE; 400 consultas × 24 células; 200 chamadas de aquecimento por braço; 3 repetições; braços intercalados por consulta
+  Parte B: cenários 67×37 semente 4242; 128² semente 4343; corredor L=12 fixo; esgotos = mapa real map.rookgaard.sewers; execuções com sementes 101..120 (20); aquecimento descartado com semente 999; reprodutibilidade = nova execução da semente 101
+  Parte C: mapa 67×37 semente 9090 (20% paredes); pares semente 5150 (20.000, distância 2–7); exaustivo 9×9 com um bloqueio (511.920 pares)
+  Parte D: semente 31337
+  memo_negative: sem RNG (cenário fixo)
+
+Aviso: tempos medidos com 4 processos simultâneos em 4 vCPU compartilhadas (sem isolamento); comparar braços dentro da mesma tabela, não com outras máquinas. Benchmarks sintéticos; não afirmam escalabilidade de produção.
+
+Adendo (re-verificação da Review HIGH, achado 1) — esgotos com a população autorada:
+  node sewers_authored.mjs <bundle> <rookgaard.json do snapshot> EXP-02-1_sewers_authored.json
+  sewers_authored.mjs            25fb9a36eb948f42ce0174d8633f8d7784e282cd7a4af01726d12e645bd0208c
+  EXP-02-1_sewers_authored.json  8ac28310562b94bbfeb3b1b1f4d5aa1115fff52f99858f7d294a2f254086a26a
+  sementes 101..120 (só sorteiam o tempo até a "morte" e, no modo LAB, a velocidade da criatura)

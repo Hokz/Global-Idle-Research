@@ -1,0 +1,9 @@
+arquivo	sorteio	pares	sha igual	desfecho igual	Δwipes
+order-ml0-18-role.jsonl	role	120	4	120	0
+order-ml0-18-shared.jsonl	shared	120	7	7	0
+order-ml0-20-role.jsonl	role	120	13	120	0
+order-ml0-20-shared.jsonl	shared	120	3	17	3
+order-real-18-role.jsonl	role	120	19	119	1
+order-real-18-shared.jsonl	shared	120	10	17	-2
+order-real-20-role.jsonl	role	120	5	120	0
+order-real-20-shared.jsonl	shared	120	4	19	3

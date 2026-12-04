@@ -1,0 +1,36 @@
+--- src/space.ts	2026-12-02 15:18:00.861139789 +0000
++++ ../../../exp022/engine-instr/src/space.ts	2026-12-02 21:32:31.007145466 +0000
+@@ -511,10 +511,23 @@
+  * neighbour alone (`src/map/map.cpp:1107-1145`). A step is legal when its
+  * destination is.
+  */
++// EXP-02-2 instrumentação (cópia do laboratório; o snapshot não é tocado).
+ export function stepToward(
+   map: TileMap,
+   from: TilePosition,
+   goals: readonly TilePosition[],
++  blocked: (position: TilePosition) => boolean,
++  limit = 4096,
++): TilePosition | null {
++  const exp = (globalThis as any).__exp;
++  if (!exp) return stepTowardImpl(map, from, goals, blocked, limit);
++  return exp.call(map, from, goals, blocked, limit, () => stepTowardImpl(map, from, goals, blocked, limit));
++}
++
++function stepTowardImpl(
++  map: TileMap,
++  from: TilePosition,
++  goals: readonly TilePosition[],
+   blocked: (position: TilePosition) => boolean,
+   limit = 4096,
+ ): TilePosition | null {
+--- src/party-hunt.ts	2026-12-02 15:18:00.861139789 +0000
++++ ../../../exp022/engine-instr/src/party-hunt.ts	2026-12-02 21:32:31.008082970 +0000
+@@ -535,6 +535,7 @@
+   const endMs = span.nowMs + ticks * TICK_MS;
+   while (span.nowMs < endMs && run.ended === null) {
+     span.nowMs += BEAT_MS;
++    (globalThis as any).__exp?.onBeat();
+     beat(run);
+     if (span.nowMs % TICK_MS !== 0) continue;
+     span.tick += 1;

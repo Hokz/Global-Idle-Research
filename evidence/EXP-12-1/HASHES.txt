@@ -1,0 +1,27 @@
+# EXP-12-1 — sha256 (regenerado 2026-12-04T15:00:36Z após a rodada 1 da Review HIGH: run12.mjs com os checks corrigidos; settle.tsv e settle-partition.tsv idênticos aos anteriores)
+## código (experiments/EXP-12-1)
+cf45cda22843248beab8a7183e2aadf77a1a0ae0d329c31579e3bd04e52abac1  experiments/EXP-12-1/engine12.ts
+f2a5261d129a0c2b6ae65c18b95088e65fc9974f87b4d60060c488f54708b1d9  experiments/EXP-12-1/lab12.ts
+44d68eb5487a13391744b4dd5a8acc62bbbec2fc6d0dbfccf3f2b0e46393534c  experiments/EXP-12-1/run12.mjs
+edf0e6ba6948af22a2f7b031d87f06994961be81dba37d3a7bc93ed696ba3ec2  experiments/EXP-12-1/settle12.ts
+## evidência
+880e332a9f8c1f84949a4ff71cc6482438e3064e4407d09d677e83605a813bcf  evidence/EXP-12-1/conc.tsv
+1c65a381580fcd5648a2bc136fcc163425767635fdf2c98e8a7f30a89a93e28a  evidence/EXP-12-1/micro.tsv
+d0eb9017eb1deca6100f304ff15a69e32e75877c7f16fdb5c6168303d1711dbe  evidence/EXP-12-1/settle-partition.tsv
+34054598c9b5c47a12c54fd9f458e0b01b2b587a042de8fc14cb9f076bd4f293  evidence/EXP-12-1/settle.tsv
+a308d7b14f90f7293761aecb09ec012ae56b61ca5cb4a1f9769028685488597e  evidence/EXP-12-1/supply-partition.tsv
+6caee61bcdd31089a5a039187875af36d802e1b0a9a6d0ca03c6cf176dfcee1e  evidence/EXP-12-1/supply.tsv
+530bf3897ce9482ea612ad3c23f854ae41bcf7ae6f8edf426c66dbe1bbdacc32  evidence/EXP-12-1/micro-summary.json
+bd0d30bbdfb3a32f646b2470fc0c86ed7cd2b945490e88d1f7712273094f4426  evidence/EXP-12-1/settle-summary.json
+d95d662b777f567ed67412c22ed0c38a0a29aa3fa30bba29e243fb44f52ca119  evidence/EXP-12-1/supply-summary.json
+## pacote local (não copiado: contém código do GI compilado)
+bf556ae9bfbc9f3b623cda7038f1cb998933b1e7e02fe7130cec145a4bd9ec4f  EXP-12-1/lab12.bundle.mjs
+## comandos (em /home/user/research-local/rd12/EXP-12-1, com ../EXP-08-1 = cópia do EXP-08-1)
+node ../EXP-08-1/build.mjs lab12.ts lab12.bundle.mjs
+node run12.mjs lab12.bundle.mjs out conc
+node run12.mjs lab12.bundle.mjs out micro
+node run12.mjs lab12.bundle.mjs out supply 10 1800
+node run12.mjs lab12.bundle.mjs out settle 10 3600   # rodada 1 (tsv)
+node run12.mjs lab12.bundle.mjs out2 settle 10 3600  # run12.mjs final: settle-summary.json da evidência; settle.tsv e settle-partition.tsv idênticos aos de out/
+## reprodução
+conc, micro e settle (tsv) reproduzidos byte a byte em repro/ às 14:49 (pacote final); settle refeito em out2/ às 14:59 com o run12.mjs final (tsv idênticos). conc e micro com o run12.mjs final: reproduzidos pela Review HIGH rodada 2, idênticos. supply não foi reproduzido em segunda rodada.

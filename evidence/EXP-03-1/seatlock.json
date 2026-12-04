@@ -1,0 +1,86 @@
+[
+ {
+  "map": "corridor2",
+  "n": 4,
+  "level": 8,
+  "seats": "1,1 2,1 1,2 2,2",
+  "leaderDistinctTiles": 1
+ },
+ {
+  "map": "corridor2",
+  "n": 4,
+  "level": 20,
+  "seats": "1,1 2,1 1,2 2,2",
+  "leaderDistinctTiles": 1
+ },
+ {
+  "map": "corridor1",
+  "n": 2,
+  "level": 8,
+  "seats": "1,1 2,1",
+  "leaderDistinctTiles": 1
+ },
+ {
+  "map": "corridor1",
+  "n": 2,
+  "level": 20,
+  "seats": "1,1 2,1",
+  "leaderDistinctTiles": 1
+ },
+ {
+  "map": "corridor1",
+  "n": 4,
+  "level": 8,
+  "seats": "1,1 2,1 3,1 4,1",
+  "leaderDistinctTiles": 1
+ },
+ {
+  "map": "corridor1",
+  "n": 4,
+  "level": 20,
+  "seats": "1,1 2,1 3,1 4,1",
+  "leaderDistinctTiles": 1
+ },
+ {
+  "map": "corridor2",
+  "n": 2,
+  "level": 8,
+  "seats": "1,1 2,1",
+  "leaderDistinctTiles": 36
+ },
+ {
+  "map": "corridor2",
+  "n": 2,
+  "level": 20,
+  "seats": "1,1 2,1",
+  "leaderDistinctTiles": 35
+ },
+ {
+  "map": "sewers",
+  "n": 4,
+  "level": 8,
+  "seats": "1,5 1,4 2,5 1,6",
+  "leaderDistinctTiles": 48
+ },
+ {
+  "map": "sewers",
+  "n": 4,
+  "level": 20,
+  "seats": "1,5 1,4 2,5 1,6",
+  "leaderDistinctTiles": 59
+ },
+ {
+  "map": "open",
+  "n": 4,
+  "level": 8,
+  "seats": "1,6 1,5 2,6 1,7",
+  "leaderDistinctTiles": 17
+ },
+ {
+  "map": "open",
+  "n": 4,
+  "level": 20,
+  "seats": "1,6 1,5 2,6 1,7",
+  "leaderDistinctTiles": 21
+ }
+]

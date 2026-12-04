@@ -1,0 +1,19 @@
+# RD-13 — hashes e comandos (2026-12-04T15:46:44Z)
+Fonte: gh api --method GET repos/Hokz/Global-Idle/contents/<arquivo>?ref=7561bdb22d042b266041754d44e46a871dac6a8e (PR #144 rev 5.3; candidato, nao no main). Arquivos ficam so em /home/user/research-local/rd13/ (nao copiados).
+55b93402fcee251502f4e34cf7f2baf9e6ce45bdf5e98da0f06a93f2d65b63e1  ADR-027-contract-amendments.md
+c64b6aa02f0a904e95592b3aa7c9c8a0705b057e6f87a19ab188d2c5ad2c2989  ADR-027-shared-party-custody-and-collective-rewards.md
+
+main: ed317a8b41089b536b7dd14badc19bd33d56a99c (compare ed317a8b...main = 0 commits, 15:44)
+PR #143 head: e418e549179c843862dc1f4b4eba237ebcb5c16c
+
+## Buscas do cruzamento (RD-13 §5.2)
+grep -n -i 'stream|leave|departure|heavy|carries|filter-rejected|generated' ADR-027-*.md -> 'stream' so em D5 (l.212-213)
+sed -n 667,817p <ADR> | grep -n -i 'rarity|draw|stream|identity|heavy|carr|leave|depart|filter|policy' -> PST 'identity drawn for wasted drops' (G2 parcial); 'rarity' so em REC1 (venda); nenhum caso sobre abate bloqueado sem sorteio (G1), mochila pesada (G3), saida nao exposta (G5), item elegivel a raridade (G7); conservacao so por identidade no PND/REC9 (G4 parcial)
+grep -n -i 'at or below|4096|expansion|movement model|source map' pr144.patch -> 0 ocorrencias (RIP-0007/0008/0009/0016 fora do PR #144)
+Matriz: ADR-027-shared-party-custody-and-collective-rewards.md linhas 667-817 (§9)
+
+## Revisão 2 (2026-12-04 15:57 UTC)
+pr144.patch: concatenação dos campos .patch de `gh api --method GET repos/Hokz/Global-Idle/pulls/144/files?per_page=100 --jq '.[]|.patch'` no head 7561bdb2 (sem cabeçalhos diff --git); sha256 673d9def098fad6a4fc21d97e060a5298f57bbd7c5c5b7022c54d694061d9ca2. Fica só em /home/user/research-local/rd13/. A Review HIGH refez a busca no diff completo (Accept: application/vnd.github.diff) com o mesmo resultado.
+PR #144 head às 15:53: 0c70ded2e82f5a1d0667a058906eecadc7a0e1b3 (rascunho). compare 7561bdb2...0c70ded2: só docs/OPEN_QUESTIONS.md (+1 -1); os dois arquivos do ADR-027 acima não mudaram.
+Registro 7416558359 (aceite do R&D-11): Hokz OWNER, criado 15:53:14, sem edição; sha256 do corpo sem a quebra final 455c0c748b260efe68a115a34f745c574e67c713cd4f5848d9189aa021db2568 (987 caracteres).
+G8-G11: sed -n 667,817p <ADR> | grep -n -i 'k×|1, 5|xp|ineligible|persisted|limit' -> só SUP5 fixa 1/5/30; PST 'k×(T/k)' sem valores; XP só no CEL1/CEL2 e no BLK19 ("after T no XP"), nenhum com o armazenamento cheio; 'ineligible' e 'persisted' sem ocorrência.

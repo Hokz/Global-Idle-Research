@@ -1,0 +1,54 @@
+{
+ "partition|edge|ALERT": {
+  "pass": 180,
+  "fail": 0
+ },
+ "edge|zero: no trigger": {
+  "pass": 120,
+  "fail": 0
+ },
+ "partition|edge|END": {
+  "pass": 120,
+  "fail": 0
+ },
+ "partition|edge-boundary|ALERT": {
+  "pass": 60,
+  "fail": 120
+ },
+ "partition|edge-boundary|END": {
+  "pass": 61,
+  "fail": 59
+ },
+ "partition|level-boundary|ALERT": {
+  "pass": 0,
+  "fail": 180
+ },
+ "level-boundary(neg)|zero: fires on initial zero": {
+  "pass": 120,
+  "fail": 0
+ },
+ "partition|level-boundary|END": {
+  "pass": 1,
+  "fail": 119
+ },
+ "edge|persist: at most 1 per actor×resource": {
+  "pass": 120,
+  "fail": 0
+ },
+ "edge|exhaust: some trigger": {
+  "pass": 120,
+  "fail": 0
+ },
+ "edge|END ends at end of trigger tick (endedAt = t)": {
+  "pass": 60,
+  "fail": 0
+ },
+ "level-boundary(neg)|persist: retriggers": {
+  "pass": 60,
+  "fail": 0
+ },
+ "edge|replenish: some actor×resource triggers twice": {
+  "pass": 30,
+  "fail": 30
+ }
+}

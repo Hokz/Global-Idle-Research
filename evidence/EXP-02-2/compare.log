@@ -1,0 +1,21 @@
+equivalência 264 casos, 0 divergências
+authored 0 base=38.44/45.86 heap-pure=32.88/35.9 heap-module=24.14/31.64 hcache=32.41/38.92 occset=40.53/56.38 heap-module+occset=24.48/33.76
+authored 90 base=10.66/15.53 heap-pure=16.67/20.23 heap-module=9.51/12.17 hcache=10.91/17.1 occset=12.69/18.06 heap-module+occset=11.72/16.88
+authored 180 base=8.83/12.24 heap-pure=12.15/15.46 heap-module=7.81/10.88 hcache=8.95/11.28 occset=10.8/12.46 heap-module+occset=9.76/13.1
+authored 270 base=12.02/13.77 heap-pure=16.98/20.67 heap-module=10.24/11.68 hcache=11.79/14.23 occset=13.93/15.22 heap-module+occset=12.05/13.59
+authored 360 base=13.66/19.62 heap-pure=19.25/25.2 heap-module=12.05/17.62 hcache=13.89/19.68 occset=15.97/22.98 heap-module+occset=13.77/18.47
+worst 0 base=90.25/123.99 heap-pure=56.86/77.93 heap-module=48.71/66.99 hcache=65.77/82.26 occset=91.06/123.81 heap-module+occset=47.2/71.11
+worst 90 base=14.39/18.74 heap-pure=16.5/19.26 heap-module=11.36/13.36 hcache=13.52/15.36 occset=16.22/18.06 heap-module+occset=13.09/15.65
+worst 180 base=9.83/16.95 heap-pure=14.09/21.31 heap-module=8.55/16.15 hcache=10.03/15.04 occset=11.66/17.36 heap-module+occset=10.66/15.47
+worst 270 base=15.02/22.23 heap-pure=19.18/24.27 heap-module=12.06/16.87 hcache=13.97/18.57 occset=16.47/24.01 heap-module+occset=13.26/20.34
+worst 360 base=13.29/18.33 heap-pure=16.51/18.62 heap-module=10.34/15.35 hcache=12.73/20 occset=14.79/23.56 heap-module+occset=12.72/20.3
+ct1000 0 base=45.2/59.72 heap-pure=34.53/50.87 heap-module=26.35/40.45 hcache=36.48/55.57 occset=47.62/63.65 heap-module+occset=26.62/29.95
+ct1000 90 base=12.57/17.09 heap-pure=16.57/21.31 heap-module=10.78/13.05 hcache=12.43/15.64 occset=14.46/18.41 heap-module+occset=12.42/15.77
+ct1000 180 base=15.77/18.02 heap-pure=18.16/22.59 heap-module=12.73/15.25 hcache=14.87/16.64 occset=17.5/28.46 heap-module+occset=14.03/23.23
+ct1000 270 base=12.86/20.94 heap-pure=17.3/21.85 heap-module=10.52/14.85 hcache=12.99/17.48 occset=14.79/26.34 heap-module+occset=12.53/23.58
+ct1000 360 base=10.58/16.56 heap-pure=15.32/21.62 heap-module=9.17/13.87 hcache=10.4/15.67 occset=12.43/18.32 heap-module+occset=10.97/16.84
+ct1000c100 0 base=85.55/105.61 heap-pure=54.77/72.42 heap-module=47.73/58.31 hcache=63.64/76.55 occset=85.18/98.73 heap-module+occset=45.13/51.72
+ct1000c100 90 base=10.52/17.8 heap-pure=14.65/21.77 heap-module=9.06/12.52 hcache=10.56/13.14 occset=12.88/16.06 heap-module+occset=11.32/13.89
+ct1000c100 180 base=17.62/23.34 heap-pure=20/24.26 heap-module=13.7/17.38 hcache=16.05/21.15 occset=19.23/25 heap-module+occset=15.39/20.04
+ct1000c100 270 base=15.17/19.5 heap-pure=20.86/24.86 heap-module=12.08/17.47 hcache=14.06/19.97 occset=16.91/24.43 heap-module+occset=13.27/20.73
+ct1000c100 360 base=20.16/32.91 heap-pure=22.09/36.96 heap-module=15.9/29.97 hcache=18.25/32.26 occset=23.04/36.71 heap-module+occset=18.45/29

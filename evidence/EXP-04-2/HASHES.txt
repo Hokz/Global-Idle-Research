@@ -1,0 +1,8 @@
+EXP-04-2 — sha256 (2026-12-03 UTC). Motor: experiments/EXP-04-2/make.py sobre o snapshot 112a753f (exp042/eng). Bundles: build.mjs (EXP-04-2/harness.ts) -> lab (exp042/eng), base (motor do snapshot).
+Comandos: equiv.mjs base lab (equiv.json); metrics.mjs lab 10 (metrics.jsonl: solo rat,x2,x3 e party); analyze.mjs (metrics-summary.tsv); solo-summary.mjs metrics.jsonl (solo-summary.tsv).
+8b0534acc14f4df25141fcbcf5e7fa49fe0f3537c676af0d62b044fe48d3a045  equiv.json
+b3cee0e2adc26c04a7288529aa54a4b56594b7ff3b35e5b0cb9cd2c1051fa8eb  metrics-summary.tsv
+f5ca18cafa439004c7a901d984563c827a6d1b232a8e8051e9cba72166b70dd6  metrics.jsonl
+463b483dbcaaee4e37b952baa5b0ce2527fbcb2243f754791da1a3a136e1d57f  solo-summary.tsv
+afb86bef9cc96323f28eb1c511426709651c62cb8166f6afac9ba04cf3ef0c2e  base.bundle.mjs
+5d40aff05ecba108546985dc19e77549fa9fe44e7c226cd675f6bed470a777ed  lab.bundle.mjs

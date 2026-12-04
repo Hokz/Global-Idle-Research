@@ -1,0 +1,3109 @@
+{
+  "experiment": "EXP-01-1",
+  "revision": 2,
+  "giSnapshot": "112a753fc32d7ededecfd3a4f82595e1bddad172",
+  "node": "v22.23.5",
+  "seedsPerCell": 200,
+  "pairs": 16000,
+  "determinismFailures": 0,
+  "rows": [
+    {
+      "exp": "A",
+      "scenario": "SOLO_SURROUND",
+      "policy": "FIRST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.43,
+        "sd": 1.969
+      },
+      "voluntarySwitches": {
+        "mean": 0.355,
+        "sd": 0.479
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 194.505,
+        "sd": 26.126
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 32.195,
+        "sd": 7.919
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "SOLO_SURROUND",
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.455,
+        "sd": 2.149
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 175.97,
+        "sd": 18.591
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 30.625,
+        "sd": 7.949
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "SOLO_SURROUND",
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.45,
+        "sd": 2.085
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 199.41,
+        "sd": 20.255
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 30.695,
+        "sd": 8.481
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "SOLO_SURROUND",
+      "policy": "NEAREST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.43,
+        "sd": 1.969
+      },
+      "voluntarySwitches": {
+        "mean": 0.355,
+        "sd": 0.479
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 194.505,
+        "sd": 26.126
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 32.195,
+        "sd": 7.919
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "SOLO_SURROUND",
+      "policy": "VBOT_PRIORITY",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.35,
+        "sd": 2.125
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 190.58,
+        "sd": 20.062
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 31.16,
+        "sd": 8.526
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "SOLO_SURROUND",
+      "policy": "WEIGHTED_SCORE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.45,
+        "sd": 2.085
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 199.41,
+        "sd": 20.255
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 30.695,
+        "sd": 8.481
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "SOLO_SURROUND",
+      "policy": "WEIGHTED_SCORE_HYST",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.45,
+        "sd": 2.085
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 199.41,
+        "sd": 20.255
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 30.695,
+        "sd": 8.481
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "SOLO_SURROUND",
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.515,
+        "sd": 1.967
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 184.7,
+        "sd": 17.591
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 32.175,
+        "sd": 7.793
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "FIRST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 32.19,
+        "sd": 5.291
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 32.19,
+        "sd": 5.291
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 32.19,
+        "sd": 5.291
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "NEAREST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 32.19,
+        "sd": 5.291
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "VBOT_PRIORITY",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 32.19,
+        "sd": 5.291
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "WEIGHTED_SCORE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 32.19,
+        "sd": 5.291
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "WEIGHTED_SCORE_HYST",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 32.19,
+        "sd": 5.291
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 32.19,
+        "sd": 5.291
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "ASSIST_FRONTLINE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 32.19,
+        "sd": 5.291
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "ASSIST_FRONTLINE_PREV_TICK",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 32.19,
+        "sd": 5.291
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_OPEN",
+      "policy": "FIRST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 11.575,
+        "sd": 0.777
+      },
+      "voluntarySwitches": {
+        "mean": 2.5,
+        "sd": 0.831
+      },
+      "forcedSwitches": {
+        "mean": 7.58,
+        "sd": 0.73
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 38.805,
+        "sd": 7.508
+      },
+      "idleActorTicks": {
+        "mean": 9.6,
+        "sd": 2.198
+      },
+      "overkill": {
+        "mean": 31.64,
+        "sd": 7.588
+      },
+      "distinctTargetsPerPartyTick": 2.481
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_OPEN",
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 13.985,
+        "sd": 0.997
+      },
+      "voluntarySwitches": {
+        "mean": 1.68,
+        "sd": 0.994
+      },
+      "forcedSwitches": {
+        "mean": 9.705,
+        "sd": 0.631
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 38.97,
+        "sd": 6.88
+      },
+      "idleActorTicks": {
+        "mean": 19.265,
+        "sd": 3.364
+      },
+      "overkill": {
+        "mean": 32.17,
+        "sd": 7.833
+      },
+      "distinctTargetsPerPartyTick": 1.829
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_OPEN",
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 13.955,
+        "sd": 0.976
+      },
+      "voluntarySwitches": {
+        "mean": 1.565,
+        "sd": 0.892
+      },
+      "forcedSwitches": {
+        "mean": 9.695,
+        "sd": 0.61
+      },
+      "actorPingPong": {
+        "mean": 0.005,
+        "sd": 0.071
+      },
+      "damageTaken": {
+        "mean": 39.02,
+        "sd": 6.758
+      },
+      "idleActorTicks": {
+        "mean": 19.12,
+        "sd": 3.35
+      },
+      "overkill": {
+        "mean": 32.14,
+        "sd": 7.806
+      },
+      "distinctTargetsPerPartyTick": 1.834
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_OPEN",
+      "policy": "NEAREST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 11.575,
+        "sd": 0.777
+      },
+      "voluntarySwitches": {
+        "mean": 2.5,
+        "sd": 0.831
+      },
+      "forcedSwitches": {
+        "mean": 7.58,
+        "sd": 0.73
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 38.805,
+        "sd": 7.508
+      },
+      "idleActorTicks": {
+        "mean": 9.6,
+        "sd": 2.198
+      },
+      "overkill": {
+        "mean": 31.64,
+        "sd": 7.588
+      },
+      "distinctTargetsPerPartyTick": 2.481
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_OPEN",
+      "policy": "VBOT_PRIORITY",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 14.185,
+        "sd": 1.059
+      },
+      "voluntarySwitches": {
+        "mean": 0.16,
+        "sd": 0.367
+      },
+      "forcedSwitches": {
+        "mean": 9.23,
+        "sd": 0.766
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 39.355,
+        "sd": 7.388
+      },
+      "idleActorTicks": {
+        "mean": 19.985,
+        "sd": 3.161
+      },
+      "overkill": {
+        "mean": 32.29,
+        "sd": 8.296
+      },
+      "distinctTargetsPerPartyTick": 1.868
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_OPEN",
+      "policy": "WEIGHTED_SCORE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 13.955,
+        "sd": 0.976
+      },
+      "voluntarySwitches": {
+        "mean": 1.565,
+        "sd": 0.892
+      },
+      "forcedSwitches": {
+        "mean": 9.695,
+        "sd": 0.61
+      },
+      "actorPingPong": {
+        "mean": 0.005,
+        "sd": 0.071
+      },
+      "damageTaken": {
+        "mean": 39.02,
+        "sd": 6.758
+      },
+      "idleActorTicks": {
+        "mean": 19.12,
+        "sd": 3.35
+      },
+      "overkill": {
+        "mean": 32.14,
+        "sd": 7.806
+      },
+      "distinctTargetsPerPartyTick": 1.834
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_OPEN",
+      "policy": "WEIGHTED_SCORE_HYST",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 14.12,
+        "sd": 1.037
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 9.73,
+        "sd": 0.563
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 39.52,
+        "sd": 7.277
+      },
+      "idleActorTicks": {
+        "mean": 19.83,
+        "sd": 3.185
+      },
+      "overkill": {
+        "mean": 31.655,
+        "sd": 7.723
+      },
+      "distinctTargetsPerPartyTick": 1.794
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_OPEN",
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 12.36,
+        "sd": 0.883
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7.8,
+        "sd": 0.616
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 37.835,
+        "sd": 6.801
+      },
+      "idleActorTicks": {
+        "mean": 12.685,
+        "sd": 2.861
+      },
+      "overkill": {
+        "mean": 32.81,
+        "sd": 7.632
+      },
+      "distinctTargetsPerPartyTick": 2.271
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_OPEN",
+      "policy": "ASSIST_FRONTLINE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 11.46,
+        "sd": 0.774
+      },
+      "voluntarySwitches": {
+        "mean": 2.845,
+        "sd": 0.995
+      },
+      "forcedSwitches": {
+        "mean": 7.27,
+        "sd": 0.887
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 39.565,
+        "sd": 7.85
+      },
+      "idleActorTicks": {
+        "mean": 9.125,
+        "sd": 2.22
+      },
+      "overkill": {
+        "mean": 31.51,
+        "sd": 7.906
+      },
+      "distinctTargetsPerPartyTick": 2.511
+    },
+    {
+      "exp": "A",
+      "scenario": "PARTY_OPEN",
+      "policy": "ASSIST_FRONTLINE_PREV_TICK",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 11.575,
+        "sd": 0.758
+      },
+      "voluntarySwitches": {
+        "mean": 2.5,
+        "sd": 0.831
+      },
+      "forcedSwitches": {
+        "mean": 7.695,
+        "sd": 0.814
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 40.295,
+        "sd": 7.899
+      },
+      "idleActorTicks": {
+        "mean": 9.545,
+        "sd": 2.022
+      },
+      "overkill": {
+        "mean": 31.74,
+        "sd": 8.021
+      },
+      "distinctTargetsPerPartyTick": 2.488
+    },
+    {
+      "exp": "A",
+      "scenario": "RANGED_PROBE",
+      "policy": "FIRST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.635,
+        "sd": 1.659
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 96.34,
+        "sd": 13.049
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 24.3,
+        "sd": 7.366
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "RANGED_PROBE",
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.6,
+        "sd": 1.497
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 90.07,
+        "sd": 12.482
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 23.255,
+        "sd": 6.789
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "RANGED_PROBE",
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.57,
+        "sd": 1.645
+      },
+      "voluntarySwitches": {
+        "mean": 0.105,
+        "sd": 0.307
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 102.06,
+        "sd": 13.05
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 23.61,
+        "sd": 7.605
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "RANGED_PROBE",
+      "policy": "NEAREST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.745,
+        "sd": 1.652
+      },
+      "voluntarySwitches": {
+        "mean": 0.705,
+        "sd": 0.456
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 99.39,
+        "sd": 12.578
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 23.895,
+        "sd": 7.944
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "RANGED_PROBE",
+      "policy": "VBOT_PRIORITY",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.515,
+        "sd": 1.673
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 104.9,
+        "sd": 14.402
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 23.82,
+        "sd": 7.509
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "RANGED_PROBE",
+      "policy": "WEIGHTED_SCORE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.57,
+        "sd": 1.602
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 103.93,
+        "sd": 14.023
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 24.185,
+        "sd": 6.872
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "RANGED_PROBE",
+      "policy": "WEIGHTED_SCORE_HYST",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.57,
+        "sd": 1.602
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 103.93,
+        "sd": 14.023
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 24.185,
+        "sd": 6.872
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A",
+      "scenario": "RANGED_PROBE",
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.635,
+        "sd": 1.659
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 96.34,
+        "sd": 13.049
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 24.3,
+        "sd": 7.366
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "SOLO_SURROUND",
+      "policy": "FIRST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.43,
+        "sd": 1.969
+      },
+      "voluntarySwitches": {
+        "mean": 0.355,
+        "sd": 0.479
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 323.705,
+        "sd": 37.34
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 32.195,
+        "sd": 7.919
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "SOLO_SURROUND",
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.455,
+        "sd": 2.149
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 301.64,
+        "sd": 30.948
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 30.625,
+        "sd": 7.949
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "SOLO_SURROUND",
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.45,
+        "sd": 2.085
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 276.565,
+        "sd": 29.432
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 30.695,
+        "sd": 8.481
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "SOLO_SURROUND",
+      "policy": "NEAREST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.43,
+        "sd": 1.969
+      },
+      "voluntarySwitches": {
+        "mean": 0.355,
+        "sd": 0.479
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 323.705,
+        "sd": 37.34
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 32.195,
+        "sd": 7.919
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "SOLO_SURROUND",
+      "policy": "VBOT_PRIORITY",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.35,
+        "sd": 2.125
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 278.94,
+        "sd": 29.568
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 31.16,
+        "sd": 8.526
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "SOLO_SURROUND",
+      "policy": "WEIGHTED_SCORE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.45,
+        "sd": 2.085
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 276.565,
+        "sd": 29.432
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 30.695,
+        "sd": 8.481
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "SOLO_SURROUND",
+      "policy": "WEIGHTED_SCORE_HYST",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.45,
+        "sd": 2.085
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 276.565,
+        "sd": 29.432
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 30.695,
+        "sd": 8.481
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "SOLO_SURROUND",
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 37.515,
+        "sd": 1.967
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 316.505,
+        "sd": 31.516
+      },
+      "idleActorTicks": {
+        "mean": 1,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 32.175,
+        "sd": 7.793
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "FIRST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 50.355,
+        "sd": 8.284
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 50.355,
+        "sd": 8.284
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 50.355,
+        "sd": 8.284
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "NEAREST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 50.355,
+        "sd": 8.284
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "VBOT_PRIORITY",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 50.355,
+        "sd": 8.284
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "WEIGHTED_SCORE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 50.355,
+        "sd": 8.284
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "WEIGHTED_SCORE_HYST",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 50.355,
+        "sd": 8.284
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 50.355,
+        "sd": 8.284
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "ASSIST_FRONTLINE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 50.355,
+        "sd": 8.284
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_CORRIDOR",
+      "policy": "ASSIST_FRONTLINE_PREV_TICK",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 84.32,
+        "sd": 1.661
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 50.355,
+        "sd": 8.284
+      },
+      "idleActorTicks": {
+        "mean": 309.96,
+        "sd": 4.982
+      },
+      "overkill": {
+        "mean": 23.53,
+        "sd": 6.505
+      },
+      "distinctTargetsPerPartyTick": 1
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_OPEN",
+      "policy": "FIRST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 11.575,
+        "sd": 0.777
+      },
+      "voluntarySwitches": {
+        "mean": 2.5,
+        "sd": 0.831
+      },
+      "forcedSwitches": {
+        "mean": 7.58,
+        "sd": 0.73
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 65.12,
+        "sd": 10.62
+      },
+      "idleActorTicks": {
+        "mean": 9.6,
+        "sd": 2.198
+      },
+      "overkill": {
+        "mean": 31.64,
+        "sd": 7.588
+      },
+      "distinctTargetsPerPartyTick": 2.481
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_OPEN",
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 13.985,
+        "sd": 0.997
+      },
+      "voluntarySwitches": {
+        "mean": 1.68,
+        "sd": 0.994
+      },
+      "forcedSwitches": {
+        "mean": 9.705,
+        "sd": 0.631
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 64.56,
+        "sd": 10.884
+      },
+      "idleActorTicks": {
+        "mean": 19.265,
+        "sd": 3.364
+      },
+      "overkill": {
+        "mean": 32.17,
+        "sd": 7.833
+      },
+      "distinctTargetsPerPartyTick": 1.829
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_OPEN",
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 13.955,
+        "sd": 0.976
+      },
+      "voluntarySwitches": {
+        "mean": 1.565,
+        "sd": 0.892
+      },
+      "forcedSwitches": {
+        "mean": 9.695,
+        "sd": 0.61
+      },
+      "actorPingPong": {
+        "mean": 0.005,
+        "sd": 0.071
+      },
+      "damageTaken": {
+        "mean": 64.45,
+        "sd": 10.861
+      },
+      "idleActorTicks": {
+        "mean": 19.12,
+        "sd": 3.35
+      },
+      "overkill": {
+        "mean": 32.14,
+        "sd": 7.806
+      },
+      "distinctTargetsPerPartyTick": 1.834
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_OPEN",
+      "policy": "NEAREST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 11.575,
+        "sd": 0.777
+      },
+      "voluntarySwitches": {
+        "mean": 2.5,
+        "sd": 0.831
+      },
+      "forcedSwitches": {
+        "mean": 7.58,
+        "sd": 0.73
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 65.12,
+        "sd": 10.62
+      },
+      "idleActorTicks": {
+        "mean": 9.6,
+        "sd": 2.198
+      },
+      "overkill": {
+        "mean": 31.64,
+        "sd": 7.588
+      },
+      "distinctTargetsPerPartyTick": 2.481
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_OPEN",
+      "policy": "VBOT_PRIORITY",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 14.185,
+        "sd": 1.059
+      },
+      "voluntarySwitches": {
+        "mean": 0.16,
+        "sd": 0.367
+      },
+      "forcedSwitches": {
+        "mean": 9.23,
+        "sd": 0.766
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 65.585,
+        "sd": 10.941
+      },
+      "idleActorTicks": {
+        "mean": 19.985,
+        "sd": 3.161
+      },
+      "overkill": {
+        "mean": 32.29,
+        "sd": 8.296
+      },
+      "distinctTargetsPerPartyTick": 1.868
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_OPEN",
+      "policy": "WEIGHTED_SCORE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 13.955,
+        "sd": 0.976
+      },
+      "voluntarySwitches": {
+        "mean": 1.565,
+        "sd": 0.892
+      },
+      "forcedSwitches": {
+        "mean": 9.695,
+        "sd": 0.61
+      },
+      "actorPingPong": {
+        "mean": 0.005,
+        "sd": 0.071
+      },
+      "damageTaken": {
+        "mean": 64.45,
+        "sd": 10.861
+      },
+      "idleActorTicks": {
+        "mean": 19.12,
+        "sd": 3.35
+      },
+      "overkill": {
+        "mean": 32.14,
+        "sd": 7.806
+      },
+      "distinctTargetsPerPartyTick": 1.834
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_OPEN",
+      "policy": "WEIGHTED_SCORE_HYST",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 14.12,
+        "sd": 1.037
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 9.73,
+        "sd": 0.563
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 65.49,
+        "sd": 11.878
+      },
+      "idleActorTicks": {
+        "mean": 19.83,
+        "sd": 3.185
+      },
+      "overkill": {
+        "mean": 31.655,
+        "sd": 7.723
+      },
+      "distinctTargetsPerPartyTick": 1.794
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_OPEN",
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 12.36,
+        "sd": 0.883
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 7.8,
+        "sd": 0.616
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 63.405,
+        "sd": 10.672
+      },
+      "idleActorTicks": {
+        "mean": 12.685,
+        "sd": 2.861
+      },
+      "overkill": {
+        "mean": 32.81,
+        "sd": 7.632
+      },
+      "distinctTargetsPerPartyTick": 2.271
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_OPEN",
+      "policy": "ASSIST_FRONTLINE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 11.46,
+        "sd": 0.774
+      },
+      "voluntarySwitches": {
+        "mean": 2.845,
+        "sd": 0.995
+      },
+      "forcedSwitches": {
+        "mean": 7.27,
+        "sd": 0.887
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 65.945,
+        "sd": 11.041
+      },
+      "idleActorTicks": {
+        "mean": 9.125,
+        "sd": 2.22
+      },
+      "overkill": {
+        "mean": 31.51,
+        "sd": 7.906
+      },
+      "distinctTargetsPerPartyTick": 2.511
+    },
+    {
+      "exp": "A2",
+      "scenario": "PARTY_OPEN",
+      "policy": "ASSIST_FRONTLINE_PREV_TICK",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 11.575,
+        "sd": 0.758
+      },
+      "voluntarySwitches": {
+        "mean": 2.5,
+        "sd": 0.831
+      },
+      "forcedSwitches": {
+        "mean": 7.695,
+        "sd": 0.814
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 68.015,
+        "sd": 10.853
+      },
+      "idleActorTicks": {
+        "mean": 9.545,
+        "sd": 2.022
+      },
+      "overkill": {
+        "mean": 31.74,
+        "sd": 8.021
+      },
+      "distinctTargetsPerPartyTick": 2.488
+    },
+    {
+      "exp": "A2",
+      "scenario": "RANGED_PROBE",
+      "policy": "FIRST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.635,
+        "sd": 1.659
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 153.86,
+        "sd": 20.146
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 24.3,
+        "sd": 7.366
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "RANGED_PROBE",
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.6,
+        "sd": 1.497
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 150.87,
+        "sd": 18.647
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 23.255,
+        "sd": 6.789
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "RANGED_PROBE",
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.57,
+        "sd": 1.645
+      },
+      "voluntarySwitches": {
+        "mean": 0.105,
+        "sd": 0.307
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 124.065,
+        "sd": 16.56
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 23.61,
+        "sd": 7.605
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "RANGED_PROBE",
+      "policy": "NEAREST_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.745,
+        "sd": 1.652
+      },
+      "voluntarySwitches": {
+        "mean": 0.705,
+        "sd": 0.456
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 171.565,
+        "sd": 19.968
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 23.895,
+        "sd": 7.944
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "RANGED_PROBE",
+      "policy": "VBOT_PRIORITY",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.515,
+        "sd": 1.673
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 128.025,
+        "sd": 18.183
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 23.82,
+        "sd": 7.509
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "RANGED_PROBE",
+      "policy": "WEIGHTED_SCORE",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.57,
+        "sd": 1.602
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 127.055,
+        "sd": 17.931
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 24.185,
+        "sd": 6.872
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "RANGED_PROBE",
+      "policy": "WEIGHTED_SCORE_HYST",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.57,
+        "sd": 1.602
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 127.055,
+        "sd": 17.931
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 24.185,
+        "sd": 6.872
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "A2",
+      "scenario": "RANGED_PROBE",
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 26.635,
+        "sd": 1.659
+      },
+      "voluntarySwitches": {
+        "mean": 0,
+        "sd": 0
+      },
+      "forcedSwitches": {
+        "mean": 5,
+        "sd": 0
+      },
+      "actorPingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 153.86,
+        "sd": 20.146
+      },
+      "idleActorTicks": {
+        "mean": 0,
+        "sd": 0
+      },
+      "overkill": {
+        "mean": 24.3,
+        "sd": 7.366
+      },
+      "distinctTargetsPerPartyTick": null
+    },
+    {
+      "exp": "B",
+      "scenario": "PARTY_OPEN",
+      "policy": "creature:GI:RAT(chance0)",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 11.575,
+        "sd": 0.777
+      },
+      "creatureRetargets": {
+        "mean": 0,
+        "sd": 0
+      },
+      "creaturePingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 38.805,
+        "sd": 7.508
+      }
+    },
+    {
+      "exp": "B",
+      "scenario": "PARTY_OPEN",
+      "policy": "creature:CANARY_MELEE:RAT(chance0)",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 11.515,
+        "sd": 0.787
+      },
+      "creatureRetargets": {
+        "mean": 0,
+        "sd": 0
+      },
+      "creaturePingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 38.43,
+        "sd": 6.698
+      }
+    },
+    {
+      "exp": "B",
+      "scenario": "PARTY_OPEN",
+      "policy": "creature:GI:nearest100(30%/2s)",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 12.145,
+        "sd": 1.007
+      },
+      "creatureRetargets": {
+        "mean": 0.515,
+        "sd": 0.5
+      },
+      "creaturePingPong": {
+        "mean": 0,
+        "sd": 0
+      },
+      "damageTaken": {
+        "mean": 37.935,
+        "sd": 6.941
+      }
+    },
+    {
+      "exp": "B",
+      "scenario": "PARTY_OPEN",
+      "policy": "creature:CANARY_MELEE:nearest100(30%/2s)",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 12.205,
+        "sd": 1.447
+      },
+      "creatureRetargets": {
+        "mean": 5.215,
+        "sd": 2.14
+      },
+      "creaturePingPong": {
+        "mean": 0.45,
+        "sd": 0.712
+      },
+      "damageTaken": {
+        "mean": 29.1,
+        "sd": 8.171
+      }
+    },
+    {
+      "exp": "B",
+      "scenario": "PARTY_OPEN",
+      "policy": "creature:GI:misto70/10/10/10(30%/2s)",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 13.115,
+        "sd": 1.619
+      },
+      "creatureRetargets": {
+        "mean": 2.065,
+        "sd": 1.569
+      },
+      "creaturePingPong": {
+        "mean": 0.265,
+        "sd": 0.515
+      },
+      "damageTaken": {
+        "mean": 36.255,
+        "sd": 8.618
+      }
+    },
+    {
+      "exp": "B",
+      "scenario": "PARTY_OPEN",
+      "policy": "creature:CANARY_MELEE:misto70/10/10/10(30%/2s)",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 12.205,
+        "sd": 1.447
+      },
+      "creatureRetargets": {
+        "mean": 5.215,
+        "sd": 2.14
+      },
+      "creaturePingPong": {
+        "mean": 0.45,
+        "sd": 0.712
+      },
+      "damageTaken": {
+        "mean": 29.1,
+        "sd": 8.171
+      }
+    },
+    {
+      "exp": "B",
+      "scenario": "PARTY_OPEN",
+      "policy": "creature:GI:random100(30%/2s)",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 13.06,
+        "sd": 1.636
+      },
+      "creatureRetargets": {
+        "mean": 5.755,
+        "sd": 2.279
+      },
+      "creaturePingPong": {
+        "mean": 0.645,
+        "sd": 0.741
+      },
+      "damageTaken": {
+        "mean": 25.96,
+        "sd": 7.157
+      }
+    },
+    {
+      "exp": "B",
+      "scenario": "PARTY_OPEN",
+      "policy": "creature:CANARY_MELEE:random100(30%/2s)",
+      "runs": 200,
+      "cleared": 200,
+      "ticks": {
+        "mean": 12.205,
+        "sd": 1.447
+      },
+      "creatureRetargets": {
+        "mean": 5.215,
+        "sd": 2.14
+      },
+      "creaturePingPong": {
+        "mean": 0.45,
+        "sd": 0.712
+      },
+      "damageTaken": {
+        "mean": 29.1,
+        "sd": 8.171
+      }
+    }
+  ],
+  "bench": [
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 8,
+      "policy": "FIRST_IN_REACH",
+      "nsPerDecision": 57.2,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 8,
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "nsPerDecision": 92.6,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 8,
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "nsPerDecision": 96.7,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 8,
+      "policy": "NEAREST_IN_REACH",
+      "nsPerDecision": 85.3,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 8,
+      "policy": "VBOT_PRIORITY",
+      "nsPerDecision": 93.9,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 8,
+      "policy": "WEIGHTED_SCORE",
+      "nsPerDecision": 98.8,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 8,
+      "policy": "WEIGHTED_SCORE_HYST",
+      "nsPerDecision": 99.2,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 8,
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "nsPerDecision": 61.9,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 8,
+      "policy": "ASSIST_FRONTLINE",
+      "nsPerDecision": 61.8,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 8,
+      "policy": "ASSIST_FRONTLINE_PREV_TICK",
+      "nsPerDecision": 62.5,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 64,
+      "policy": "FIRST_IN_REACH",
+      "nsPerDecision": 319.6,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 64,
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "nsPerDecision": 468.2,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 64,
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "nsPerDecision": 467.5,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 64,
+      "policy": "NEAREST_IN_REACH",
+      "nsPerDecision": 494.5,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 64,
+      "policy": "VBOT_PRIORITY",
+      "nsPerDecision": 472.2,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 64,
+      "policy": "WEIGHTED_SCORE",
+      "nsPerDecision": 480.8,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 64,
+      "policy": "WEIGHTED_SCORE_HYST",
+      "nsPerDecision": 478.8,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 64,
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "nsPerDecision": 314.4,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 64,
+      "policy": "ASSIST_FRONTLINE",
+      "nsPerDecision": 314.2,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "pior_caso",
+      "creatures": 64,
+      "policy": "ASSIST_FRONTLINE_PREV_TICK",
+      "nsPerDecision": 316.1,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 8,
+      "policy": "FIRST_IN_REACH",
+      "nsPerDecision": 23.8,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 8,
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "nsPerDecision": 105.3,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 8,
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "nsPerDecision": 103.7,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 8,
+      "policy": "NEAREST_IN_REACH",
+      "nsPerDecision": 122.4,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 8,
+      "policy": "VBOT_PRIORITY",
+      "nsPerDecision": 137.1,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 8,
+      "policy": "WEIGHTED_SCORE",
+      "nsPerDecision": 137.2,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 8,
+      "policy": "WEIGHTED_SCORE_HYST",
+      "nsPerDecision": 132.9,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 8,
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "nsPerDecision": 15.6,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 8,
+      "policy": "ASSIST_FRONTLINE",
+      "nsPerDecision": 15.3,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 8,
+      "policy": "ASSIST_FRONTLINE_PREV_TICK",
+      "nsPerDecision": 15.1,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 64,
+      "policy": "FIRST_IN_REACH",
+      "nsPerDecision": 17.9,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 64,
+      "policy": "LOWEST_HEALTH_IN_REACH",
+      "nsPerDecision": 692.7,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 64,
+      "policy": "LOWEST_HEALTH_PCT_IN_REACH",
+      "nsPerDecision": 801.7,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 64,
+      "policy": "NEAREST_IN_REACH",
+      "nsPerDecision": 1085.5,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 64,
+      "policy": "VBOT_PRIORITY",
+      "nsPerDecision": 1221.5,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 64,
+      "policy": "WEIGHTED_SCORE",
+      "nsPerDecision": 1235.1,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 64,
+      "policy": "WEIGHTED_SCORE_HYST",
+      "nsPerDecision": 1247.8,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 64,
+      "policy": "KEEP_CURRENT_IN_REACH",
+      "nsPerDecision": 28.6,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 64,
+      "policy": "ASSIST_FRONTLINE",
+      "nsPerDecision": 25,
+      "sink": 0
+    },
+    {
+      "exp": "C",
+      "case": "todas_em_alcance",
+      "creatures": 64,
+      "policy": "ASSIST_FRONTLINE_PREV_TICK",
+      "nsPerDecision": 26.2,
+      "sink": 0
+    }
+  ]
+}
